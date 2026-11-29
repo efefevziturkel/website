@@ -29,6 +29,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    google: 'i_xtCeyPrJOUv21AsSuv6pq9dZbTn1hpmWEOvFjOUXk',
+  },
   openGraph: {
     type: 'website',
     url: 'https://efefevziturkel.github.io/website/',
@@ -60,6 +63,11 @@ export default function RootLayout({
   return (
     <html lang="tr" data-theme="dark" className="fx-on" data-fx-lang="tr" suppressHydrationWarning>
       <head>
+        <meta
+          httpEquiv="Content-Security-Policy"
+          content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com data:; img-src 'self' data: https:; media-src 'self'; connect-src 'self' https://formspree.io https://cloudflareinsights.com https://*.cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io;"
+        />
+        <meta httpEquiv="X-Content-Type-Options" content="nosniff" />
         {/* Vector SVG Favicon (No Emoji) */}
         <link
           rel="icon"
@@ -106,6 +114,13 @@ export default function RootLayout({
           }}
         />
         <PortfolioProvider>{children}</PortfolioProvider>
+        {/* Cloudflare Web Analytics */}
+        <script
+          defer
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          crossOrigin="anonymous"
+          data-cf-beacon='{"token": "a1d5e6301c4944c6b99c1a841d9fa1fc"}'
+        />
       </body>
     </html>
   );
