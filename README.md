@@ -21,8 +21,20 @@
 - **Veri Bilimi & Makine Öğrenmesi:** Python (`Pandas`, `NumPy`, `Scikit-Learn`), Keşifsel Veri Analizi (EDA), Feature Engineering, İstatistiksel Analiz & Hipotez Testleri (A/B Testi), Regresyon, Sınıflandırma, Kümeleme
 - **Veritabanı & Sorgulama:** SQL (`PostgreSQL`, `MySQL`), İlişkisel Veritabanı Tasarımı (ERD, Normalizasyon), Window Functions, CTEs, Çoklu JOIN & Agregasyon, Veri Kalitesi & Doğrulama
 - **İş Zekası (BI) & Veri Görselleştirme:** Power BI (`DAX`, Dinamik Dashboard), Tableau, Looker Studio, İleri Düzey Microsoft Excel (`Pivot Tables`, `Slicers`, `XLOOKUP/VLOOKUP`, KPI Modelleme), `Matplotlib`, `Seaborn`, `Plotly`
-- **Frontend & Geliştirme Ortamı:** Vanilla HTML5, Modern CSS3 (Glassmorphism, Responsive Bento Grid, Print Media), ES6+ JavaScript, Git, GitHub, Linux, Docker, Jupyter Notebook, Google Colab
-- **Güvenlik & Altyapı:** Content Security Policy (CSP), Subresource Integrity (SRI), Formspree REST API (Honeypot, Parameter Allowlist & Rate-Limiting), Cloudflare Web Analytics
+- **Frontend & Geliştirme Ortamı:** Next.js 15 (App Router), React 19, TypeScript, Vanilla HTML5, Modern CSS3 (Glassmorphism, Responsive Bento Grid, Print Media), Git, GitHub, Linux, Docker, Jupyter Notebook, Google Colab
+- **Güvenlik & Altyapı:** Content Security Policy (CSP), Subresource Integrity (SRI), XSS Korumalı React Render (`SafeRichText`), Formspree REST API (Honeypot, Parameter Allowlist & Rate-Limiting), Cloudflare Web Analytics
+
+---
+
+## 🚀 Next.js Geliştirme & Derleme (Development & Build)
+
+```bash
+# Geliştirme sunucusunu başlat (http://localhost:3000)
+npm run dev
+
+# Statik üretim derlemesi oluştur (out/ dizini)
+npm run build
+```
 
 ---
 

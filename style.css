@@ -72,11 +72,30 @@
   --text-muted: #475569;
   --text-contrast: #ffffff;
 
+  /* WCAG AA (4.5:1+) Accessible Accent Tokens on Light Surfaces */
+  --accent-cyan: #0284c7;
+  --accent-blue: #2563eb;
+  --accent-purple: #7c3aed;
+  --accent-violet: #6d28d9;
+  --accent-emerald: #059669;
+  --accent-amber: #d97706;
+  --gradient-primary: linear-gradient(135deg, #0284c7 0%, #2563eb 50%, #7c3aed 100%);
+
   --gradient-card: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(241, 245, 249, 0.9) 100%);
   --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.06);
   --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.09);
   --shadow-lg: 0 20px 50px rgba(15, 23, 42, 0.14);
   --shadow-glow: 0 0 25px rgba(2, 132, 199, 0.22);
+}
+
+[data-theme="light"] .btn-primary-glow {
+  color: #ffffff;
+  box-shadow: 0 6px 20px rgba(2, 132, 199, 0.28);
+}
+
+[data-theme="light"] .typewriter-text,
+[data-theme="light"] .text-glow {
+  text-shadow: none;
 }
 
 /* Base Styles & Resets */
@@ -3736,6 +3755,30 @@ textarea:focus-visible {
 /* ===================================================================
    MOBILE PERFORMANCE & NAVBAR FIXES (telefon optimizasyonu)
    =================================================================== */
+@media (max-width: 1120px) and (min-width: 769px) {
+  .navbar-container {
+    width: 96%;
+    padding: 10px 16px;
+  }
+
+  .nav-links {
+    gap: 2px;
+  }
+
+  .nav-link {
+    padding: 7px 10px;
+    font-size: 0.84rem;
+  }
+
+  .nav-link i {
+    display: none;
+  }
+
+  .nav-actions {
+    gap: 8px;
+  }
+}
+
 @media (max-width: 768px), (pointer: coarse) {
   /* Ağır GPU efektlerini kapat: backdrop-filter, blur(), sürekli animasyonlar */
   *, *::before, *::after {
@@ -3743,12 +3786,32 @@ textarea:focus-visible {
     backdrop-filter: none !important;
   }
 
+  /* Mobilde açılış perdesi (fx-intro) çok hızlı tamamlansın (1.1sn), geç yüklenme hissini kaldır */
+  .fx-intro {
+    animation: fxCurtain 0.45s cubic-bezier(0.76, 0, 0.24, 1) 0.65s forwards;
+  }
+
+  .fx-letter {
+    animation-duration: 0.45s;
+    animation-delay: calc(0.05s + var(--d, 0) * 20ms);
+  }
+
+  .fx-intro-line::after {
+    animation-duration: 0.55s;
+    animation-delay: 0.05s;
+  }
+
+  .fx-intro-sub {
+    animation-duration: 0.45s;
+    animation-delay: 0.25s;
+  }
+
   .aurora-glow {
     filter: none;
     animation: none;
-    opacity: 0.22;
-    width: 320px;
-    height: 320px;
+    opacity: 0.18;
+    width: 260px;
+    height: 260px;
   }
 
   .avatar-glow-ring {
@@ -3764,7 +3827,10 @@ textarea:focus-visible {
 
   .scene-screen *,
   .scene-bits span,
-  .scene-char {
+  .scene-char,
+  .float-anim-1,
+  .float-anim-2,
+  .float-anim-3 {
     animation: none !important;
   }
 
@@ -3773,50 +3839,49 @@ textarea:focus-visible {
     will-change: auto;
   }
 
-  /* Kaydırmada tetiklenen blur/transform reveal efektlerini hafiflet */
+  /* Kaydırmada tetiklenen blur/transform reveal efektlerini hafiflet ve gecikmeyi sıfırla */
   html.fx-on .reveal,
   html.fx-on .reveal-left,
   html.fx-on .reveal-right,
   html.fx-on .reveal-zoom {
     filter: none;
-    transition: opacity 0.5s ease, transform 0.5s ease;
+    transition: opacity 0.35s ease, transform 0.35s ease;
+    will-change: auto;
   }
 
-  html.fx-on .reveal       { transform: translateY(24px); }
-  html.fx-on .reveal-left  { transform: translateY(24px); }
-  html.fx-on .reveal-right { transform: translateY(24px); }
-  html.fx-on .reveal-zoom  { transform: scale(0.96); }
+  html.fx-on .reveal       { transform: translateY(16px); }
+  html.fx-on .reveal-left  { transform: translateY(16px); }
+  html.fx-on .reveal-right { transform: translateY(16px); }
+  html.fx-on .reveal-zoom  { transform: scale(0.97); }
 
   html.fx-on .reveal.active,
   html.fx-on .reveal-left.active,
   html.fx-on .reveal-right.active,
-  html.fx-on .reveal-zoom.active {
-    transition-delay: 0s;
-  }
-
+  html.fx-on .reveal-zoom.active,
   html.fx-on .hero-section .reveal.active,
   html.fx-on .hero-section .reveal-left.active,
   html.fx-on .hero-section .reveal-right.active,
   html.fx-on .hero-section .reveal-zoom.active {
-    transition-delay: calc(1.6s + var(--i, 0) * 60ms);
+    transition-delay: 0s !important;
   }
 
   /* Bölüm çıkış (parallax) efektini kaldır: her karede transform/opacity hesaplatıyordu */
   html.fx-on main > section > .container {
-    transform: none;
-    opacity: 1;
+    transform: none !important;
+    opacity: 1 !important;
     will-change: auto;
   }
 
   .fx-dots,
-  .fx-cursor-ring {
+  .fx-cursor-ring,
+  .fx-spot {
     display: none !important;
   }
 
   /* Yatay taşma / zıplama engelle */
   html, body {
     overflow-x: hidden;
-    max-width: 100%;
+    max-width: 100vw;
   }
 
   html {
@@ -3824,65 +3889,175 @@ textarea:focus-visible {
   }
 }
 
-/* NAVBAR: telefonda sığsın ve her zaman görünsün */
+/* NAVBAR & MOBİL YERLEŞİM: telefonda taşmasın, menü kompakt olsun */
 @media (max-width: 768px) {
+  .section {
+    padding: 64px 0;
+  }
+
+  .hero-section {
+    padding-top: 105px;
+    padding-bottom: 40px;
+    min-height: auto;
+  }
+
+  .hero-container {
+    gap: 32px;
+  }
+
+  .hero-badge {
+    font-size: 0.78rem;
+    padding: 6px 12px;
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: clamp(1.85rem, 7vw, 2.4rem);
+  }
+
+  .typewriter-prefix,
+  .typewriter-text,
+  .typewriter-cursor {
+    font-size: clamp(1.15rem, 4.8vw, 1.45rem);
+  }
+
+  .hero-description {
+    font-size: 0.98rem;
+    margin-bottom: 24px;
+  }
+
+  .hero-actions {
+    gap: 10px;
+    margin-bottom: 28px;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    padding: 11px 18px;
+    font-size: 0.9rem;
+  }
+
+  /* Hero kartı ve yüzen rozetlerin dar telefon ekranlarında (320px-390px) taşmasını engelle */
+  .avatar-card-inner {
+    width: min(300px, calc(100vw - 36px));
+    height: 340px;
+    padding: 12px;
+    border-radius: 26px;
+  }
+
+  .floating-badge {
+    padding: 8px 12px;
+    gap: 8px;
+  }
+
+  .badge-icon {
+    width: 30px;
+    height: 30px;
+    font-size: 0.9rem;
+  }
+
+  .badge-number {
+    font-size: 0.88rem;
+  }
+
+  .badge-text {
+    font-size: 0.68rem;
+  }
+
+  .badge-top-left {
+    left: 4px;
+    top: 8px;
+  }
+
+  .badge-bottom-right {
+    right: 4px;
+    bottom: 14px;
+  }
+
+  .badge-bottom-left {
+    left: 8px;
+    bottom: -14px;
+  }
+
+  /* Kart içi dolguları (padding) dar ekranlara uyarla */
+  .about-story,
+  .contact-form-panel,
+  .cv-highlight-card,
+  .timeline-content {
+    padding: 22px 18px;
+  }
+
+  .about-info-grid {
+    padding: 16px;
+    margin: 20px 0;
+  }
+
+  /* Kompakt Üst Navbar & Kompakt Mobil Çekmece (Drawer) */
   .navbar-wrapper {
-    top: 10px;
+    top: 8px;
     z-index: 1100;
   }
 
   .navbar-container {
-    width: 94%;
-    padding: 8px 12px;
+    width: calc(100% - 24px);
+    max-width: 540px;
+    padding: 7px 14px;
     gap: 8px;
-    background: rgba(13, 19, 34, 0.94);
+    background: rgba(13, 19, 34, 0.96);
   }
 
   [data-theme="light"] .navbar-container {
-    background: rgba(255, 255, 255, 0.96);
+    background: rgba(255, 255, 255, 0.97);
   }
 
   .brand-logo {
-    font-size: 1.2rem;
+    font-size: 1.18rem;
     flex-shrink: 0;
   }
 
   .logo-suffix {
-    font-size: 0.95rem;
+    font-size: 0.92rem;
   }
 
   .nav-actions {
-    gap: 8px;
+    gap: 6px;
     flex-shrink: 0;
   }
 
-  /* Dil ve CV butonları mobilde menü (drawer) içinde zaten mevcut */
+  /* Dil ve CV butonları mobilde menü (drawer) içinde mevcut */
   .nav-actions .lang-switch-btn,
   .nav-actions #open-cv-btn {
     display: none;
   }
 
-  .nav-actions .icon-btn {
-    width: 40px;
-    height: 40px;
+  .nav-actions .icon-btn,
+  .mobile-menu-btn {
+    width: 36px;
+    height: 36px;
   }
 
   .mobile-menu-btn {
     display: flex;
     flex-shrink: 0;
+    padding: 7px;
   }
 
   .mobile-drawer {
     display: flex;
-    left: 3%;
-    width: 94%;
-    max-height: calc(100vh - 110px);
-    max-height: calc(100dvh - 110px);
+    top: calc(100% + 8px);
+    left: 12px;
+    right: 12px;
+    width: auto;
+    padding: 12px 14px;
+    gap: 6px;
+    max-height: calc(100vh - 80px);
+    max-height: calc(100dvh - 80px);
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
     background: #0d1322;
     visibility: hidden;
-    transition: transform 0.25s ease, opacity 0.25s ease, visibility 0s linear 0.25s;
+    transition: transform 0.22s ease, opacity 0.22s ease, visibility 0s linear 0.22s;
   }
 
   [data-theme="light"] .mobile-drawer {
@@ -3892,5 +4067,22 @@ textarea:focus-visible {
   .mobile-drawer.open {
     visibility: visible;
     transition-delay: 0s;
+  }
+
+  .mobile-lang-row {
+    padding: 8px 12px;
+    margin: 2px 0 4px;
+    font-size: 0.86rem;
+  }
+
+  .mobile-nav-link {
+    padding: 9px 12px;
+    font-size: 0.9rem;
+    gap: 10px;
+  }
+
+  .mobile-drawer-socials {
+    padding-top: 8px;
+    gap: 14px;
   }
 }
