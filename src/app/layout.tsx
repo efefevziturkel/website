@@ -3,24 +3,28 @@ import './globals.css';
 import { PortfolioProvider } from '@/context/PortfolioContext';
 
 export const metadata: Metadata = {
-  title: 'Efe Türkel | Veri Bilimi & Veri Analitiği | Bilgisayar Mühendisliği Öğrencisi',
+  title: 'Efe Fevzi Türkel | Veri Bilimi, İş Zekası & Finansal Risk Analitiği Portfolyosu',
   description:
-    "İstanbul Nişantaşı Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisi Efe Türkel'in Veri Bilimi, Veri Analizi, Makine Öğrenmesi ve İş Zekası (Power BI/SQL) portfolyosu.",
+    "İstanbul Nişantaşı Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisi Efe Fevzi Türkel'in Veri Bilimi, Finansal Risk Analitiği, Makine Öğrenmesi, SQL ve İş Zekası (Power BI / Excel) portfolyosu.",
   keywords: [
+    'Efe Fevzi Türkel',
     'Efe Türkel',
     'veri bilimi',
     'veri analizi',
+    'kredi risk analitiği',
+    'finansal risk analizi',
     'data science',
     'data analyst',
     'machine learning',
     'python',
     'SQL',
+    'Power BI',
     'Nişantaşı Üniversitesi',
     'bilgisayar mühendisliği',
     'portfolyo',
     'CV',
   ],
-  authors: [{ name: 'Efe Türkel' }],
+  authors: [{ name: 'Efe Fevzi Türkel' }],
   referrer: 'strict-origin-when-cross-origin',
   alternates: {
     canonical: 'https://efefevziturkel.github.io/website/',
@@ -35,11 +39,11 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     url: 'https://efefevziturkel.github.io/website/',
-    siteName: 'Efe Fevzi Türkel | Veri Bilimi Portfolyosu',
+    siteName: 'Efe Fevzi Türkel | Veri Bilimi & Risk Analitiği Portfolyosu',
     locale: 'tr_TR',
-    title: 'Efe Türkel | Veri Bilimi & Veri Analitiği Portfolyosu',
+    title: 'Efe Fevzi Türkel | Veri Bilimi & Finansal Risk Analitiği Portfolyosu',
     description:
-      'Veri analizi, makine öğrenmesi modelleri, SQL veritabanı analitiği ve Power BI dashboard çalışmaları.',
+      'Efe Fevzi Türkel: Veri analizi, kredi risk analitiği, makine öğrenmesi modelleri, SQL veritabanı mimarisi ve Power BI / Excel dashboard projeleri.',
     images: [
       {
         url: 'https://efefevziturkel.github.io/website/assets/avatar.jpg',
@@ -48,9 +52,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Efe Türkel | Veri Bilimi & Veri Analitiği Portfolyosu',
+    title: 'Efe Fevzi Türkel | Veri Bilimi & Finansal Risk Analitiği Portfolyosu',
     description:
-      'Veri analizi, makine öğrenmesi modelleri, SQL veritabanı analitiği ve Power BI dashboard çalışmaları.',
+      'Efe Fevzi Türkel: Veri analizi, kredi risk analitiği, makine öğrenmesi modelleri, SQL veritabanı mimarisi ve Power BI / Excel dashboard projeleri.',
     images: ['https://efefevziturkel.github.io/website/assets/avatar.jpg'],
   },
 };
