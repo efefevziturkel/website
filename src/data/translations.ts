@@ -24,7 +24,7 @@ export const CV_PDF_MAP: Readonly<Record<Language, string>> = Object.freeze({
 export const translations = {
   tr: {
     // Page Title
-    pageTitle: "Efe Türkel | Veri Bilimi & Veri Analitiği | Bilgisayar Mühendisliği Öğrencisi",
+    pageTitle: "Efe Fevzi Türkel | Veri Bilimi, İş Zekası & Finansal Risk Analitiği Portfolyosu",
 
     // Navigation
     navHome: "Başlangıç",
@@ -339,7 +339,7 @@ export const translations = {
 
   en: {
     // Page Title
-    pageTitle: "Efe Türkel | Data Science & Risk Analytics | Computer Engineering Student",
+    pageTitle: "Efe Fevzi Türkel | Data Science, BI & Financial Risk Analytics Portfolio",
 
     // Navigation
     navHome: "Home",
