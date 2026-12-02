@@ -1,12 +1,13 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import { usePortfolio } from '@/context/PortfolioContext';
 
 type ProjectFilter = 'all' | 'risk' | 'ecommerce' | 'sql';
 
 export function ProjectsAndCv() {
-  const { t, activeCvUrl, activeCvDownloadName, openProjectModal } = usePortfolio();
+  const { lang, t, activeCvUrl, activeCvDownloadName, openProjectModal } = usePortfolio();
   const [activeFilter, setActiveFilter] = useState<ProjectFilter>('all');
 
   const tabs: { id: ProjectFilter; label: string }[] = [
@@ -109,15 +110,23 @@ export function ProjectsAndCv() {
                     href="#projects"
                     className="project-link project-live-demo"
                     data-project="1"
-                    title="Detaylı İncele"
+                    title="Hızlı Önizleme"
                     onClick={(e) => {
                       e.preventDefault();
                       openProjectModal('1');
                     }}
                   >
-                    <i className="fa-solid fa-arrow-up-right-from-square"></i>{' '}
+                    <i className="fa-regular fa-eye"></i>{' '}
                     <span>{t.projBtnDetail}</span>
                   </a>
+                  <Link
+                    href="/projeler/kredi-risk-analitigi/"
+                    className="project-link"
+                    title="Vaka Analizi Sayfası"
+                  >
+                    <i className="fa-solid fa-arrow-up-right-from-square"></i>{' '}
+                    <span>{lang === 'en' ? 'Case Study' : 'Vaka Analizi'}</span>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -178,15 +187,23 @@ export function ProjectsAndCv() {
                     href="#projects"
                     className="project-link project-live-demo"
                     data-project="2"
-                    title="Detaylı İncele"
+                    title="Hızlı Önizleme"
                     onClick={(e) => {
                       e.preventDefault();
                       openProjectModal('2');
                     }}
                   >
-                    <i className="fa-solid fa-arrow-up-right-from-square"></i>{' '}
+                    <i className="fa-regular fa-eye"></i>{' '}
                     <span>{t.projBtnDetail}</span>
                   </a>
+                  <Link
+                    href="/projeler/e-ticaret-satis-analitigi/"
+                    className="project-link"
+                    title="Vaka Analizi Sayfası"
+                  >
+                    <i className="fa-solid fa-arrow-up-right-from-square"></i>{' '}
+                    <span>{lang === 'en' ? 'Case Study' : 'Vaka Analizi'}</span>
+                  </Link>
                 </div>
               </div>
             </div>
