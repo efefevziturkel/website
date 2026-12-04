@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { usePortfolio } from '@/context/PortfolioContext';
 
-type ProjectFilter = 'all' | 'risk' | 'ecommerce' | 'sql';
+type ProjectFilter = 'all' | 'risk' | 'ecommerce' | 'sql' | 'web';
 
 export function ProjectsAndCv() {
   const { lang, t, activeCvUrl, activeCvDownloadName, openProjectModal } = usePortfolio();
@@ -15,10 +15,12 @@ export function ProjectsAndCv() {
     { id: 'risk', label: t.projTabRisk },
     { id: 'ecommerce', label: t.projTabEcom },
     { id: 'sql', label: t.projTabSql },
+    { id: 'web', label: t.projTabWeb },
   ];
 
   const showProj1 = activeFilter === 'all' || activeFilter === 'risk' || activeFilter === 'sql';
   const showProj2 = activeFilter === 'all' || activeFilter === 'ecommerce' || activeFilter === 'sql';
+  const showProj3 = activeFilter === 'all' || activeFilter === 'web';
 
   return (
     <>
@@ -198,6 +200,84 @@ export function ProjectsAndCv() {
                   </a>
                   <Link
                     href="/projeler/e-ticaret-satis-analitigi/"
+                    className="project-link"
+                    title="Vaka Analizi Sayfası"
+                  >
+                    <i className="fa-solid fa-arrow-up-right-from-square"></i>{' '}
+                    <span>{lang === 'en' ? 'Case Study' : 'Vaka Analizi'}</span>
+                  </Link>
+                </div>
+              </div>
+            </div>
+
+            {/* Project 3: Portfolio Platform (This Website) */}
+            <div
+              className="project-card glass-panel reveal active"
+              data-category="web nextjs ai"
+              style={{ display: showProj3 ? 'flex' : 'none' }}
+            >
+              <div className="project-img-wrapper">
+                <img
+                  src="assets/desk_scene.jpg"
+                  alt="Veri Bilimi ve Risk Analitiği Portfolyo Platformu (Next.js)"
+                  className="project-img"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="project-overlay">
+                  <button
+                    type="button"
+                    className="project-quick-view-btn"
+                    data-project="3"
+                    onClick={() => openProjectModal('3')}
+                  >
+                    <i className="fa-regular fa-eye"></i> <span>{t.projBtnDetail}</span>
+                  </button>
+                </div>
+                <span className="project-category-badge">{t.proj3Badge}</span>
+              </div>
+              <div className="project-body">
+                <div className="project-meta">
+                  <span className="project-featured-star">
+                    <i className="fa-solid fa-wand-magic-sparkles"></i>{' '}
+                    <span>{t.proj3Featured}</span>
+                  </span>
+                  <span className="project-date">2026</span>
+                </div>
+                <h3 className="project-title">{t.proj3Title}</h3>
+                <p className="project-desc">{t.proj3Desc}</p>
+                <div className="project-tags">
+                  <span>{t.p3Tag1}</span>
+                  <span>{t.p3Tag2}</span>
+                  <span>{t.p3Tag3}</span>
+                  <span>{t.p3Tag4}</span>
+                  <span>{t.p3Tag5}</span>
+                </div>
+                <div className="project-card-footer">
+                  <a
+                    href="https://github.com/efefevziturkel/website"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="project-link"
+                    title="GitHub Deposu"
+                  >
+                    <i className="fa-brands fa-github"></i> <span>{t.projBtnCode}</span>
+                  </a>
+                  <a
+                    href="#projects"
+                    className="project-link project-live-demo"
+                    data-project="3"
+                    title="Hızlı Önizleme"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      openProjectModal('3');
+                    }}
+                  >
+                    <i className="fa-regular fa-eye"></i>{' '}
+                    <span>{t.projBtnDetail}</span>
+                  </a>
+                  <Link
+                    href="/projeler/kisisel-portfolyo-platformu/"
                     className="project-link"
                     title="Vaka Analizi Sayfası"
                   >

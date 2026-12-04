@@ -193,6 +193,11 @@ export const translations = {
     p2Tag3: "Excel Çoklu Pivot",
     p2Tag4: "Operasyonel Kayıp & İade",
     p2Tag5: "Bölgesel Ciro Analizi",
+    p3Tag1: "Next.js 15 & React 19",
+    p3Tag2: "TypeScript & SEO (SSG)",
+    p3Tag3: "AI-Assisted Engineering",
+    p3Tag4: "İnteraktif Kanvas & 3B",
+    p3Tag5: "CSP & XSS Güvenliği",
 
     // Experience Section
     expTag: "Akademik & Proje Yolculuğum",
@@ -241,6 +246,7 @@ export const translations = {
     projTabRisk: "Kredi & Risk Analitiği",
     projTabEcom: "E-Ticaret & Satış",
     projTabSql: "SQL & Modelleme",
+    projTabWeb: "Web & AI (Next.js)",
 
     proj1Badge: "Finansal Risk / SQL & Excel",
     proj1Featured: "Öne Çıkan",
@@ -253,6 +259,11 @@ export const translations = {
     proj2Featured: "Yeni",
     proj2Title: "E-Ticaret Satış & Operasyonel Analitik Paneli",
     proj2Desc: "İlişkisel veritabanı (FK) mimarisiyle ham e-ticaret satış, sipariş ve müşteri verilerini SQL ile işleyen; Excel üzerinde dinamik çoklu Pivot Table ve Dilimleyicilerle kârlılık, iade matrisi (%0 giyim, %25 ev yaşam fire) ve bölgesel ciro dağılımını sunan analitik karar destek paneli.",
+
+    proj3Badge: "Web & AI / Next.js & TypeScript",
+    proj3Featured: "Canlı Ürün",
+    proj3Title: "Veri Bilimi & Risk Analitiği Portfolyo Platformu",
+    proj3Desc: "Next.js 15 (App Router), React 19, TypeScript ve yapay zeka destekli mühendislik (AI-Assisted Engineering) ile inşa edilen; çift dilli (TR/EN), karanlık/aydınlık temalı, canlı veri kanvası, 3B çoklu monitör sahnesi, SEO vaka analizi sayfaları ve 21 aşamalı güvenlik testine sahip canlı web platformu.",
 
     // CV Section
     cvTag: "Özgeçmiş Dokümanı",
@@ -527,6 +538,11 @@ export const translations = {
     p2Tag3: "Excel Multi-Pivots",
     p2Tag4: "Operational Loss & Returns",
     p2Tag5: "Regional Revenue Distribution",
+    p3Tag1: "Next.js 15 & React 19",
+    p3Tag2: "TypeScript & SEO (SSG)",
+    p3Tag3: "AI-Assisted Engineering",
+    p3Tag4: "Interactive Canvas & 3D",
+    p3Tag5: "CSP & XSS Security",
 
     // Experience Section
     expTag: "Academic & Career Path",
@@ -575,6 +591,7 @@ export const translations = {
     projTabRisk: "Credit & Risk Analytics",
     projTabEcom: "E-Commerce & Sales",
     projTabSql: "SQL & Modeling",
+    projTabWeb: "Web & AI (Next.js)",
 
     proj1Badge: "Financial Risk / SQL & Excel",
     proj1Featured: "Featured",
@@ -587,6 +604,11 @@ export const translations = {
     proj2Featured: "Recent",
     proj2Title: "E-Commerce Sales & Operational Analytics Dashboard",
     proj2Desc: "Relational database (FK) pipeline processing raw sales, order, and customer records via SQL. Interactive Excel dashboard featuring dynamic Pivot Tables and slicers to evaluate net margin, return matrices (0% apparel, 25% home/living loss), and regional revenue concentration.",
+
+    proj3Badge: "Web & AI / Next.js & TypeScript",
+    proj3Featured: "Live Product",
+    proj3Title: "Data Science & Risk Analytics Portfolio Platform",
+    proj3Desc: "Live web platform engineered with Next.js 15 (App Router), React 19, TypeScript, and AI-assisted workflows—featuring bilingual (TR/EN) state management, dark/light WCAG AA theming, real-time analytics canvas, 3D multi-monitor scene, SSG SEO case studies, and automated CI/CD deployment.",
 
     // CV Section
     cvTag: "Resume Document",
@@ -761,6 +783,40 @@ export const projectModalData: Readonly<Record<string, Readonly<Record<Language,
       ],
       tech: ['SQL (Foreign Key & JOINs)', 'Excel Dynamic Dashboard', 'Pivot Tables', 'Operational Metrics', 'Data Wrangling', 'Profitability Modeling'],
       github: 'https://github.com/efefevziturkel/ecommerce-sales-sql-excel',
+      githubBtnText: 'Open GitHub Repository & Inspect Code'
+    }
+  },
+  '3': {
+    tr: {
+      title: 'Veri Bilimi & Risk Analitiği Portfolyo Platformu',
+      category: 'Web & AI / Next.js 15 & TypeScript',
+      image: 'assets/desk_scene.jpg',
+      description: 'Şu an incelemekte olduğunuz bu platform; Next.js 15 (App Router), React 19, TypeScript ve yapay zeka destekli yazılım mühendisliği (AI-Assisted Engineering) iş akışlarıyla sıfırdan tasarlanıp yayına alınmış uçtan uca bir web projesidir. Hem veri bilimi projelerini sergilemek hem de modern frontend, SEO ve istemci güvenliği standartlarını pratiğe dökmek amacıyla geliştirilmiştir.',
+      features: [
+        'Next.js 15 App Router & Statik Üretim (SSG): Dinamik proje vaka analizi sayfaları, otomatik sitemap.xml, robots.txt ve JSON-LD (Person & TechArticle) SEO mimarisi',
+        'Çift Dil (TR/EN) & Akıllı CV Yönlendirici: Sayfa yenilenmeden tüm arayüzü ve indirilebilir Türkçe/İngilizce PDF CV bağlantısını anında güncelleyen React Context yapısı',
+        'İnteraktif Veri Kanvası & 3B Sahne: Fare hareketlerine duyarlı parçacık ağı, canlı finansal regresyon/mum grafiği kanvası ve 3 monitörlü kod akış sahnesi',
+        'UI/UX & Mobil Performans Optimizasyonu: WCAG AA aydınlık/karanlık tema kontrastı, prefers-reduced-motion desteği ve telefonlarda sıfır takılma/taşma için özel GPU/kanvas kısıtlamaları',
+        'Kurumsal İstemci Güvenliği & CI/CD: XSS korumalı SafeRichText render motoru, CSP & SRI başlıkları, honeypot/rate-limit korumalı Formspree API ve GitHub Actions otomatik yayını'
+      ],
+      tech: ['Next.js 15 (App Router)', 'React 19 & TypeScript', 'AI-Assisted Engineering', 'Modern CSS3 & UI/UX', 'SEO & JSON-LD', 'GitHub Actions CI/CD'],
+      github: 'https://github.com/efefevziturkel/website',
+      githubBtnText: 'GitHub Deposunu Aç & Kodları İncele'
+    },
+    en: {
+      title: 'Data Science & Risk Analytics Portfolio Platform',
+      category: 'Web & AI / Next.js 15 & TypeScript',
+      image: 'assets/desk_scene.jpg',
+      description: 'The live platform you are currently browsing—architected and shipped end-to-end with Next.js 15 (App Router), React 19, TypeScript, and AI-assisted engineering workflows. Built to showcase quantitative analytics projects while applying modern frontend architecture, technical SEO, and client-side security best practices.',
+      features: [
+        'Next.js 15 App Router & Static Site Generation (SSG): Dedicated SEO case-study routes, automated sitemap.xml, robots.txt, and JSON-LD (Person & TechArticle) structured data',
+        'Bilingual (TR/EN) Engine & Dynamic Resume Router: Instant React Context language switching synchronized with localized TR/EN PDF resume links',
+        'Interactive Analytics Canvas & 3D Stage: Live regression/candlestick data canvas, neural particle network, and animated 3-monitor code showcase',
+        'UI/UX & Mobile Performance Optimization: WCAG AA dark/light contrast tokens, prefers-reduced-motion support, and mobile-specific GPU/canvas throttling',
+        'Client-Side Security & CI/CD: XSS-safe SafeRichText renderer, CSP & SRI policies, honeypot/rate-limited Formspree integration, and automated GitHub Actions deployment'
+      ],
+      tech: ['Next.js 15 (App Router)', 'React 19 & TypeScript', 'AI-Assisted Engineering', 'Modern CSS3 & UI/UX', 'Technical SEO & JSON-LD', 'GitHub Actions CI/CD'],
+      github: 'https://github.com/efefevziturkel/website',
       githubBtnText: 'Open GitHub Repository & Inspect Code'
     }
   }

@@ -233,6 +233,106 @@ INNER JOIN urunler u ON u.urun_id = s.urun_id
 GROUP BY m.sehir, u.kategori
 ORDER BY toplam_ciro DESC;`,
   },
+  {
+    slug: 'kisisel-portfolyo-platformu',
+    id: '3',
+    datePublished: '2026-12-04',
+    seoTitle: 'Veri Bilimi & Risk Analitiği Portfolyo Platformu (Next.js) | Efe Fevzi Türkel',
+    seoDescription:
+      'Next.js 15 (App Router), React 19, TypeScript ve AI-Assisted Engineering ile geliştirilen çift dilli, SEO uyumlu, etkileşimli veri kanvaslı ve GitHub Actions CI/CD destekli portfolyo platformu vaka analizi.',
+    seoKeywords: [
+      'Efe Fevzi Türkel',
+      'Next.js 15 portfolyo',
+      'React 19 TypeScript web sitesi',
+      'AI-Assisted Engineering',
+      'statik site SEO Next.js',
+      'glassmorphism UI UX tasarım',
+      'GitHub Actions otomatik yayın',
+    ],
+    image: 'assets/desk_scene.jpg',
+    ogImage: `${SITE_URL}/assets/desk_scene.jpg`,
+    github: 'https://github.com/efefevziturkel/website',
+    category: 'Web & AI • Next.js 15 & TypeScript',
+    title: 'Veri Bilimi & Risk Analitiği Portfolyo Platformu',
+    subtitle:
+      'Next.js 15 (App Router), React 19, TypeScript ve yapay zeka destekli mühendislik iş akışlarıyla uçtan uca geliştirilen canlı web platformu.',
+    problemStatement:
+      'Veri bilimi ve finansal risk projelerini yalnızca statik GitHub depolarında bırakmak yerine; teknik derinliği, çok dilli iletişim becerisini (TR/EN), görsel analitik estetiğini ve modern yazılım mühendisliği standartlarını tek bir hızlı, mobil uyumlu ve Google aramalarında üst sıralara çıkabilen platformda sergilemek hedeflendi.',
+    architectureSummary:
+      'Saf HTML/CSS/JS olarak başlayan mimari, Next.js 15 App Router, React 19 ve TypeScript yapısına geçirildi. Statik dışa aktarma (output: export) ile GitHub Pages üzerinde sıfır sunucu maliyetiyle çalışan platform; React Context tabanlı çift dil/tema yönetimi, XSS korumalı SafeRichText bileşeni, dinamik SSG vaka analizi sayfaları ve GitHub Actions otomatik CI/CD hattı ile kurgulandı.',
+    highlights: [
+      {
+        label: 'Mimari & Hız',
+        value: 'Next.js 15 SSG',
+        detail: 'Önceden derlenmiş statik HTML/CSS/JS, 140 kB altında ilk yükleme',
+      },
+      {
+        label: 'Dil & Erişilebilirlik',
+        value: 'TR / EN & WCAG AA',
+        detail: 'Anlık dil değişimi, dinamik CV PDF yönlendirici ve aydınlık/karanlık tema',
+      },
+      {
+        label: 'Güvenlik & Otomasyon',
+        value: '21/21 Test',
+        detail: 'CSP, SRI, XSS koruması, honeypot form ve GitHub Actions CI/CD',
+      },
+    ],
+    methodologySteps: [
+      {
+        step: '01',
+        title: 'Next.js 15 App Router & Modüler Bileşen Mimarisi',
+        description:
+          'Monolitik HTML/JS yapısı; Navbar, HeroScene, CanvasBackground, Skills, ProjectsAndCv ve ModalsAndFx gibi izole TypeScript React bileşenlerine ayrıldı.',
+      },
+      {
+        step: '02',
+        title: 'AI-Assisted Engineering & UI/UX Optimizasyonu',
+        description:
+          'Yapay zeka kodlama ajanları ve UI/UX tasarım kurallarıyla aydınlık mod kontrastı (WCAG AA), prefers-reduced-motion desteği ve telefonlarda sıfır taşma/donma sağlayan mobil performans optimizasyonları uygulandı.',
+      },
+      {
+        step: '03',
+        title: 'Teknik SEO & Statik Vaka Analizi Sayfaları',
+        description:
+          'generateStaticParams ile her proje için ayrı SEO sayfaları, otomatik sitemap.xml, robots.txt, JSON-LD (Person & TechArticle) ve Google Search Console doğrulaması kuruldu.',
+      },
+      {
+        step: '04',
+        title: 'İstemci Güvenliği & GitHub Actions CI/CD',
+        description:
+          'dangerouslySetInnerHTML yerine güvenli SafeRichText, Formspree için 60 sn rate-limit + CRLF temizliği ve her git push sonrası otomatik derleyip yayınlayan GitHub Actions iş akışı eklendi.',
+      },
+    ],
+    keyTakeaways: [
+      'Yapay zeka destekli mühendislik (AI-Assisted Engineering) süreçlerinin doğru mimari yönlendirmeyle ürün geliştirme hızını ve kod kalitesini katlayabildiği canlı bir ürünle kanıtlandı.',
+      'Mobil cihazlarda ağır kanvas katmanları ve backdrop-filter efektleri koşullu olarak hafifletilerek hem estetik hem de akıcı kaydırma deneyimi bir arada sağlandı.',
+      'GitHub Pages + Next.js statik dışa aktarma (SSG) kombinasyonu sayesinde sıfır barındırma maliyetiyle kurumsal düzeyde hız, güvenlik ve SEO elde edildi.',
+    ],
+    techStack: [
+      'Next.js 15 (App Router)',
+      'React 19 & TypeScript',
+      'AI-Assisted Engineering',
+      'Modern CSS3 (Glassmorphism & Bento)',
+      'HTML5 Canvas & 3D CSS',
+      'Technical SEO & JSON-LD',
+      'GitHub Actions CI/CD',
+    ],
+    sqlSnippetTitle: 'Örnek Next.js Statik Export & GitHub Pages Yapılandırması',
+    sqlSnippet: `/** @type {import('next').NextConfig} */
+const isGithubPages = process.env.GITHUB_PAGES === 'true';
+
+const nextConfig = {
+  output: 'export',
+  trailingSlash: true,
+  basePath: isGithubPages ? '/website' : '',
+  assetPrefix: isGithubPages ? '/website/' : '',
+  images: { unoptimized: true },
+  poweredByHeader: false,
+  reactStrictMode: true,
+};
+
+export default nextConfig;`,
+  },
 ];
 
 export function getProjectBySlug(slug: string): ProjectCaseStudy | undefined {
