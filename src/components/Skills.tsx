@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import { usePortfolio } from '@/context/PortfolioContext';
 
-type SkillFilter = 'all' | 'analysis' | 'ml' | 'sql' | 'bi' | 'tools';
+type SkillFilter = 'all' | 'analysis' | 'ml' | 'sql' | 'bi' | 'webai' | 'tools';
 
 export function Skills() {
   const { t } = usePortfolio();
@@ -15,6 +15,7 @@ export function Skills() {
     { id: 'ml', label: t.skillTabMl },
     { id: 'sql', label: t.skillTabSql },
     { id: 'bi', label: t.skillTabBi },
+    { id: 'webai', label: t.skillTabWebAi },
     { id: 'tools', label: t.skillTabTools },
   ];
 
@@ -99,6 +100,33 @@ export function Skills() {
       sub: t.skill9Sub,
       pct: '88%',
       tags: [t.skill9Tag1, t.skill9Tag2, t.skill9Tag3],
+    },
+    {
+      category: 'webai' as const,
+      iconBoxClass: 'web-color',
+      icon: 'fa-solid fa-code',
+      title: t.skill10Title,
+      sub: t.skill10Sub,
+      pct: '86%',
+      tags: [t.skill10Tag1, t.skill10Tag2, t.skill10Tag3],
+    },
+    {
+      category: 'webai' as const,
+      iconBoxClass: 'uiux-color',
+      icon: 'fa-solid fa-layer-group',
+      title: t.skill11Title,
+      sub: t.skill11Sub,
+      pct: '85%',
+      tags: [t.skill11Tag1, t.skill11Tag2, t.skill11Tag3],
+    },
+    {
+      category: 'webai' as const,
+      iconBoxClass: 'ai-color',
+      icon: 'fa-solid fa-wand-magic-sparkles',
+      title: t.skill12Title,
+      sub: t.skill12Sub,
+      pct: '91%',
+      tags: [t.skill12Tag1, t.skill12Tag2, t.skill12Tag3],
     },
   ];
 

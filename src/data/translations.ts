@@ -75,7 +75,7 @@ export const translations = {
     aboutStoryTitle: "Verinin Diliyle Konuşuyor, Değer Üretiyorum",
     aboutP1: "Merhaba! Ben <strong>Efe Fevzi Türkel</strong>. Ekim 2024 yılından bu yana <strong>İstanbul Nişantaşı Üniversitesi Bilgisayar Mühendisliği</strong> bölümünde lisans eğitimime (şu an 3. sınıf) devam ediyorum.",
     aboutP2: "Mühendislik eğitimimdeki temel odak noktam; <strong>Veri Analitiği, İlişkisel Veritabanı Mimarisi ve Finansal Karar Destek Sistemleri</strong>dir. SQL, Python (Pandas, NumPy) ve Excel araçlarını etkin kullanarak büyük veri kümelerini analiz ediyor; özellikle <strong>kredi risk analitiği, temerrüt (NPL) segmentasyonu ve portföy kârlılık metrikleri</strong> üzerine yoğunlaşıyorum.",
-    aboutP3: "Aynı zamanda Mart 2025 - Kasım 2026 döneminde <strong>OPET</strong> bünyesindeki görevimle dinamik ve yüksek tempolu çalışma ortamında operasyonel süreç yönetimi, vardiya sorumluluğu ve güçlü iş disiplini deneyimi kazandım. <strong>Coderspace</strong> onaylı <em>Veri Bilimi ve Yapay Zeka Sertifikası</em> sahibiyim.",
+    aboutP3: "Aynı zamanda Mart 2025 - Kasım 2026 döneminde <strong>OPET</strong> bünyesindeki görevimle dinamik ve yüksek tempolu çalışma ortamında operasyonel süreç yönetimi, vardiya sorumluluğu ve güçlü iş disiplini deneyimi kazandım. <strong>Coderspace</strong> onaylı <em>Veri Bilimi ve Yapay Zeka Sertifikası</em> sahibiyim. Ayrıca <strong>yapay zeka destekli geliştirme iş akışlarını (AI-Assisted Engineering)</strong> ve modern web teknolojilerini (<strong>Next.js, React, HTML5/CSS3</strong>) etkin biçimde yöneterek uçtan uca dijital ürünler ve interaktif arayüzler tasarlıyorum.",
 
     infoUnivLabel: "Üniversite:",
     infoUnivVal: "İstanbul Nişantaşı Üniversitesi",
@@ -112,6 +112,7 @@ export const translations = {
     skillTabMl: "Makine Öğrenmesi (ML)",
     skillTabSql: "SQL & Veritabanı",
     skillTabBi: "Görselleştirme & BI",
+    skillTabWebAi: "Web & Yapay Zeka (AI)",
     skillTabTools: "Araçlar & Kütüphaneler",
 
     // Skills Detail Cards
@@ -164,6 +165,24 @@ export const translations = {
     skill9Tag1: "Pivot Tablolar",
     skill9Tag2: "XLOOKUP / Düşeyara",
     skill9Tag3: "Veri Özetleme",
+
+    skill10Title: "Next.js, React & Modern Web",
+    skill10Sub: "Uçtan Uca Web Mimarisi & SEO",
+    skill10Tag1: "Next.js & React",
+    skill10Tag2: "HTML5 / TypeScript",
+    skill10Tag3: "Statik Yayın & SEO",
+
+    skill11Title: "UI/UX Tasarım & Duyarlı Arayüzler",
+    skill11Sub: "Modern Arayüz & Mobil Optimizasyon",
+    skill11Tag1: "Modern CSS3",
+    skill11Tag2: "UI/UX Tasarım Sistemleri",
+    skill11Tag3: "Responsive & WCAG",
+
+    skill12Title: "Yapay Zeka Destekli Geliştirme (AI)",
+    skill12Sub: "Prompt Mühendisliği & AI İş Akışları",
+    skill12Tag1: "AI Kodlama Ajanları",
+    skill12Tag2: "Prompt Mühendisliği",
+    skill12Tag3: "Hızlı Ürün Geliştirme",
 
     // Project tags
     p1Tag3: "Dinamik KPI Kartları",
@@ -390,7 +409,7 @@ export const translations = {
     aboutStoryTitle: "Speaking the Language of Data, Creating Quantifiable Value",
     aboutP1: "Hello! I am <strong>Efe Fevzi Türkel</strong>. Since October 2024, I have been pursuing my Bachelor of Science degree (currently junior year) in <strong>Computer Engineering at Istanbul Nişantaşı University</strong>.",
     aboutP2: "My core concentration within engineering centers on <strong>Data Analytics, Relational Database Architecture, and Financial Decision-Support Systems</strong>. Leveraging SQL, Python (Pandas, NumPy), and advanced Excel modeling, I analyze large-scale datasets with special focus on <strong>credit risk analytics, non-performing loan (NPL) segmentation, and portfolio profitability metrics</strong>.",
-    aboutP3: "Additionally, during my operational experience at <strong>OPET</strong> (March 2025 - November 2026), I developed strong discipline in fast-paced operational environments, shift management, financial reconciliation, and crisis problem-solving. I hold an accredited <em>Data Science and Artificial Intelligence Certificate</em> from <strong>Coderspace</strong>.",
+    aboutP3: "Additionally, during my operational experience at <strong>OPET</strong> (March 2025 - November 2026), I developed strong discipline in fast-paced operational environments, shift management, financial reconciliation, and crisis problem-solving. I hold an accredited <em>Data Science and Artificial Intelligence Certificate</em> from <strong>Coderspace</strong>. Beyond analytics, I orchestrate <strong>AI-assisted engineering workflows</strong> alongside modern web technologies (<strong>Next.js, React, HTML5/CSS3</strong>) to design and ship end-to-end digital products and interactive interfaces.",
 
     infoUnivLabel: "University:",
     infoUnivVal: "Istanbul Nişantaşı University",
@@ -427,6 +446,7 @@ export const translations = {
     skillTabMl: "Machine Learning (ML)",
     skillTabSql: "SQL & Databases",
     skillTabBi: "Visualization & BI",
+    skillTabWebAi: "Web & AI Workflows",
     skillTabTools: "Tools & Libraries",
 
     // Skills Detail Cards
@@ -479,6 +499,24 @@ export const translations = {
     skill9Tag1: "Dynamic Pivots",
     skill9Tag2: "XLOOKUP / VLOOKUP",
     skill9Tag3: "Data Summarization",
+
+    skill10Title: "Next.js, React & Modern Web",
+    skill10Sub: "End-to-End Web Architecture & SEO",
+    skill10Tag1: "Next.js & React",
+    skill10Tag2: "HTML5 / TypeScript",
+    skill10Tag3: "Static Export & SEO",
+
+    skill11Title: "UI/UX Design & Responsive Interfaces",
+    skill11Sub: "Modern UI & Mobile Optimization",
+    skill11Tag1: "Modern CSS3",
+    skill11Tag2: "UI/UX Design Systems",
+    skill11Tag3: "Responsive & WCAG",
+
+    skill12Title: "AI-Assisted Software Engineering",
+    skill12Sub: "Prompt Engineering & AI Workflows",
+    skill12Tag1: "AI Coding Agents",
+    skill12Tag2: "Prompt Engineering",
+    skill12Tag3: "Rapid Prototyping",
 
     // Project tags
     p1Tag3: "Dynamic KPI Scorecards",

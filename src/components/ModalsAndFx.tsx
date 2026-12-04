@@ -417,7 +417,7 @@ export function ModalsAndFx() {
                 <strong>{t.cvSkillG1}</strong> <span>{t.cvSkillG1Val}</span>
               </div>
               <div className="cv-skill-group">
-                <strong>{t.cvSkillG2}</strong> Python, Pandas, NumPy, Jupyter, HTML
+                <strong>{t.cvSkillG2}</strong> Python, Pandas, NumPy, Jupyter, Next.js, React, HTML5/CSS3, AI-Assisted Engineering
               </div>
               <div className="cv-skill-group">
                 <strong>{t.cvSkillG3}</strong> <span>{t.cvSkillG3Val}</span>

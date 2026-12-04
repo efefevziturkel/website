@@ -1470,6 +1470,36 @@ h6 {
   background: rgba(249, 115, 22, 0.1);
 }
 
+.web-color {
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.12);
+}
+
+.uiux-color {
+  color: #c084fc;
+  background: rgba(192, 132, 252, 0.12);
+}
+
+.ai-color {
+  color: #2dd4bf;
+  background: rgba(45, 212, 191, 0.12);
+}
+
+[data-theme="light"] .web-color {
+  color: #0284c7;
+  background: rgba(2, 132, 199, 0.1);
+}
+
+[data-theme="light"] .uiux-color {
+  color: #7c3aed;
+  background: rgba(124, 58, 237, 0.1);
+}
+
+[data-theme="light"] .ai-color {
+  color: #0d9488;
+  background: rgba(13, 148, 136, 0.1);
+}
+
 .skill-info {
   flex-grow: 1;
 }

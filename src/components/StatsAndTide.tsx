@@ -63,6 +63,7 @@ export function StatsAndTide() {
     { dot: 'emerald', bold: 'PYTHON STACK', rest: ' // PANDAS · NUMPY · SCIKIT-LEARN' },
     { dot: 'amber', bold: 'DATA STREAM', rest: ' // 250K+ ROWS CLEANED & MODELED' },
     { dot: 'cyan', bold: 'BI & REPORTING', rest: ' // POWER BI · EXCEL PIVOT & SLICERS' },
+    { dot: 'emerald', bold: 'WEB & AI WORKFLOW', rest: ' // NEXT.JS · REACT · AI-ASSISTED ENGINEERING' },
     { dot: 'purple', bold: 'RDBMS SCHEMA', rest: ' // POSTGRESQL · MYSQL · FOREIGN KEY' },
   ];
 
