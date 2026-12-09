@@ -2,6 +2,16 @@
 
 import React, { useState, useRef } from 'react';
 import { usePortfolio, safeStorage } from '@/context/PortfolioContext';
+import {
+  IconArrowUpRight,
+  IconCheck,
+  IconDownload,
+  IconFile,
+  IconGithub,
+  IconLinkedin,
+  IconMail,
+  IconSend,
+} from './Icons';
 
 const FORMSPREE_ENDPOINT = 'https://formspree.io/f/maeelbre';
 const COOLDOWN_MS = 60000;
@@ -25,7 +35,9 @@ export function sanitizeField(val: string, singleLine: boolean): string {
 }
 
 export function ContactAndFooter() {
-  const { lang, t, activeCvUrl, showToast } = usePortfolio();
+  const { lang, t, activeCvUrl, activeCvDownloadName, openCvModal, showToast } = usePortfolio();
+  const isEn = lang === 'en';
+
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [subject, setSubject] = useState('');
@@ -45,7 +57,6 @@ export function ContactAndFooter() {
     e.preventDefault();
     if (isSubmitting) return;
 
-    // Anti-spam Honeypot check
     if (gotcha) {
       setName('');
       setEmail('');
@@ -55,7 +66,6 @@ export function ContactAndFooter() {
       return;
     }
 
-    // Persistent client-side rate limit (60s cooldown)
     const now = Date.now();
     const storedCooldown = Number(safeStorage.get(COOLDOWN_KEY)) || 0;
     const effectiveLastSubmit = Math.max(lastSubmitRef.current, storedCooldown);
@@ -64,10 +74,9 @@ export function ContactAndFooter() {
       now - effectiveLastSubmit < COOLDOWN_MS &&
       now >= effectiveLastSubmit
     ) {
-      const waitMsg =
-        lang === 'en'
-          ? 'Please wait a moment before sending another message.'
-          : 'Yeni bir mesaj göndermeden önce lütfen 1 dakika bekleyiniz.';
+      const waitMsg = isEn
+        ? 'Please wait a moment before sending another message.'
+        : 'Yeni bir mesaj göndermeden önce lütfen 1 dakika bekleyiniz.';
       showToast(waitMsg, 'warning');
       return;
     }
@@ -133,88 +142,153 @@ export function ContactAndFooter() {
   };
 
   return (
-    <>
-      {/* CONTACT SECTION */}
-      <section className="section contact-section" id="contact">
-        <div className="container">
-          {/* Section Header */}
-          <div className="section-header reveal">
-            <span className="section-tag">
-              <i className="fa-regular fa-paper-plane"></i> <span>{t.contactTag}</span>
-            </span>
-            <h2 className="section-title">
-              <span>{t.contactTitlePre}</span>
-              <span className="gradient-text">{t.contactTitleGrad}</span>
-            </h2>
-            <p className="section-subtitle">{t.contactSubtitle}</p>
+    <section className="room-inner room-contact" id="cv-section">
+      <div className="room-stage-bar">
+        <h2 className="stage-heading tabular">
+          <span className="stage-heading-num">STAGE 05</span>
+          {isEn ? '— RESUME VAULT & DIRECT CONTACT' : '— ÖZGEÇMİŞ KASASI & İLETİŞİM'}
+        </h2>
+
+        <span className="tunnel-end-stamp tabular">
+          © 2026 EFE FEVZİ TÜRKEL · STUDIO // EFE.DATA
+        </span>
+      </div>
+
+      {/* Compact Bilingual CV Vault Strip */}
+      <div className="cv-vault-bar">
+        <div>
+          <h3 className="cv-vault-title" style={{ marginTop: 0 }}>
+            {t.cvTitlePre}
+            {t.cvTitleGrad}
+          </h3>
+          <div className="cv-vault-file tabular" style={{ marginTop: '4px' }}>
+            PDF // {activeCvDownloadName} ({lang.toUpperCase()})
           </div>
+          <div className="cv-vault-checks">
+            <span className="cv-check-item">
+              <IconCheck size={13} />
+              <span>{t.cvFeat1}</span>
+            </span>
+            <span className="cv-check-item">
+              <IconCheck size={13} />
+              <span>{t.cvFeat2}</span>
+            </span>
+          </div>
+        </div>
 
-          <div className="contact-grid">
-            {/* Contact Info Cards & Social Hub */}
-            <div className="contact-info-panel reveal-left">
-              <div className="contact-card glass-panel">
-                <div className="contact-card-icon gh-color">
-                  <i className="fa-brands fa-github"></i>
-                </div>
-                <div className="contact-card-content">
-                  <span className="contact-label">GitHub</span>
-                  <a
-                    href="https://github.com/efefevziturkel"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="contact-value"
-                    id="contact-gh-link"
-                  >
-                    github.com/efefevziturkel
-                  </a>
-                </div>
-                <i className="fa-solid fa-chevron-right contact-arrow"></i>
-              </div>
+        <div className="cv-vault-actions-inline">
+          <a
+            href={activeCvUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-amber btn-compact"
+            id="cta-open-cv-btn"
+            data-cv-action="view"
+          >
+            <span>{isEn ? 'View PDF' : 'PDF Aç'}</span>
+            <IconArrowUpRight size={14} />
+          </a>
+          <a
+            href={activeCvUrl}
+            download={activeCvDownloadName}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-hairline btn-compact"
+            id="cta-download-cv-btn"
+            data-cv-action="download"
+          >
+            <IconDownload size={14} />
+            <span>{isEn ? 'Download' : 'İndir'}</span>
+          </a>
+          <button
+            type="button"
+            className="btn-hairline btn-compact"
+            onClick={openCvModal}
+          >
+            <IconFile size={14} />
+            <span>{isEn ? 'Summary' : 'Özet'}</span>
+          </button>
+        </div>
+      </div>
 
-              <div className="contact-card glass-panel">
-                <div className="contact-card-icon li-color">
-                  <i className="fa-brands fa-linkedin-in"></i>
-                </div>
-                <div className="contact-card-content">
-                  <span className="contact-label">LinkedIn</span>
-                  <a
-                    href="https://www.linkedin.com/in/efe-fevzi-t%C3%BCrkel"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="contact-value"
-                    id="contact-li-link"
-                  >
-                    linkedin.com/in/efe-fevzi-türkel
-                  </a>
-                </div>
-                <i className="fa-solid fa-chevron-right contact-arrow"></i>
-              </div>
+      {/* Contact Channels + Figma-Framed Contact Form */}
+      <div className="contact-studio-grid">
+        <div className="dossier-card-matte">
+          <h3 className="contact-headline">
+            {t.contactTitlePre}
+            {t.contactTitleGrad}
+          </h3>
+          <p className="contact-sub">{t.contactSubtitle}</p>
 
-              <div className="contact-card glass-panel">
-                <div className="contact-card-icon mail-color">
-                  <i className="fa-regular fa-envelope"></i>
-                </div>
-                <div className="contact-card-content">
-                  <span className="contact-label">{t.contactLabelEmail}</span>
-                  <a
-                    href="mailto:efefturkel@gmail.com"
-                    className="contact-value"
-                    id="contact-mail-link"
-                  >
-                    efefturkel@gmail.com
-                  </a>
-                </div>
-                <i className="fa-solid fa-chevron-right contact-arrow"></i>
-              </div>
+          <div className="channel-ledger">
+            <a
+              href="https://github.com/efefevziturkel"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="channel-row"
+              id="contact-gh-link"
+            >
+              <span className="channel-row-left">
+                <span className="channel-icon-cell">
+                  <IconGithub size={16} />
+                </span>
+                <span>
+                  <span className="channel-label">GitHub</span>
+                  <span className="channel-val">github.com/efefevziturkel</span>
+                </span>
+              </span>
+              <IconArrowUpRight size={15} />
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/efe-fevzi-t%C3%BCrkel"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="channel-row"
+              id="contact-li-link"
+            >
+              <span className="channel-row-left">
+                <span className="channel-icon-cell">
+                  <IconLinkedin size={16} />
+                </span>
+                <span>
+                  <span className="channel-label">LinkedIn</span>
+                  <span className="channel-val">linkedin.com/in/efe-fevzi-türkel</span>
+                </span>
+              </span>
+              <IconArrowUpRight size={15} />
+            </a>
+
+            <a
+              href="mailto:efefturkel@gmail.com"
+              className="channel-row"
+              id="contact-mail-link"
+            >
+              <span className="channel-row-left">
+                <span className="channel-icon-cell">
+                  <IconMail size={16} />
+                </span>
+                <span>
+                  <span className="channel-label">{t.contactLabelEmail}</span>
+                  <span className="channel-val">efefturkel@gmail.com</span>
+                </span>
+              </span>
+              <IconArrowUpRight size={15} />
+            </a>
+          </div>
+        </div>
+
+        <div className="contact-form-wrap">
+          <div className="figma-frame">
+            <span className="figma-handle tl" aria-hidden="true" />
+            <span className="figma-handle tr" aria-hidden="true" />
+            <span className="figma-handle bl" aria-hidden="true" />
+            <span className="figma-handle br" aria-hidden="true" />
+            <div className="figma-tag">
+              Component / Direct_Inquiry · TLS + Formspree
             </div>
 
-            {/* Interactive Contact Form */}
-            <div className="contact-form-panel glass-panel reveal-right">
-              <h3 className="form-title">
-                <i className="fa-regular fa-paper-plane text-glow"></i> <span>{t.formTitle}</span>
-              </h3>
-              <p className="form-desc">{t.formDesc}</p>
-
+            <div className="contact-form-inner">
               <form
                 id="contact-form"
                 action={FORMSPREE_ENDPOINT}
@@ -222,7 +296,6 @@ export function ContactAndFooter() {
                 noValidate
                 onSubmit={handleSubmit}
               >
-                {/* Anti-Spam Honeypot Field (Formspree) */}
                 <input
                   type="text"
                   name="_gotcha"
@@ -233,12 +306,11 @@ export function ContactAndFooter() {
                   autoComplete="off"
                 />
 
-                <div className="form-group">
-                  <label htmlFor="form-name">
-                    <span>{t.formLabelName}</span> <span className="required-star">*</span>
-                  </label>
-                  <div className="input-wrapper">
-                    <i className="fa-regular fa-user input-icon"></i>
+                <div className="form-grid-2">
+                  <div className="field-group">
+                    <label htmlFor="form-name" className="field-label">
+                      {t.formLabelName} <span className="field-req">*</span>
+                    </label>
                     <input
                       type="text"
                       id="form-name"
@@ -249,21 +321,20 @@ export function ContactAndFooter() {
                       placeholder={t.formPlaceholderName}
                       value={name}
                       onChange={(e) => setName(e.target.value)}
-                      style={errors.name ? { borderColor: '#ff4757' } : undefined}
+                      className={`field-input ${errors.name ? 'has-error' : ''}`}
                       required
                     />
+                    {errors.name && (
+                      <span className="field-error" id="name-error">
+                        {t.formErrorName}
+                      </span>
+                    )}
                   </div>
-                  <span className={`input-error-msg ${errors.name ? 'show' : ''}`} id="name-error">
-                    {t.formErrorName}
-                  </span>
-                </div>
 
-                <div className="form-group">
-                  <label htmlFor="form-email">
-                    <span>{t.formLabelEmail}</span> <span className="required-star">*</span>
-                  </label>
-                  <div className="input-wrapper">
-                    <i className="fa-regular fa-envelope input-icon"></i>
+                  <div className="field-group">
+                    <label htmlFor="form-email" className="field-label">
+                      {t.formLabelEmail} <span className="field-req">*</span>
+                    </label>
                     <input
                       type="email"
                       id="form-email"
@@ -274,161 +345,82 @@ export function ContactAndFooter() {
                       placeholder={t.formPlaceholderEmail}
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      style={errors.email ? { borderColor: '#ff4757' } : undefined}
+                      className={`field-input ${errors.email ? 'has-error' : ''}`}
                       required
                     />
+                    {errors.email && (
+                      <span className="field-error" id="email-error">
+                        {t.formErrorEmail}
+                      </span>
+                    )}
                   </div>
-                  <span
-                    className={`input-error-msg ${errors.email ? 'show' : ''}`}
-                    id="email-error"
-                  >
-                    {t.formErrorEmail}
-                  </span>
                 </div>
 
-                <div className="form-group">
-                  <label htmlFor="form-subject">
-                    <span>{t.formLabelSubject}</span> <span className="required-star">*</span>
+                <div className="field-group">
+                  <label htmlFor="form-subject" className="field-label">
+                    {t.formLabelSubject} <span className="field-req">*</span>
                   </label>
-                  <div className="input-wrapper">
-                    <i className="fa-regular fa-bookmark input-icon"></i>
-                    <input
-                      type="text"
-                      id="form-subject"
-                      name="subject"
-                      minLength={2}
-                      maxLength={150}
-                      autoComplete="off"
-                      placeholder={t.formPlaceholderSubject}
-                      value={subject}
-                      onChange={(e) => setSubject(e.target.value)}
-                      style={errors.subject ? { borderColor: '#ff4757' } : undefined}
-                      required
-                    />
-                  </div>
-                  <span
-                    className={`input-error-msg ${errors.subject ? 'show' : ''}`}
-                    id="subject-error"
-                  >
-                    {t.formErrorSubject}
-                  </span>
+                  <input
+                    type="text"
+                    id="form-subject"
+                    name="subject"
+                    minLength={2}
+                    maxLength={150}
+                    autoComplete="off"
+                    placeholder={t.formPlaceholderSubject}
+                    value={subject}
+                    onChange={(e) => setSubject(e.target.value)}
+                    className={`field-input ${errors.subject ? 'has-error' : ''}`}
+                    required
+                  />
+                  {errors.subject && (
+                    <span className="field-error" id="subject-error">
+                      {t.formErrorSubject}
+                    </span>
+                  )}
                 </div>
 
-                <div className="form-group">
-                  <label htmlFor="form-message">
-                    <span>{t.formLabelMessage}</span> <span className="required-star">*</span>
+                <div className="field-group">
+                  <label htmlFor="form-message" className="field-label">
+                    {t.formLabelMessage} <span className="field-req">*</span>
                   </label>
-                  <div className="input-wrapper textarea-wrapper">
-                    <i className="fa-regular fa-comment-dots input-icon"></i>
-                    <textarea
-                      id="form-message"
-                      name="message"
-                      rows={4}
-                      minLength={10}
-                      maxLength={2000}
-                      autoComplete="off"
-                      placeholder={t.formPlaceholderMessage}
-                      value={message}
-                      onChange={(e) => setMessage(e.target.value)}
-                      style={errors.message ? { borderColor: '#ff4757' } : undefined}
-                      required
-                    ></textarea>
-                  </div>
-                  <span
-                    className={`input-error-msg ${errors.message ? 'show' : ''}`}
-                    id="message-error"
-                  >
-                    {t.formErrorMessage}
-                  </span>
+                  <textarea
+                    id="form-message"
+                    name="message"
+                    rows={3}
+                    minLength={10}
+                    maxLength={2000}
+                    autoComplete="off"
+                    placeholder={t.formPlaceholderMessage}
+                    value={message}
+                    onChange={(e) => setMessage(e.target.value)}
+                    className={`field-textarea ${errors.message ? 'has-error' : ''}`}
+                    required
+                  />
+                  {errors.message && (
+                    <span className="field-error" id="message-error">
+                      {t.formErrorMessage}
+                    </span>
+                  )}
                 </div>
 
                 <button
                   type="submit"
-                  className="btn btn-primary-glow btn-full"
+                  className="btn-amber"
                   id="submit-btn"
                   disabled={isSubmitting}
+                  style={{ width: '100%' }}
                 >
-                  {!isSubmitting && <i className="fa-solid fa-paper-plane"></i>}
+                  <IconSend size={15} />
                   <span id="btn-text">
-                    {isSubmitting ? (
-                      <>
-                        <i className="fa-solid fa-spinner fa-spin"></i> {t.formSending}
-                      </>
-                    ) : (
-                      t.formBtnSubmit
-                    )}
+                    {isSubmitting ? t.formSending : t.formBtnSubmit}
                   </span>
                 </button>
               </form>
             </div>
           </div>
         </div>
-      </section>
-
-      {/* FOOTER */}
-      <footer className="footer">
-        <div className="container footer-container">
-          <div className="footer-top">
-            <div className="footer-brand">
-              <a href="#hero" className="brand-logo">
-                <span className="logo-bracket">[</span>
-                <span className="logo-name">Efe</span>
-                <span className="logo-dot">.</span>
-                <span className="logo-suffix">data</span>
-                <span className="logo-bracket">]</span>
-              </a>
-              <p className="footer-tagline">{t.footerTagline}</p>
-            </div>
-
-            <div className="footer-links-group">
-              <a href="#hero">{t.navHome}</a>
-              <a href="#about">{t.navAbout}</a>
-              <a href="#skills">{t.navSkills}</a>
-              <a href="#experience">{t.navExperience}</a>
-              <a href="#projects">{t.navProjects}</a>
-              <a
-                href={activeCvUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                id="footer-cv-btn"
-                data-cv-action="view"
-              >
-                {t.navCvBtn}
-              </a>
-              <a href="#contact">{t.navContact}</a>
-            </div>
-
-            <div className="footer-socials">
-              <a
-                href="https://github.com/efefevziturkel"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub"
-              >
-                <i className="fa-brands fa-github"></i>
-              </a>
-              <a
-                href="https://www.linkedin.com/in/efe-fevzi-t%C3%BCrkel"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-              >
-                <i className="fa-brands fa-linkedin-in"></i>
-              </a>
-              <a href="mailto:efefturkel@gmail.com" aria-label="E-Posta">
-                <i className="fa-regular fa-envelope"></i>
-              </a>
-            </div>
-          </div>
-
-          <div className="footer-bottom">
-            <p>
-              © <span id="current-year">2026</span> <span>{t.footerCopy}</span>
-            </p>
-            <p className="footer-subtext">{t.footerSubtext}</p>
-          </div>
-        </div>
-      </footer>
-    </>
+      </div>
+    </section>
   );
 }
