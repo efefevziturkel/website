@@ -1,30 +1,39 @@
 import React from 'react';
-import { CanvasBackground } from '@/components/CanvasBackground';
-import { Navbar } from '@/components/Navbar';
-import { Hero } from '@/components/Hero';
-import { StatsAndTide } from '@/components/StatsAndTide';
-import { About } from '@/components/About';
-import { Skills } from '@/components/Skills';
-import { Experience } from '@/components/Experience';
-import { ProjectsAndCv } from '@/components/ProjectsAndCv';
-import { ContactAndFooter } from '@/components/ContactAndFooter';
-import { ModalsAndFx } from '@/components/ModalsAndFx';
+import '@/components/template/template.css';
+import { TNav } from '@/components/template/Nav';
+import { THero } from '@/components/template/Hero';
+import { ProcessSticky } from '@/components/template/ProcessSticky';
+import { ScrollTextReveal } from '@/components/template/ScrollTextReveal';
+import { SkillsDashboard } from '@/components/template/SkillsDashboard';
+import { ScrollChecklist } from '@/components/template/ScrollChecklist';
+import { HorizontalJourney } from '@/components/template/HorizontalJourney';
+import { StackedWorks } from '@/components/template/StackedWorks';
+import { Principles, Contact, TFooter } from '@/components/template/Closing';
 
+/*
+ * Akış (Bonanza ritmi):
+ * Hero + kavisli şerit → Süreç (sticky) → Manifesto (scroll reveal)
+ * → Yetenek paneli (animasyonlu tablo) → Checklist (sticky sayaç)
+ * → Yolculuk (yatay scroll) → Projeler (üst üste binen kartlar)
+ * → Prensipler (koyu) → İletişim → Footer
+ * Tüm metinler: src/data/template.ts
+ */
 export default function HomePage() {
   return (
-    <>
-      <CanvasBackground />
-      <Navbar />
+    <div className="t-root">
+      <TNav />
       <main>
-        <Hero />
-        <StatsAndTide />
-        <About />
-        <Skills />
-        <Experience />
-        <ProjectsAndCv />
-        <ContactAndFooter />
+        <THero />
+        <ProcessSticky />
+        <ScrollTextReveal />
+        <SkillsDashboard />
+        <ScrollChecklist />
+        <HorizontalJourney />
+        <StackedWorks />
+        <Principles />
+        <Contact />
       </main>
-      <ModalsAndFx />
-    </>
+      <TFooter />
+    </div>
   );
 }
