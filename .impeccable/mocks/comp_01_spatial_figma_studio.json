@@ -1,0 +1,15 @@
+{
+  "id": "comp_01_spatial_figma_studio",
+  "title": "Spatial Figma Gallery (Architectural Light Studio)",
+  "artifactImagePath": "/Users/efe/.gemini/antigravity/brain/8fa9fc8d-08b9-42d6-bc07-02009e54abf9/comp_01_spatial_figma_studio_1796801956106.jpg",
+  "approved": false,
+  "palette": {
+    "ground": "#F2F1EC",
+    "surface": "#FAF9F5",
+    "grid": "#DDDAD0",
+    "ink": "#111214",
+    "accent": "#1A6BFF",
+    "signal": "#B8F227"
+  },
+  "inspirations": ["deckerj.com (Figma artboard, handles, rulers, live cursor)", "bonanza-studios.com (1-point perspective 3D room depth)", "two26.studio (kinetic typographic scroll marquee)", "foxstudiolot.com (numbered studio stages 01-05)"]
+}
