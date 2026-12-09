@@ -1,200 +1,200 @@
 'use client';
 
-import React, { useEffect, useState, useRef } from 'react';
+import React, { useEffect, useState } from 'react';
 import { usePortfolio } from '@/context/PortfolioContext';
+import {
+  IconArrowUpRight,
+  IconClose,
+  IconGithub,
+  IconLinkedin,
+  IconMail,
+  IconMenu,
+} from './Icons';
 
 export function Navbar() {
-  const { lang, theme, t, toggleLanguage, toggleTheme, activeCvUrl } = usePortfolio();
-  const [activeSection, setActiveSection] = useState<string>('hero');
+  const { lang, toggleLanguage, activeCvUrl } = usePortfolio();
+  const [activeStage, setActiveStage] = useState<string>('hero');
   const [mobileOpen, setMobileOpen] = useState<boolean>(false);
-  const navbarRef = useRef<HTMLElement | null>(null);
+
+  const stages = [
+    { id: 'hero', code: 'STAGE 01', label: lang === 'en' ? 'PROFILE' : 'PROFİL' },
+    { id: 'projects', code: 'STAGE 02', label: lang === 'en' ? 'PROJECTS' : 'PROJELER' },
+    { id: 'skills', code: 'STAGE 03', label: lang === 'en' ? 'CAPABILITIES' : 'YETKİNLİK' },
+    { id: 'experience', code: 'STAGE 04', label: lang === 'en' ? 'JOURNEY' : 'DENEYİM' },
+    { id: 'contact', code: 'STAGE 05', label: lang === 'en' ? 'CONTACT' : 'İLETİŞİM' },
+  ];
 
   useEffect(() => {
-    const onDocClick = (e: MouseEvent) => {
-      if (navbarRef.current && !navbarRef.current.contains(e.target as Node)) {
-        setMobileOpen(false);
-      }
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setMobileOpen(false);
     };
-    document.addEventListener('click', onDocClick);
-    return () => document.removeEventListener('click', onDocClick);
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
   }, []);
 
   useEffect(() => {
-    let navTicking = false;
+    if (typeof document !== 'undefined') {
+      document.body.style.overflow = mobileOpen ? 'hidden' : '';
+    }
+    return () => {
+      if (typeof document !== 'undefined') {
+        document.body.style.overflow = '';
+      }
+    };
+  }, [mobileOpen]);
+
+  useEffect(() => {
+    let ticking = false;
+    const ids = ['hero', 'projects', 'skills', 'experience', 'contact'];
+
     const onScroll = () => {
-      if (navTicking) return;
-      navTicking = true;
+      if (ticking) return;
+      ticking = true;
       requestAnimationFrame(() => {
-        navTicking = false;
-        const scrollY = window.pageYOffset;
-        const sections = document.querySelectorAll<HTMLElement>('section[id]');
-        sections.forEach((current) => {
-          const sectionHeight = current.offsetHeight;
-          const sectionTop = current.offsetTop - 140;
-          const sectionId = current.getAttribute('id');
-          if (sectionId && scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-            setActiveSection(sectionId);
+        ticking = false;
+        const y = window.scrollY + 180;
+        let current = 'hero';
+        for (const id of ids) {
+          const el = document.getElementById(id);
+          if (el && el.offsetTop <= y) {
+            current = id;
           }
-        });
+        }
+        setActiveStage(current);
       });
     };
+
     window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const navItems = [
-    { id: 'hero', icon: 'fa-solid fa-house', label: t.navHome },
-    { id: 'about', icon: 'fa-regular fa-user', label: t.navAbout },
-    { id: 'skills', icon: 'fa-solid fa-chart-simple', label: t.navSkills },
-    { id: 'experience', icon: 'fa-solid fa-graduation-cap', label: t.navExperience },
-    { id: 'projects', icon: 'fa-solid fa-diagram-project', label: t.navProjects },
-    { id: 'contact', icon: 'fa-regular fa-paper-plane', label: t.navContact },
-  ];
-
   return (
-    <header className="navbar-wrapper" id="navbar" ref={navbarRef}>
-      <div className="navbar-container">
-        <a href="#hero" className="brand-logo" id="brand-logo">
-          <span className="logo-bracket">[</span>
-          <span className="logo-name">Efe</span>
-          <span className="logo-dot">.</span>
-          <span className="logo-suffix">data</span>
-          <span className="logo-bracket">]</span>
-        </a>
+    <>
+      <header className="studio-rail" id="navbar">
+        <div className="studio-rail-inner">
+          <a href="#hero" className="studio-wordmark" id="brand-logo">
+            <span className="studio-wordmark-dim">STUDIO //</span>
+            <span className="studio-wordmark-strong">EFE.DATA</span>
+          </a>
 
-        {/* Desktop Navigation Menu */}
-        <nav className="nav-links" id="nav-links">
-          {navItems.map((item) => (
-            <a
-              key={item.id}
-              href={`#${item.id}`}
-              className={`nav-link ${activeSection === item.id ? 'active' : ''}`}
+          <nav className="studio-stage-nav" aria-label={lang === 'en' ? 'Studio stages' : 'Stüdyo sahneleri'}>
+            {stages.map((stage) => {
+              const isActive = activeStage === stage.id;
+              return (
+                <a
+                  key={stage.id}
+                  href={`#${stage.id}`}
+                  className={`stage-nav-item ${isActive ? 'active' : ''}`}
+                  aria-current={isActive ? 'location' : undefined}
+                >
+                  <span className="stage-nav-dot" aria-hidden="true" />
+                  <span className="stage-nav-code">{stage.code}</span>
+                  <span className="stage-nav-label">{stage.label}</span>
+                </a>
+              );
+            })}
+          </nav>
+
+          <div className="studio-rail-actions">
+            <button
+              type="button"
+              className="lang-toggle-rail"
+              id="lang-toggle"
+              aria-label="Dili Değiştir / Switch Language"
+              onClick={toggleLanguage}
             >
-              <i className={item.icon}></i> <span>{item.label}</span>
+              <span className={lang === 'tr' ? 'is-active' : ''}>TR</span>
+              <span className="lang-toggle-sep">/</span>
+              <span className={lang === 'en' ? 'is-active' : ''}>EN</span>
+            </button>
+
+            <a
+              href={activeCvUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rail-cv-btn"
+              id="open-cv-btn"
+              data-cv-action="view"
+            >
+              <span>CV PDF</span>
+              <IconArrowUpRight size={14} />
+            </a>
+
+            <button
+              type="button"
+              className="rail-menu-btn"
+              id="mobile-toggle"
+              aria-label={mobileOpen ? 'Menüyü Kapat' : 'Menüyü Aç'}
+              aria-expanded={mobileOpen}
+              onClick={() => setMobileOpen((prev) => !prev)}
+            >
+              {mobileOpen ? <IconClose size={18} /> : <IconMenu size={18} />}
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div
+        className={`vault-mobile-drawer ${mobileOpen ? 'open' : ''}`}
+        id="mobile-drawer"
+        aria-hidden={!mobileOpen}
+      >
+        <div className="drawer-stage-list">
+          {stages.map((stage) => (
+            <a
+              key={stage.id}
+              href={`#${stage.id}`}
+              className="drawer-stage-link"
+              onClick={() => setMobileOpen(false)}
+            >
+              <span className="drawer-stage-left">
+                <span className="drawer-stage-num">{stage.code}</span>
+                <span className="drawer-stage-name">{stage.label}</span>
+              </span>
+              <IconArrowUpRight size={16} />
             </a>
           ))}
-        </nav>
+        </div>
 
-        {/* Action Utilities */}
-        <div className="nav-actions">
-          {/* Language Switcher Button (TR / EN) */}
-          <button
-            type="button"
-            className="lang-switch-btn"
-            id="lang-toggle"
-            aria-label="Dili Değiştir / Switch Language"
-            title={t.langTitle}
-            onClick={toggleLanguage}
-          >
-            <i className="fa-solid fa-globe"></i>
-            <span className={`lang-opt ${lang === 'tr' ? 'active' : ''}`} id="lang-opt-tr">
-              TR
-            </span>
-            <span className="lang-sep">/</span>
-            <span className={`lang-opt ${lang === 'en' ? 'active' : ''}`} id="lang-opt-en">
-              EN
-            </span>
-          </button>
-
-          {/* Theme Toggle Button */}
-          <button
-            type="button"
-            className="icon-btn"
-            id="theme-toggle"
-            aria-label="Temayı Değiştir"
-            title={t.themeTitle}
-            onClick={toggleTheme}
-          >
-            <i className={theme === 'dark' ? 'fa-solid fa-moon' : 'fa-solid fa-sun'}></i>
-          </button>
-
-          {/* Direct CV PDF Trigger Button */}
+        <div className="drawer-footer-bar">
           <a
             href={activeCvUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn btn-outline-glow btn-sm"
-            id="open-cv-btn"
-            data-cv-action="view"
-          >
-            <i className="fa-regular fa-file-pdf"></i>
-            <span>{t.navCvBtn}</span>
-          </a>
-
-          {/* Mobile Menu Toggle Button */}
-          <button
-            type="button"
-            className="mobile-menu-btn"
-            id="mobile-toggle"
-            aria-label="Menüyü Aç"
-            onClick={() => setMobileOpen((prev) => !prev)}
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
-        </div>
-      </div>
-
-      {/* Mobile Drawer Navigation */}
-      <div className={`mobile-drawer ${mobileOpen ? 'open' : ''}`} id="mobile-drawer">
-        <div className="mobile-lang-row">
-          <button
-            type="button"
-            className="mobile-lang-btn"
-            id="mobile-lang-toggle"
-            aria-label="Dili Değiştir / Switch Language"
-            onClick={toggleLanguage}
-          >
-            <i className="fa-solid fa-globe"></i>
-            <span id="mobile-lang-label">
-              {lang === 'tr' ? 'Switch to English (EN)' : "Türkçe'ye Geç (TR)"}
-            </span>
-          </button>
-        </div>
-        {navItems.map((item) => (
-          <a
-            key={item.id}
-            href={`#${item.id}`}
-            className="mobile-nav-link"
+            className="btn-amber"
             onClick={() => setMobileOpen(false)}
           >
-            <i className={item.icon}></i> <span>{item.label}</span>
+            <span>{lang === 'en' ? 'Open Resume (PDF)' : 'Özgeçmişi Aç (PDF)'}</span>
+            <IconArrowUpRight size={16} />
           </a>
-        ))}
-        <a
-          href={activeCvUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mobile-nav-link"
-          id="mobile-cv-btn"
-          data-cv-action="view"
-          onClick={() => setMobileOpen(false)}
-        >
-          <i className="fa-regular fa-file-pdf"></i> <span>{t.navCvBtn}</span>
-        </a>
-        <div className="mobile-drawer-socials">
-          <a
-            href="https://github.com/efefevziturkel"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
-          >
-            <i className="fa-brands fa-github"></i>
-          </a>
-          <a
-            href="https://www.linkedin.com/in/efe-fevzi-t%C3%BCrkel"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-          >
-            <i className="fa-brands fa-linkedin-in"></i>
-          </a>
-          <a href="mailto:efefturkel@gmail.com" aria-label="E-Posta">
-            <i className="fa-regular fa-envelope"></i>
-          </a>
+
+          <div className="drawer-socials">
+            <a
+              href="https://github.com/efefevziturkel"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="drawer-social-pill"
+            >
+              <IconGithub size={15} />
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/efe-fevzi-t%C3%BCrkel"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="drawer-social-pill"
+            >
+              <IconLinkedin size={15} />
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:efefturkel@gmail.com" className="drawer-social-pill">
+              <IconMail size={15} />
+              <span>Mail</span>
+            </a>
+          </div>
         </div>
       </div>
-    </header>
+    </>
   );
 }
