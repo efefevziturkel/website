@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "world": "Obsidian Soundstage Vault",
+  "approvedComp": ".impeccable/mocks/comp_03_obsidian_soundstage_vault.json",
+  "singleTheme": true,
+  "tokens": {
+    "colors": {
+      "bgVault": "#0E0F11",
+      "bgConcrete": "#14161A",
+      "bgPlate": "#17191D",
+      "bgElevated": "#1D2026",
+      "bgInset": "#0A0B0D",
+      "lineSubtle": "#1F2228",
+      "lineHairline": "#2A2D34",
+      "lineStrong": "#3D424D",
+      "inkBone": "#EDEBE4",
+      "inkSecondary": "#A8A69E",
+      "inkMuted": "#8C8F98",
+      "amber": "#F0B429",
+      "amberHover": "#F8C64E",
+      "inkOnAmber": "#0E0F11",
+      "emerald": "#34D399",
+      "danger": "#F87171"
+    },
+    "typography": {
+      "display": "Bricolage Grotesque",
+      "body": "Manrope",
+      "mono": "JetBrains Mono"
+    },
+    "layout": {
+      "railHeight": "64px",
+      "maxWidth": "1320px",
+      "mobileBreakpoint": "768px",
+      "tabletBreakpoint": "1080px"
+    }
+  }
+}
