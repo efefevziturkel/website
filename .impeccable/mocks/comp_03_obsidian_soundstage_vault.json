@@ -1,0 +1,34 @@
+{
+  "id": "comp_03_obsidian_soundstage_vault",
+  "title": "Obsidian Soundstage Vault (3D Corridor & Stacking Stages)",
+  "artifactImagePath": "/Users/efe/.gemini/antigravity/brain/8fa9fc8d-08b9-42d6-bc07-02009e54abf9/comp_03_obsidian_soundstage_vault_refined_1796802002455.jpg",
+  "approved": true,
+  "approvedAt": "2026-12-09T10:43:00+03:00",
+  "singleTheme": true,
+  "palette": {
+    "ground": "#0E0F11",
+    "surface": "#15171B",
+    "surfaceRaised": "#1C1F25",
+    "hairline": "#2A2D34",
+    "hairlineStrong": "#3A3F49",
+    "ink": "#EDEBE4",
+    "inkSecondary": "#A8A69E",
+    "inkMuted": "#72737A",
+    "accent": "#F0B429",
+    "accentHover": "#F8C852",
+    "accentInk": "#0E0F11",
+    "emerald": "#34D399",
+    "danger": "#F87171"
+  },
+  "typography": {
+    "display": "Bricolage Grotesque",
+    "body": "Manrope",
+    "mono": "JetBrains Mono"
+  },
+  "inspirations": [
+    "foxstudiolot.com (soundstage numbering & sticky stacking case-study stages)",
+    "bonanza-studios.com (3D architectural corridor depth planes DEPTH 01-03 & scroll-driven spatial progression)",
+    "deckerj.com (Figma amber-inspected component frames, corner handles, live coordinates & Tidy/Messy interactive playground)",
+    "two26.studio (oversized kinetic scroll-reactive typography bands & bold editorial pacing)"
+  ]
+}
