@@ -1,0 +1,14 @@
+{
+  "id": "comp_02_kinetic_cobalt_editorial",
+  "title": "Kinetic Cobalt Chamber (High-Voltage Editorial Room)",
+  "artifactImagePath": "/Users/efe/.gemini/antigravity/brain/8fa9fc8d-08b9-42d6-bc07-02009e54abf9/comp_02_kinetic_cobalt_editorial_1796801955630.jpg",
+  "approved": false,
+  "palette": {
+    "ground": "#1536E6",
+    "gallery": "#F7F6F2",
+    "inkDark": "#0E1016",
+    "inkLight": "#F8F7F4",
+    "accent": "#FF4D1A"
+  },
+  "inspirations": ["two26.studio (monumental kinetic scroll typography & bold color contrast)", "bonanza-studios.com (3D architectural room perspective & room transitions)", "deckerj.com (floating Figma framed cards with corner handles)", "foxstudiolot.com (numbered gallery rooms)"]
+}
