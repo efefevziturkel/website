@@ -3,13 +3,15 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { usePortfolio } from '@/context/PortfolioContext';
 import {
+  RAW_DEPTH_MAX,
+  ROOM_DWELL,
   ROOM_IDS,
   SPATIAL_BREAKPOINT_PX,
+  rawDepthToScrollRatio,
+  scrollRatioToRawDepth,
   useSpatial,
 } from '@/context/SpatialContext';
-import { SITE_COPY } from '@/data/siteContent';
 import { WebGLTunnelCanvas } from './WebGLTunnelCanvas';
-import { IconCheck, IconCopy } from './Icons';
 
 interface BonanzaSpatialStageProps {
   rooms: [
@@ -23,37 +25,30 @@ interface BonanzaSpatialStageProps {
 }
 
 /**
- * Maps raw linear scroll depth [0..5] to a camera Z curve with a comfortable
- * reading dwell plateau around each integer room stop, followed by a crisp
- * portal flight between rooms.
+ * Maps raw scroll depth [0..RAW_DEPTH_MAX] to camera depth [0..N-1]:
+ * camera stays parked on room i during its dwell window, then glides
+ * (ease-in-out) through the empty tunnel to room i+1.
  */
 function mapScrollToCameraDepth(raw: number): number {
   const maxRoom = ROOM_IDS.length - 1;
-  const clamped = Math.max(0, Math.min(maxRoom, raw));
-  const base = Math.min(maxRoom - 1, Math.floor(clamped));
+  const clamped = Math.max(0, Math.min(RAW_DEPTH_MAX, raw));
+  const base = Math.min(maxRoom, Math.floor(clamped));
   const f = clamped - base;
-
-  // First room starts docked immediately from scrollY = 0
-  if (base === 0 && f < 0.28) return 0;
-  if (base === maxRoom - 1 && f > 0.74) return maxRoom;
-
-  const low = 0.22;
-  const high = 0.78;
-  if (f <= low) return base;
-  if (f >= high) return base + 1;
-  const u = (f - low) / (high - low);
+  if (base >= maxRoom || f <= ROOM_DWELL) return base;
+  const u = (f - ROOM_DWELL) / (1 - ROOM_DWELL);
   return base + u * u * (3 - 2 * u);
 }
 
+/** Room fades out/in only near the portal; the middle of each flight is empty tunnel. */
+const ROOM_EXIT_SPAN = 0.16;
+const ROOM_ENTER_SPAN = 0.2;
+
 export function BonanzaSpatialStage({ rooms }: BonanzaSpatialStageProps) {
-  const { lang, toggleLanguage, showToast } = usePortfolio();
+  const { lang } = usePortfolio();
   const { activeRoomIndex, setActiveRoomIndex, depthRef, flyToRoom } = useSpatial();
-  const copy = SITE_COPY[lang];
 
   const [isSpatial, setIsSpatial] = useState<boolean>(true);
-  const [copied, setCopied] = useState<boolean>(false);
 
-  const progressFillRef = useRef<HTMLDivElement | null>(null);
   const roomRefs = useRef<(HTMLDivElement | null)[]>([]);
 
   useEffect(() => {
@@ -88,7 +83,7 @@ export function BonanzaSpatialStage({ rooms }: BonanzaSpatialStageProps) {
         1,
         document.documentElement.scrollHeight - window.innerHeight
       );
-      const y = (idx / (ROOM_IDS.length - 1)) * maxScroll;
+      const y = rawDepthToScrollRatio(idx) * maxScroll;
       window.scrollTo({ top: y, behavior: smooth ? 'smooth' : 'auto' });
     };
 
@@ -114,9 +109,6 @@ export function BonanzaSpatialStage({ rooms }: BonanzaSpatialStageProps) {
           );
           const ratio = Math.max(0, Math.min(1, y / maxS));
           depthRef.current = ratio * (ROOM_IDS.length - 1);
-          if (progressFillRef.current) {
-            progressFillRef.current.style.transform = `scaleX(${ratio.toFixed(4)})`;
-          }
           let cur = 0;
           ROOM_IDS.forEach((id, idx) => {
             const el = document.getElementById(id);
@@ -144,7 +136,7 @@ export function BonanzaSpatialStage({ rooms }: BonanzaSpatialStageProps) {
         document.documentElement.scrollHeight - window.innerHeight
       );
       const ratio = Math.max(0, Math.min(1, window.scrollY / maxScroll));
-      targetRawDepth = ratio * (ROOM_IDS.length - 1);
+      targetRawDepth = scrollRatioToRawDepth(ratio);
     };
 
     window.addEventListener('scroll', syncScroll, { passive: true });
@@ -157,7 +149,7 @@ export function BonanzaSpatialStage({ rooms }: BonanzaSpatialStageProps) {
     const tick = () => {
       animId = requestAnimationFrame(tick);
 
-      smoothRawDepth += (targetRawDepth - smoothRawDepth) * 0.13;
+      smoothRawDepth += (targetRawDepth - smoothRawDepth) * 0.09;
       if (Math.abs(targetRawDepth - smoothRawDepth) < 0.0004) {
         smoothRawDepth = targetRawDepth;
       }
@@ -174,11 +166,6 @@ export function BonanzaSpatialStage({ rooms }: BonanzaSpatialStageProps) {
       (window as unknown as { __bonanzaRawDepth?: number }).__bonanzaRawDepth =
         smoothRawDepth;
 
-      if (progressFillRef.current) {
-        const ratio = smoothRawDepth / (ROOM_IDS.length - 1);
-        progressFillRef.current.style.transform = `scaleX(${ratio.toFixed(4)})`;
-      }
-
       // Strictly NON-OVERLAPPING Z-Axis room transforms (0.42 + 0.52 = 0.94 < 1.0)
       ROOM_IDS.forEach((_, idx) => {
         const el = roomRefs.current[idx];
@@ -192,25 +179,25 @@ export function BonanzaSpatialStage({ rooms }: BonanzaSpatialStageProps) {
         let assemble = 1;
 
         if (delta < 0) {
-          // Outgoing room flies forward past viewer and clears completely at past = 0.42
+          // Outgoing room flies forward past viewer and clears quickly
           const past = -delta;
-          if (past < 0.42) {
-            const p = past / 0.42;
-            scale = 1 + p * 0.42;
+          if (past < ROOM_EXIT_SPAN) {
+            const p = past / ROOM_EXIT_SPAN;
+            scale = 1 + p * 0.5;
             opacity = Math.pow(1 - p, 1.65);
             zIndex = 24;
-            interactive = past < 0.14;
+            interactive = past < 0.05;
             assemble = 1;
           }
         } else {
-          // Incoming room emerges out of the 3D WebGL portal only after outgoing cleared (delta < 0.52)
-          if (delta < 0.52) {
-            const t = 1 - delta / 0.52;
+          // Incoming room emerges from the portal only at the very end of the flight
+          if (delta < ROOM_ENTER_SPAN) {
+            const t = 1 - delta / ROOM_ENTER_SPAN;
             const eased = 1 - Math.pow(1 - t, 2.4);
             scale = 0.72 + 0.28 * eased;
             opacity = Math.pow(t, 1.3);
             zIndex = 20;
-            interactive = delta < 0.16;
+            interactive = delta < 0.06;
             assemble = eased;
           }
         }
@@ -250,49 +237,8 @@ export function BonanzaSpatialStage({ rooms }: BonanzaSpatialStageProps) {
     };
   }, [depthRef, isSpatial, setActiveRoomIndex]);
 
-  const handleCopyEmail = async () => {
-    const email = copy.email;
-    let ok = false;
-    try {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        await navigator.clipboard.writeText(email);
-        ok = true;
-      }
-    } catch {
-      ok = false;
-    }
-    if (!ok) {
-      try {
-        const ta = document.createElement('textarea');
-        ta.value = email;
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        document.body.removeChild(ta);
-        ok = true;
-      } catch {
-        ok = false;
-      }
-    }
-    if (ok) {
-      setCopied(true);
-      showToast(
-        lang === 'en' ? `Copied: ${email}` : `E-posta kopyalandı: ${email}`,
-        'success'
-      );
-      setTimeout(() => setCopied(false), 2400);
-    }
-  };
-
   return (
     <>
-      {/* 2.5px Top Progress Rail */}
-      <div className="bonanza-progress-rail" aria-hidden="true">
-        <div ref={progressFillRef} className="bonanza-progress-fill" />
-      </div>
-
       {/* Minimal Top Corner Chips (Keeps 3D Viewport Wide Open for Bottom Floating Dock) */}
       <div className="bonanza-top-corners">
         <button
@@ -301,33 +247,8 @@ export function BonanzaSpatialStage({ rooms }: BonanzaSpatialStageProps) {
           onClick={() => flyToRoom(0)}
         >
           <span className="corner-brand-dot" aria-hidden="true" />
-          <span>EFE TÜRKEL</span>
+          <span>Efe Fevzi Türkel</span>
         </button>
-
-        <div className="bonanza-corner-right">
-          <button
-            type="button"
-            className="bonanza-corner-pill"
-            onClick={toggleLanguage}
-            aria-label={
-              lang === 'en' ? 'Switch language to Turkish' : 'Dili İngilizceye çevir'
-            }
-          >
-            {lang === 'tr' ? 'TR / EN' : 'EN / TR'}
-          </button>
-
-          <button
-            type="button"
-            className={`bonanza-corner-copy ${copied ? 'is-copied' : ''}`}
-            onClick={handleCopyEmail}
-            aria-label={`${copy.nav.copyEmail}: ${copy.email}`}
-          >
-            {copied ? <IconCheck size={14} /> : <IconCopy size={14} />}
-            <span className="corner-copy-label">
-              {copied ? copy.nav.copiedEmail : copy.nav.copyEmail}
-            </span>
-          </button>
-        </div>
       </div>
 
       {isSpatial ? (
