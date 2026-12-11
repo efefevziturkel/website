@@ -1,0 +1,2108 @@
+﻿siparis_no,tarih,musteri_no,sehir,kanal,kategori,urun,adet,birim_fiyat,indirim_yuzde,teslim_gun,iade
+L00001,2025-01-01,M0086,İstanbul,E-posta,Elektronik,Powerbank,1,890,10,3,0
+L00002,2025-01-01,M0662,Ankara,Instagram,Ev & Yaşam,Kahve Seti,2,1120,10,4,0
+L00003,2025-01-01,M0878,Bursa,Instagram,Kitap,Roman Seti,2,54000,10,2,0
+L00003,2025-01-01,M0878,Bursa,Instagram,Kitap,Roman Seti,2,54000,10,2,0
+L00004,2025-01-02,M0031,İstanbul,Instagram,Elektronik,Klavye,1,1650,0,3,0
+L00005,2025-01-02,M0162,İstanbul,E-posta,Kozmetik,Parfüm,1,1380,10,2,0
+L00006,2025-01-02,M0441,İstanbul,Google,Ev & Yaşam,Kahve Seti,2,1120,20,3,0
+L00007,2025-01-03,M0373,Ankara,Google,Elektronik,Klavye,1,1650,0,3,0
+L00008,2025-01-03,M0890,Bursa,Instagram,Ev & Yaşam,Kahve Seti,1,1120,0,2,0
+L00009,2025-01-03,M0992,Antalya,E-posta,Ev & Yaşam,Masa Lambası,2,620,20,4,0
+L00010,2025-01-04,M0052,Gaziantep,Instagram,Kozmetik,Saç Bakım,2,460,10,4,0
+L00011,2025-01-04,M0201,ANTALYA,E-posta,Giyim,Mont,1,2150,0,3,0
+L00012,2025-01-04,M1016,Gaziantep,E-posta,Kozmetik,Parfüm,1,1380,10,6,0
+L00013,2025-01-05,M0152,Ankara,E-posta,Kozmetik,Parfüm,1,1380,0,2,0
+L00014,2025-01-05,M0161,İstanbul,Tavsiye,Kozmetik,Saç Bakım,1,460,10,2,0
+L00015,2025-01-05,M0284,ANKARA,Google,Kitap,Çizgi Roman,1,420,0,2,0
+L00016,2025-01-05,M0808,İzmir,Google,Giyim,Mont,1,2150,20,3,0
+L00017,2025-01-06,M0056,Ankara,Instagram,Kozmetik,Saç Bakım,1,460,0,2,0
+L00018,2025-01-07,M0210,İzmir,Instagram,Giyim,Sneaker,1,1890,0,2,0
+L00019,2025-01-08,M0039,İstanbul,Tavsiye,Elektronik,Powerbank,1,890,0,2,0
+L00020,2025-01-08,M0188,Ankara,Google,Elektronik,Klavye,2,1650,0,1,0
+L00021,2025-01-08,M1145,İzmir,Instagram,Kitap,Çizgi Roman,1,420,30,2,0
+L00022,2025-01-09,M0317,İstanbul,Instagram,Giyim,Sneaker,1,1890,0,1,0
+L00023,2025-01-09,M0347,Ankara,Google,Giyim,Sweatshirt,2,740,30,4,0
+L00024,2025-01-09,M0484,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,0,1,0
+L00025,2025-01-10,M0017,İstanbul,E-posta,Elektronik,Kulaklık,1,1290,0,3,0
+L00026,2025-01-10,M0312,Ankara,Instagram,Giyim,Sweatshirt,2,740,0,3,0
+L00027,2025-01-10,M0319,Antalya,Tavsiye,Elektronik,Kulaklık,1,1290,0,3,0
+L00028,2025-01-10,M0613,Antalya,Tavsiye,Kitap,Roman Seti,2,540,30,4,0
+L00029,2025-01-10,M0706,İzmir,Google,Kitap,Çizgi Roman,1,420,10,4,0
+L00030,2025-01-10,M0859,İstanbul,Instagram,Kitap,Ajanda,3,310,0,2,0
+L00031,2025-01-10,M0908,Ankara,Tavsiye,Giyim,Sneaker,1,1890,0,4,1
+L00032,2025-01-11,M0656,Ankara,Instagram,Giyim,Sneaker,2,1890,10,3,0
+L00033,2025-01-11,M0996,Ankara,E-posta,Kozmetik,Parfüm,2,1380,10,2,1
+L00034,2025-01-12,M0019,Bursa,E-posta,Kozmetik,Cilt Seti,1,790,0,3,0
+L00035,2025-01-12,M0784,İzmir,Google,Kozmetik,Parfüm,1,1380,0,4,0
+L00036,2025-01-12,M0964,Istanbul ,Instagram,Giyim,Sweatshirt,1,740,10,3,0
+L00037,2025-01-13,M0866,Gaziantep,Tavsiye,Elektronik,Powerbank,1,890,20,6,0
+L00037,2025-01-13,M0866,Gaziantep,Tavsiye,Elektronik,Powerbank,1,890,20,6,0
+L00038,2025-01-14,M0794,Antalya,Instagram,Kozmetik,Saç Bakım,1,460,20,4,0
+L00039,2025-01-15,M0793,Antalya,Google,Giyim,Sneaker,1,1890,30,3,0
+L00040,2025-01-15,M0912,Ankara,Google,Elektronik,Powerbank,1,890,0,2,0
+L00041,2025-01-16,M0014,Ankara,Google,Elektronik,Kulaklık,2,1290,20,4,0
+L00042,2025-01-16,M0089,Ankara,Tavsiye,Kozmetik,Parfüm,1,1380,20,4,0
+L00043,2025-01-16,M0107,İstanbul,Instagram,Elektronik,Kulaklık,2,1290,0,3,1
+L00044,2025-01-16,M0195,Antalya,Instagram,Giyim,Sweatshirt,1,740,0,3,0
+L00045,2025-01-16,M0458,İstanbul,Google,Giyim,Sweatshirt,1,740,0,3,0
+L00046,2025-01-16,M0594,Bursa,Google,Giyim,Sweatshirt,1,740,0,3,0
+L00047,2025-01-16,M1022,İzmir,Google,Kozmetik,Parfüm,2,1380,10,2,0
+L00048,2025-01-16,M1092,İstanbul,E-posta,Kitap,Çizgi Roman,1,420,0,1,0
+L00049,2025-01-17,M0481,İstanbul,E-posta,Elektronik,Klavye,1,1650,0,1,0
+L00050,2025-01-18,M0119,Ankara,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,10,2,0
+L00051,2025-01-18,M0643,Gaziantep,E-posta,Giyim,Sneaker,3,1890,20,4,0
+L00052,2025-01-18,M0955,İstanbul,Instagram,Elektronik,Kulaklık,3,1290,0,1,0
+L00053,2025-01-19,M0696,İstanbul,Instagram,Giyim,Sneaker,1,1890,0,1,0
+L00054,2025-01-19,M1149,İstanbul,Tavsiye,Giyim,Mont,1,2150,0,1,0
+L00055,2025-01-20,M0422,İstanbul,Tavsiye,Elektronik,Powerbank,1,890,0,2,0
+L00056,2025-01-21,M0103,Ankara,Instagram,Elektronik,Powerbank,1,890,20,3,0
+L00057,2025-01-21,M0255,İstanbul,Instagram,Elektronik,Klavye,1,1650,30,3,0
+L00058,2025-01-22,M0067,Ankara,Google,Elektronik,Klavye,1,1650,0,3,0
+L00059,2025-01-22,M0338,İstanbul,E-posta,Giyim,Mont,2,2150,0,2,0
+L00060,2025-01-22,M0934,İzmir,Google,Kitap,Roman Seti,1,540,0,4,0
+L00061,2025-01-23,M0184,İzmir,Google,Ev & Yaşam,Nevresim,1,980,0,3,0
+L00062,2025-01-23,M0666,Antalya,Instagram,Giyim,Sweatshirt,2,740,0,3,0
+L00063,2025-01-23,M0979,Gaziantep,E-posta,Ev & Yaşam,Nevresim,1,980,0,6,0
+L00064,2025-01-24,M0320,Ankara,E-posta,Elektronik,Klavye,1,1650,0,2,0
+L00065,2025-01-24,M0823,Ankara,Instagram,Kitap,Çizgi Roman,1,420,0,3,0
+L00066,2025-01-24,M0976,Antalya,Tavsiye,Giyim,Mont,1,2150,0,4,0
+L00067,2025-01-25,M0304,İstanbul,E-posta,Kozmetik,Cilt Seti,3,790,0,3,0
+L00068,2025-01-25,M0676,İstanbul,Instagram,Giyim,Mont,1,2150,0,3,0
+L00069,2025-01-25,M0900,İstanbul,Google,Kitap,Roman Seti,1,540,0,3,1
+L00070,2025-01-25,M0961,Ankara,Google,Giyim,Sneaker,1,1890,0,2,0
+L00071,2025-01-26,M0590,İstanbul,E-posta,Giyim,Sneaker,2,1890,0,1,0
+L00072,2025-01-26,M0697,Antalya,Tavsiye,Kitap,Ajanda,1,310,0,4,0
+L00073,2025-01-26,M1015,İstanbul,Google,Elektronik,Powerbank,1,890,0,4,0
+L00074,2025-01-27,M0615,Bursa,E-posta,Elektronik,Kulaklık,1,1290,30,3,0
+L00075,2025-01-27,M0771,İstanbul,Instagram,Ev & Yaşam,Kahve Seti,2,1120,20,3,0
+L00076,2025-01-28,M0395,İstanbul,Google,Giyim,Mont,1,2150,0,2,0
+L00077,2025-01-28,M0467,Bursa,E-posta,Kitap,Çizgi Roman,2,420,20,3,0
+L00078,2025-01-28,M0826,İstanbul,Instagram,Ev & Yaşam,Kahve Seti,1,1120,0,3,0
+L00079,2025-02-01,M0108,Antalya,Tavsiye,Giyim,Sweatshirt,2,740,10,3,0
+L00080,2025-02-01,M0441,İstanbul,Google,Kitap,Ajanda,1,310,10,1,1
+L00081,2025-02-01,M0809,İstanbul,Google,Elektronik,Powerbank,1,890,10,1,0
+L00082,2025-02-01,M0986,İstanbul,Google,Giyim,Mont,1,2150,0,1,0
+L00083,2025-02-02,M0130,İstanbul,Instagram,Kozmetik,Saç Bakım,1,460,10,1,0
+L00084,2025-02-02,M0194,İstanbul,Instagram,Kozmetik,Cilt Seti,1,790,10,3,0
+L00085,2025-02-02,M0289,İzmir,Instagram,Kitap,Çizgi Roman,2,420,10,2,0
+L00086,2025-02-02,M0350,İstanbul,E-posta,Giyim,Sweatshirt,3,740,0,3,0
+L00087,2025-02-02,M0483,İstanbul,Google,Ev & Yaşam,Kahve Seti,2,1120,10,1,0
+L00087,2025-02-02,M0483,İstanbul,Google,Ev & Yaşam,Kahve Seti,2,1120,10,1,0
+L00088,2025-02-02,M0806,İstanbul,Instagram,Kozmetik,Cilt Seti,1,790,10,2,0
+L00089,2025-02-03,M0319,Antalya,Tavsiye,Elektronik,Kulaklık,2,1290,0,3,0
+L00090,2025-02-03,M0351,Bursa,Instagram,Kozmetik,Cilt Seti,1,790,0,4,0
+L00091,2025-02-03,M0609,İzmir,Instagram,Giyim,Mont,2,2150,0,3,0
+L00092,2025-02-03,M0948,antalya,E-posta,Ev & Yaşam,Masa Lambası,1,620,20,5,0
+L00093,2025-02-03,M0953,İzmir,Google,Ev & Yaşam,Masa Lambası,1,620,30,3,0
+L00094,2025-02-04,M1020,İzmir,Google,Elektronik,Powerbank,1,890,0,2,0
+L00095,2025-02-05,M0485,İstanbul,Tavsiye,Elektronik,Klavye,1,1650,10,3,0
+L00096,2025-02-05,M0987,Ankara,Tavsiye,Giyim,Mont,1,2150,20,2,0
+L00097,2025-02-06,M0252,İstanbul,E-posta,Ev & Yaşam,Kahve Seti,1,1120,0,2,0
+L00098,2025-02-07,M0318,Antalya,Instagram,Kitap,Ajanda,2,310,0,3,0
+L00099,2025-02-07,M0646,Gaziantep,E-posta,Giyim,Sneaker,1,1890,0,5,0
+L00100,2025-02-07,M0662,Ankara,Instagram,Kitap,Ajanda,3,310,0,2,0
+L00101,2025-02-07,M0663,Gaziantep,Instagram,Ev & Yaşam,Nevresim,1,980,10,5,0
+L00102,2025-02-07,M0693,Bursa,Tavsiye,Elektronik,Kulaklık,2,1290,10,2,0
+L00103,2025-02-08,M0050,İstanbul,Google,Ev & Yaşam,Masa Lambası,1,620,10,2,0
+L00104,2025-02-08,M0086,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,2,620,0,1,0
+L00105,2025-02-08,M0843,Bursa,Tavsiye,Elektronik,Powerbank,1,890,0,4,0
+L00106,2025-02-08,M1070,Ankara,Instagram,Ev & Yaşam,Kahve Seti,1,1120,0,2,0
+L00107,2025-02-09,M0459,Antalya,Instagram,Elektronik,Klavye,1,1650,0,4,0
+L00108,2025-02-09,M0912,Ankara,Google,Ev & Yaşam,Kahve Seti,2,1120,20,4,0
+L00109,2025-02-10,M0184,İzmir,Google,Kitap,Çizgi Roman,1,420,0,1,0
+L00110,2025-02-10,M0409,Gaziantep,Instagram,Kitap,Ajanda,3,310,0,6,0
+L00111,2025-02-10,M0920,İzmir,Google,Giyim,Mont,2,2150,20,3,0
+L00112,2025-02-10,M1119,İzmir,Google,Kitap,Roman Seti,2,540,20,2,0
+L00113,2025-02-11,M0009,Antalya,E-posta,Kitap,Roman Seti,2,540,0,3,1
+L00114,2025-02-11,M0059,İstanbul,Instagram,Kozmetik,Parfüm,1,1380,0,1,0
+L00115,2025-02-11,M0577,Gaziantep,Instagram,Kozmetik,Saç Bakım,1,460,0,6,0
+L00116,2025-02-11,M0969,İstanbul,Google,Kozmetik,Cilt Seti,1,790,10,2,0
+L00117,2025-02-11,M1108,İstanbul,E-posta,Ev & Yaşam,Kahve Seti,3,1120,0,2,0
+L00118,2025-02-12,M0378,Ankara,Instagram,Ev & Yaşam,Nevresim,1,980,0,3,0
+L00119,2025-02-12,M0640,İzmir,Google,Ev & Yaşam,Masa Lambası,1,620,0,4,0
+L00120,2025-02-12,M0783,Ankara,Instagram,Elektronik,Powerbank,1,890,0,2,0
+L00121,2025-02-12,M1088,Ankara,Google,Elektronik,Kulaklık,2,1290,30,2,0
+L00122,2025-02-13,M0014,Ankara,Google,Ev & Yaşam,Kahve Seti,1,1120,20,2,0
+L00123,2025-02-13,M0201,Antalya,E-posta,Ev & Yaşam,Kahve Seti,1,1120,0,3,0
+L00124,2025-02-13,M0230,Ankara,Google,Elektronik,Klavye,2,1650,0,3,0
+L00125,2025-02-13,M0400,Gaziantep,Google,Kozmetik,Cilt Seti,1,790,0,3,0
+L00126,2025-02-13,M0703,Ankara,E-posta,Giyim,Sneaker,2,1890,30,3,0
+L00127,2025-02-14,M0052,Gaziantep,Instagram,Elektronik,Klavye,2,1650,10,4,0
+L00128,2025-02-14,M0214,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,0,4,0
+L00129,2025-02-14,M0298,İstanbul,Google,Elektronik,Powerbank,1,890,10,1,0
+L00130,2025-02-15,M0347,Ankara,Google,Kitap,Ajanda,1,310,0,1,0
+L00131,2025-02-15,M0387,İstanbul,Tavsiye,Kozmetik,Cilt Seti,1,790,10,3,0
+L00132,2025-02-15,M0621,İstanbul,Instagram,Giyim,Sneaker,1,1890,0,1,0
+L00133,2025-02-15,M0675,Antalya,Instagram,Giyim,Mont,2,2150,30,3,0
+L00134,2025-02-16,M0111,İstanbul,Tavsiye,Ev & Yaşam,Nevresim,1,980,20,2,0
+L00135,2025-02-16,M0555,Ankara,E-posta,Kitap,Ajanda,1,310,0,2,0
+L00136,2025-02-16,M0838,Gaziantep,Instagram,Kitap,Ajanda,1,310,20,5,0
+L00137,2025-02-16,M0981,İzmir,Google,Kozmetik,Saç Bakım,1,460,0,3,0
+L00138,2025-02-16,M1139,İzmir,Tavsiye,Kozmetik,Cilt Seti,1,790,0,1,0
+L00139,2025-02-17,M1099,İzmir,Google,Kozmetik,Parfüm,1,1380,0,3,0
+L00140,2025-02-19,M0089,Ankara,Tavsiye,Kitap,Ajanda,2,310,10,3,0
+L00141,2025-02-19,M0243,İstanbul,Instagram,Ev & Yaşam,Kahve Seti,2,1120,10,4,0
+L00142,2025-02-19,M0440,İzmir,Google,Elektronik,Klavye,1,1650,0,3,0
+L00143,2025-02-21,M0652,İstanbul,Google,Giyim,Mont,3,2150,0,2,0
+L00144,2025-02-22,M0468,Ankara,Google,Giyim,Sneaker,1,1890,10,2,0
+L00145,2025-02-22,M0647,İzmir,Instagram,Giyim,Sweatshirt,1,740,0,1,0
+L00146,2025-02-22,M0760,İstanbul,Google,Elektronik,Kulaklık,2,1290,0,1,0
+L00147,2025-02-22,M0929,Bursa,Instagram,Ev & Yaşam,Masa Lambası,2,620,30,4,0
+L00148,2025-02-22,M0964,İstanbul,Instagram,Elektronik,Klavye,1,1650,10,2,0
+L00149,2025-02-22,M0976,Antalya,Tavsiye,Kitap,Roman Seti,1,540,20,3,0
+L00150,2025-02-23,M0588,Antalya,Instagram,Giyim,Sweatshirt,1,740,30,3,0
+L00151,2025-02-24,M0063,İstanbul,Tavsiye,Giyim,Mont,1,2150,20,2,0
+L00152,2025-02-24,M0953,İzmir,Google,Kitap,Çizgi Roman,1,420,10,3,0
+L00153,2025-02-25,M0251,İstanbul,Google,Giyim,Mont,1,2150,0,3,0
+L00154,2025-02-25,M0330,İstanbul,Tavsiye,Giyim,Sweatshirt,3,740,10,2,0
+L00155,2025-02-26,M0359,Ankara,Instagram,Kitap,Ajanda,1,310,20,3,0
+L00156,2025-02-26,M0706,İzmir,Google,Ev & Yaşam,Masa Lambası,1,620,10,3,0
+L00157,2025-02-26,M1147,Ankara,E-posta,Giyim,Mont,2,2150,0,3,0
+L00158,2025-02-27,M0531,İzmir,Instagram,Ev & Yaşam,Nevresim,3,980,0,4,0
+L00159,2025-02-27,M0866,Gaziantep,Tavsiye,Elektronik,Powerbank,1,890,10,6,0
+L00160,2025-02-27,M1016,Gaziantep,E-posta,Kozmetik,Cilt Seti,2,790,10,5,1
+L00161,2025-02-28,M0875,Bursa,Google,Ev & Yaşam,Nevresim,1,980,0,3,0
+L00162,2025-02-28,M0960,Gaziantep,Instagram,Giyim,Sweatshirt,1,740,0,3,0
+L00163,2025-02-28,M1116,İstanbul,Instagram,Giyim,Sneaker,1,1890,0,2,0
+L00164,2025-03-01,M0022,İstanbul,E-posta,Elektronik,Powerbank,1,890,0,3,0
+L00165,2025-03-01,M0075,İstanbul,Google,Giyim,Sweatshirt,1,740,0,3,0
+L00166,2025-03-01,M0188,Ankara,Google,Elektronik,Kulaklık,1,1290,20,4,0
+L00167,2025-03-01,M0282,İzmir,Google,Giyim,Sneaker,1,1890,0,4,0
+L00167,2025-03-01,M0282,İzmir,Google,Giyim,Sneaker,1,1890,0,4,0
+L00168,2025-03-01,M0745,Gaziantep,E-posta,Giyim,Mont,2,2150,0,3,1
+L00169,2025-03-01,M0825,Bursa,Instagram,Kitap,Çizgi Roman,1,420,10,2,0
+L00170,2025-03-01,M1054,Ankara,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,10,1,0
+L00171,2025-03-02,M0342,İzmir,Google,Elektronik,Kulaklık,1,1290,20,3,0
+L00172,2025-03-02,M0482,İstanbul,Google,Giyim,Sneaker,1,1890,30,1,0
+L00172,2025-03-02,M0482,İstanbul,Google,Giyim,Sneaker,1,1890,30,1,0
+L00173,2025-03-02,M0683,Antalya,Google,Ev & Yaşam,Kahve Seti,3,1120,20,3,0
+L00174,2025-03-02,M0713,İstanbul,Instagram,Ev & Yaşam,Masa Lambası,1,620,10,2,0
+L00175,2025-03-03,M0419,Bursa,Instagram,Elektronik,Kulaklık,1,1290,0,2,0
+L00176,2025-03-04,M0107,İstanbul,Instagram,Kitap,Çizgi Roman,2,420,0,2,0
+L00177,2025-03-05,M0152,Ankara,E-posta,Giyim,Sneaker,2,1890,0,2,0
+L00178,2025-03-05,M0351,Bursa,Instagram,Elektronik,Powerbank,2,890,30,4,0
+L00179,2025-03-05,M0885,Bursa,Instagram,Ev & Yaşam,Masa Lambası,1,620,0,2,0
+L00180,2025-03-06,M0337,İzmir,Google,Elektronik,Klavye,1,1650,0,5,0
+L00181,2025-03-06,M0384,Ankara,Instagram,Kozmetik,Cilt Seti,2,790,0,3,0
+L00182,2025-03-06,M0484,İstanbul,Google,Elektronik,Powerbank,2,890,30,3,0
+L00183,2025-03-07,M0213,Gaziantep,E-posta,Elektronik,Powerbank,1,890,10,5,0
+L00184,2025-03-07,M0710,İstanbul,E-posta,Kozmetik,Parfüm,1,1380,0,1,0
+L00185,2025-03-08,M0111,İstanbul,Tavsiye,Kitap,Roman Seti,1,540,0,2,0
+L00186,2025-03-08,M0119,Ankara,Tavsiye,Giyim,Sneaker,1,1890,0,2,0
+L00187,2025-03-08,M0338,İstanbul,E-posta,Giyim,Sneaker,1,1890,0,1,0
+L00188,2025-03-08,M0415,İstanbul,Google,Elektronik,Kulaklık,2,1290,0,1,0
+L00189,2025-03-08,M0955,İstanbul,Instagram,Ev & Yaşam,Kahve Seti,3,1120,0,2,0
+L00190,2025-03-08,M1112,İstanbul,Google,Elektronik,Klavye,1,1650,0,2,0
+L00191,2025-03-09,M0196,İzmir,E-posta,Giyim,Sweatshirt,3,740,0,3,0
+L00192,2025-03-09,M0300,Ankara,Tavsiye,Elektronik,Kulaklık,3,1290,0,2,0
+L00193,2025-03-09,M0402,Bursa,Google,Giyim,Mont,1,2150,0,3,0
+L00194,2025-03-09,M0539,Gaziantep,E-posta,Giyim,Mont,1,2150,0,5,0
+L00195,2025-03-09,M0756,Bursa,E-posta,Giyim,Mont,1,2150,0,2,0
+L00196,2025-03-10,M0064,Ankara,Google,Kozmetik,Saç Bakım,2,460,10,3,0
+L00197,2025-03-10,M0221,Gaziantep,Google,Kozmetik,Saç Bakım,1,46000,0,7,1
+L00198,2025-03-10,M0406,Ankara,Tavsiye,Giyim,Mont,1,2150,0,4,1
+L00199,2025-03-10,M0869,İstanbul,Instagram,Giyim,Sneaker,1,1890,20,3,0
+L00200,2025-03-10,M0992,Antalya,E-posta,Ev & Yaşam,Masa Lambası,1,620,10,3,0
+L00201,2025-03-11,M0304,İstanbul,E-posta,Elektronik,Klavye,1,1650,20,2,0
+L00202,2025-03-11,M0515,İstanbul,Tavsiye,Giyim,Sneaker,1,1890,0,3,0
+L00203,2025-03-11,M0723,Istanbul ,Instagram,Kozmetik,Cilt Seti,1,790,10,1,0
+L00204,2025-03-12,M0089,Ankara,Tavsiye,Kozmetik,Cilt Seti,1,790,30,3,0
+L00205,2025-03-12,M0416,,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,10,2,0
+L00206,2025-03-13,M0017,İstanbul,E-posta,Kozmetik,Parfüm,1,1380,0,2,0
+L00207,2025-03-13,M0254,İstanbul,E-posta,Giyim,Mont,2,2150,20,2,0
+L00208,2025-03-13,M0918,İzmir,E-posta,Elektronik,Powerbank,2,890,0,2,0
+L00209,2025-03-13,M0948,Antalya,E-posta,Ev & Yaşam,Kahve Seti,1,1120,20,2,0
+L00210,2025-03-14,M0258,Ankara,Instagram,Elektronik,Kulaklık,1,1290,10,4,0
+L00211,2025-03-14,M0261,İzmir,Google,Giyim,Sweatshirt,1,740,0,2,0
+L00212,2025-03-14,M0386,Ankara,Google,Ev & Yaşam,Nevresim,2,980,0,2,0
+L00213,2025-03-14,M0658,Gaziantep,Instagram,Giyim,Mont,1,2150,0,6,1
+L00214,2025-03-14,M0841,Bursa,Instagram,Kitap,Roman Seti,2,540,10,3,0
+L00215,2025-03-15,M0808,İzmir,Google,Ev & Yaşam,Kahve Seti,1,1120,0,3,0
+L00216,2025-03-15,M0973,Bursa,Google,Elektronik,Klavye,1,1650,0,4,1
+L00217,2025-03-16,M0080,Ankara,Instagram,Giyim,Sweatshirt,1,740,20,4,0
+L00218,2025-03-16,M0118,Gaziantep,Instagram,Kitap,Ajanda,3,310,30,4,0
+L00219,2025-03-16,M0273,İstanbul,Google,Elektronik,Klavye,2,1650,0,2,0
+L00220,2025-03-16,M0656,Ankara,Instagram,Elektronik,Klavye,1,1650,10,4,0
+L00221,2025-03-16,M0747,Bursa,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,0,3,0
+L00222,2025-03-16,M1082,İstanbul,Instagram,Elektronik,Klavye,1,1650,0,3,0
+L00223,2025-03-17,M0086,İstanbul,E-posta,Giyim,Mont,1,2150,30,1,0
+L00224,2025-03-18,M0281,Antalya,Google,Kitap,Ajanda,3,310,0,4,0
+L00225,2025-03-18,M0385,Bursa,E-posta,Kozmetik,Saç Bakım,1,460,30,3,0
+L00226,2025-03-18,M0537,Ankara,E-posta,Ev & Yaşam,Nevresim,3,980,20,4,0
+L00227,2025-03-18,M0552,Ankara,Tavsiye,Elektronik,Klavye,2,165000,10,2,0
+L00228,2025-03-18,M1016,Gaziantep,E-posta,Giyim,Sweatshirt,1,740,10,5,1
+L00229,2025-03-18,M1122,İstanbul,Instagram,Kitap,Çizgi Roman,1,420,0,3,0
+L00230,2025-03-19,M0131,İstanbul,Google,Giyim,Mont,1,2150,0,2,0
+L00231,2025-03-19,M0458,İstanbul,Google,Giyim,Mont,1,2150,0,3,0
+L00232,2025-03-19,M0607,Gaziantep,Instagram,Ev & Yaşam,Nevresim,1,980,0,4,0
+L00233,2025-03-19,M0636,İstanbul,Tavsiye,Kitap,Roman Seti,1,540,20,2,0
+L00233,2025-03-19,M0636,İstanbul,Tavsiye,Kitap,Roman Seti,1,540,20,2,0
+L00234,2025-03-19,M0661,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,10,1,0
+L00235,2025-03-19,M0687,Ankara,E-posta,Giyim,Sneaker,1,1890,20,1,0
+L00236,2025-03-20,M0128,İzmir,Instagram,Elektronik,Klavye,1,1650,10,3,0
+L00237,2025-03-20,M0387,İstanbul,Tavsiye,Kitap,Roman Seti,1,540,0,1,0
+L00238,2025-03-20,M0411,Antalya,Tavsiye,Kozmetik,Cilt Seti,1,790,0,5,0
+L00239,2025-03-20,M0494,İstanbul,Instagram,Kitap,Çizgi Roman,1,420,10,3,0
+L00240,2025-03-21,M0161,İstanbul,Tavsiye,Kitap,Roman Seti,1,540,10,2,0
+L00241,2025-03-21,M0966,Ankara,Instagram,Kozmetik,Cilt Seti,1,790,10,2,0
+L00242,2025-03-21,M1089,Ankara,Instagram,Elektronik,Kulaklık,2,1290,0,1,0
+L00243,2025-03-22,M0350,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,2,620,0,3,0
+L00244,2025-03-22,M0952,Ankara,E-posta,Ev & Yaşam,Masa Lambası,1,620,0,2,0
+L00245,2025-03-22,M0981,İzmir,Google,Elektronik,Powerbank,2,890,0,4,0
+L00246,2025-03-22,M1005,İstanbul,Instagram,Kozmetik,Parfüm,1,1380,0,2,0
+L00247,2025-03-23,M0152,Ankara,E-posta,Elektronik,Powerbank,1,890,0,2,0
+L00248,2025-03-23,M0468,Ankara,Google,Kozmetik,Cilt Seti,1,790,0,2,0
+L00249,2025-03-23,M0677,İstanbul,Instagram,Giyim,Mont,2,2150,0,1,0
+L00250,2025-03-23,M0708,Antalya,Instagram,Ev & Yaşam,Kahve Seti,1,1120,0,2,0
+L00251,2025-03-23,M0928,Ankara,Instagram,Giyim,Sweatshirt,1,740,0,3,0
+L00252,2025-03-23,M0976,Antalya,Tavsiye,Kozmetik,Saç Bakım,1,460,10,3,0
+L00253,2025-03-23,M1107,İstanbul,Instagram,Kozmetik,Cilt Seti,2,790,30,1,0
+L00254,2025-03-24,M0524,Antalya,Google,Kitap,Ajanda,2,310,0,4,0
+L00255,2025-03-24,M0675,Antalya,Instagram,Elektronik,Kulaklık,1,1290,0,4,0
+L00256,2025-03-24,M0974,İstanbul,Instagram,Giyim,Mont,1,2150,0,1,0
+L00257,2025-03-25,M0251,İstanbul,Google,Giyim,Sneaker,3,1890,0,2,0
+L00258,2025-03-25,M0428,İzmir,Google,Ev & Yaşam,Kahve Seti,2,1120,0,3,0
+L00259,2025-03-25,M0459,Antalya,Instagram,Ev & Yaşam,Nevresim,1,980,30,4,0
+L00260,2025-03-25,M0888,ISTANBUL,Instagram,Kitap,Roman Seti,2,540,0,1,0
+L00261,2025-03-25,M0953,IZMIR,Google,Elektronik,Powerbank,1,890,0,3,0
+L00262,2025-03-26,M0005,İstanbul,Tavsiye,Ev & Yaşam,Nevresim,1,980,0,1,0
+L00263,2025-03-26,M0114,Istanbul ,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,0,3,0
+L00264,2025-03-26,M0185,İstanbul,Google,Giyim,Sneaker,1,1890,30,2,1
+L00265,2025-03-26,M0448,Bursa,E-posta,Kozmetik,Saç Bakım,1,460,0,4,1
+L00266,2025-03-27,M1010,G.Antep,Tavsiye,Kitap,Çizgi Roman,1,420,0,4,0
+L00267,2025-03-27,M1063,İzmir,Google,Giyim,Sweatshirt,2,740,10,1,0
+L00268,2025-03-27,M1094,İstanbul,Google,Elektronik,Powerbank,1,890,0,3,0
+L00269,2025-03-27,M1127,Ankara,Tavsiye,Giyim,Sneaker,2,1890,10,2,0
+L00270,2025-03-28,M0166,Ankara,Instagram,Giyim,Sweatshirt,1,740,20,3,0
+L00271,2025-03-28,M0493,Ankara,Tavsiye,Elektronik,Klavye,3,1650,0,3,0
+L00272,2025-03-28,M0500,Ankara,Instagram,Elektronik,Powerbank,1,890,0,1,0
+L00273,2025-03-28,M0586,Bursa,E-posta,Elektronik,Klavye,1,1650,0,2,0
+L00274,2025-03-28,M0814,Gaziantep,Google,Elektronik,Kulaklık,1,1290,30,6,0
+L00275,2025-03-29,M0342,İzmir,Google,Kitap,Ajanda,1,310,0,3,0
+L00276,2025-03-30,M0243,İstanbul,Instagram,Elektronik,Kulaklık,1,1290,0,3,0
+L00277,2025-03-30,M0996,Ankara,E-posta,Ev & Yaşam,Masa Lambası,1,620,0,3,0
+L00278,2025-03-31,M0809,İstanbul,Google,Giyim,Sneaker,1,1890,10,2,0
+L00279,2025-03-31,M0826,İstanbul,Instagram,Kitap,Roman Seti,1,540,0,2,0
+L00279,2025-03-31,M0826,İstanbul,Instagram,Kitap,Roman Seti,1,540,0,2,0
+L00280,2025-04-01,M0784,İzmir,Google,Elektronik,Klavye,2,1650,20,2,0
+L00281,2025-04-01,M0936,İstanbul,Tavsiye,Kozmetik,Cilt Seti,1,790,10,1,0
+L00282,2025-04-01,M1070,ANKARA,Instagram,Kozmetik,Parfüm,3,1380,30,2,0
+L00283,2025-04-02,M0028,Gaziantep,Instagram,Elektronik,Kulaklık,1,1290,0,4,0
+L00284,2025-04-02,M0039,İstanbul,Tavsiye,Kozmetik,Saç Bakım,1,460,20,1,0
+L00285,2025-04-02,M0224,Ankara,Tavsiye,Kozmetik,Parfüm,2,1380,20,4,0
+L00286,2025-04-02,M0613,Antalya,Tavsiye,Giyim,Sneaker,2,1890,20,4,0
+L00287,2025-04-02,M1083,Antalya,Instagram,Elektronik,Kulaklık,2,1290,10,3,0
+L00288,2025-04-02,M1092,İstanbul,E-posta,Kozmetik,Cilt Seti,2,790,0,1,0
+L00289,2025-04-03,M0050,istanbul,Google,Kitap,Roman Seti,3,540,30,3,0
+L00290,2025-04-03,M0678,Ankara,Instagram,Ev & Yaşam,Nevresim,2,980,0,3,0
+L00291,2025-04-03,M0703,ankara,E-posta,Giyim,Sneaker,1,1890,0,4,0
+L00292,2025-04-04,M0070,İstanbul,Instagram,Ev & Yaşam,Kahve Seti,2,1120,0,2,0
+L00293,2025-04-04,M0381,İstanbul,E-posta,Ev & Yaşam,Kahve Seti,1,1120,30,3,0
+L00294,2025-04-04,M0643,Gaziantep,E-posta,Giyim,Sneaker,1,1890,20,6,1
+L00295,2025-04-04,M0693,Bursa,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,0,3,0
+L00296,2025-04-04,M0910,İstanbul,E-posta,Ev & Yaşam,Nevresim,2,980,0,2,0
+L00297,2025-04-04,M1015,İstanbul,Google,Elektronik,Powerbank,1,890,20,4,0
+L00298,2025-04-05,M0162,İstanbul,E-posta,Kitap,Ajanda,1,310,0,1,0
+L00299,2025-04-05,M0173,Bursa,Instagram,Ev & Yaşam,Nevresim,2,980,0,3,0
+L00300,2025-04-05,M0188,Ankara,Google,Ev & Yaşam,Nevresim,1,980,0,5,0
+L00301,2025-04-05,M0212,Gaziantep,E-posta,Kitap,Çizgi Roman,1,420,30,4,0
+L00302,2025-04-05,M0332,Ankara,Instagram,Giyim,Mont,2,2150,0,4,0
+L00303,2025-04-05,M0419,Bursa,Instagram,Kozmetik,Saç Bakım,1,460,10,4,0
+L00304,2025-04-05,M0572,İstanbul,Instagram,Kitap,Roman Seti,3,540,10,4,1
+L00305,2025-04-05,M0759,İzmir,Instagram,Kozmetik,Parfüm,1,1380,30,2,0
+L00306,2025-04-05,M0843,Bursa,Tavsiye,Elektronik,Klavye,1,1650,10,4,0
+L00307,2025-04-05,M1055,Ankara,E-posta,Giyim,Sweatshirt,1,740,0,3,0
+L00308,2025-04-06,M0063,İstanbul,Tavsiye,Kitap,Roman Seti,1,540,30,4,0
+L00309,2025-04-06,M0422,İstanbul,Tavsiye,Ev & Yaşam,Nevresim,1,980,10,2,0
+L00310,2025-04-06,M0681,Ankara,Google,Giyim,Mont,1,2150,0,1,0
+L00311,2025-04-06,M0818,Gaziantep,Tavsiye,Giyim,Sweatshirt,1,740,10,7,0
+L00312,2025-04-06,M0904,İzmir,Instagram,Kozmetik,Saç Bakım,1,460,0,2,0
+L00313,2025-04-06,M0951,İstanbul,E-posta,Giyim,Sneaker,1,1890,0,2,0
+L00314,2025-04-06,M1050,İzmir,Instagram,Ev & Yaşam,Nevresim,1,980,0,1,1
+L00315,2025-04-07,M0113,İzmir,Instagram,Giyim,Sweatshirt,1,740,0,3,1
+L00316,2025-04-07,M0425,İstanbul,E-posta,Giyim,Sneaker,1,1890,20,1,0
+L00317,2025-04-07,M0599,Bursa,Instagram,Giyim,Mont,2,2150,0,2,0
+L00318,2025-04-07,M0870,İstanbul,Instagram,Kitap,Ajanda,1,310,0,3,0
+L00319,2025-04-08,M0055,Ankara,Instagram,Giyim,Sneaker,1,1890,0,4,0
+L00320,2025-04-08,M0903,İstanbul,Instagram,Ev & Yaşam,Nevresim,3,980,0,2,0
+L00321,2025-04-08,M1139,İzmir,Tavsiye,Giyim,Sweatshirt,2,740,0,3,0
+L00322,2025-04-09,M0347,Ankara,Google,Kozmetik,Saç Bakım,1,460,0,2,0
+L00323,2025-04-09,M0569,İstanbul,Google,Kitap,Roman Seti,1,540,20,1,0
+L00324,2025-04-09,M0590,İstanbul,E-posta,Giyim,Sweatshirt,2,740,20,1,0
+L00325,2025-04-09,M1149,İstanbul,Tavsiye,Giyim,Sneaker,2,1890,0,3,0
+L00326,2025-04-10,M0099,İstanbul,Instagram,Ev & Yaşam,Nevresim,2,980,20,1,0
+L00327,2025-04-10,M0110,İstanbul,Google,Kitap,Çizgi Roman,1,420,0,2,1
+L00328,2025-04-10,M0494,İstanbul,Instagram,Ev & Yaşam,Kahve Seti,1,1120,0,3,0
+L00329,2025-04-10,M0729,Bursa,Google,Giyim,Sneaker,1,1890,0,4,0
+L00330,2025-04-10,M0907,İstanbul,Google,Elektronik,Klavye,1,1650,0,3,0
+L00331,2025-04-10,M1089,Ankara,Instagram,Kozmetik,Saç Bakım,1,460,0,2,0
+L00332,2025-04-11,M0625,İstanbul,Instagram,Elektronik,Kulaklık,2,1290,0,2,0
+L00333,2025-04-11,M0733,Gaziantep,E-posta,Giyim,Sneaker,1,1890,30,5,0
+L00334,2025-04-11,M0771,İstanbul,Instagram,Giyim,Mont,2,2150,20,2,0
+L00335,2025-04-11,M0987,Ankara,Tavsiye,Kitap,Roman Seti,1,540,20,3,0
+L00336,2025-04-12,M0467,Bursa,E-posta,Elektronik,Kulaklık,1,1290,20,5,0
+L00337,2025-04-12,M0900,İstanbul,Google,Elektronik,Powerbank,2,890,0,1,0
+L00338,2025-04-13,M0052,Gaziantep,Instagram,Giyim,Mont,1,2150,0,5,0
+L00339,2025-04-13,M0180,Ankara,Google,Kitap,Ajanda,3,310,20,2,0
+L00340,2025-04-13,M0221,Gaziantep,Google,Elektronik,Klavye,1,1650,10,4,0
+L00341,2025-04-13,M0646,Gaziantep,E-posta,Giyim,Mont,2,2150,0,6,0
+L00342,2025-04-13,M0757,Antalya,Instagram,Giyim,Mont,1,2150,0,4,0
+L00343,2025-04-13,M0859,İstanbul,Instagram,Kozmetik,Saç Bakım,1,460,20,3,0
+L00344,2025-04-13,M0926,Gaziantep,E-posta,Elektronik,Powerbank,2,890,0,5,0
+L00345,2025-04-13,M1052,Ankara,Instagram,Kozmetik,Cilt Seti,3,790,0,2,0
+L00346,2025-04-14,M0064,Ankara,Google,Kozmetik,Saç Bakım,1,460,10,2,0
+L00347,2025-04-14,M0289,İzmir,Instagram,Giyim,Mont,2,2150,0,3,1
+L00348,2025-04-14,M0294,Ankara,Google,Kozmetik,Parfüm,1,1380,0,3,0
+L00349,2025-04-14,M0416,Ankara,Tavsiye,Kozmetik,Cilt Seti,1,790,30,3,0
+L00350,2025-04-14,M0555,Ankara,E-posta,Elektronik,Klavye,1,1650,0,2,0
+L00351,2025-04-14,M0594,Bursa,Google,Kitap,Ajanda,1,310,0,3,0
+L00352,2025-04-14,M0744,Bursa,Instagram,Giyim,Sneaker,1,1890,30,4,0
+L00353,2025-04-15,M0080,Ankara,Instagram,Elektronik,Powerbank,1,890,10,2,0
+L00354,2025-04-15,M0089,Ankara,Tavsiye,Giyim,Mont,1,2150,20,3,0
+L00355,2025-04-15,M0139,İstanbul,Instagram,Giyim,Sneaker,1,1890,0,2,1
+L00356,2025-04-15,M0554,İzmir,Instagram,Giyim,Sweatshirt,2,740,20,2,0
+L00357,2025-04-15,M1111,İzmir,Google,Kitap,Çizgi Roman,3,420,0,3,0
+L00358,2025-04-16,M0194,İstanbul,Instagram,Kozmetik,Saç Bakım,2,460,0,2,0
+L00359,2025-04-16,M0198,İstanbul,Instagram,Kitap,Roman Seti,2,540,0,2,0
+L00360,2025-04-16,M0965,İzmir,Google,Giyim,Sweatshirt,1,740,20,3,0
+L00361,2025-04-16,M1113,Ankara,Google,Giyim,Sneaker,1,1890,0,3,0
+L00362,2025-04-17,M0241,Ankara,Google,Giyim,Mont,1,2150,20,3,0
+L00363,2025-04-17,M0295,İstanbul,Instagram,Kozmetik,Parfüm,3,1380,0,1,0
+L00364,2025-04-17,M0320,,E-posta,Elektronik,Powerbank,1,890,10,3,0
+L00365,2025-04-17,M1005,İstanbul,Instagram,Kozmetik,Saç Bakım,1,460,0,2,0
+L00366,2025-04-18,M0144,İstanbul,Tavsiye,Giyim,Sweatshirt,1,740,30,3,0
+L00367,2025-04-18,M0150,İstanbul,Instagram,Giyim,Sneaker,1,1890,20,1,0
+L00368,2025-04-18,M0286,İstanbul,Instagram,Elektronik,Powerbank,1,890,0,1,0
+L00369,2025-04-18,M0319,Antalya,Tavsiye,Giyim,Mont,1,2150,0,2,0
+L00370,2025-04-18,M0326,İstanbul,Instagram,Ev & Yaşam,Masa Lambası,1,620,0,2,0
+L00371,2025-04-19,M0868,İstanbul,Instagram,Kozmetik,Saç Bakım,2,460,10,2,0
+L00372,2025-04-19,M1000,İzmir,E-posta,Kozmetik,Parfüm,1,1380,0,3,0
+L00373,2025-04-20,M0095,İstanbul,Instagram,Elektronik,Klavye,1,1650,20,2,0
+L00374,2025-04-20,M0134,Ankara,Instagram,Kozmetik,Parfüm,1,1380,0,2,0
+L00375,2025-04-20,M0451,Ankara,Instagram,Kozmetik,Cilt Seti,2,790,30,3,0
+L00376,2025-04-20,M0506,İstanbul,Tavsiye,Giyim,Sneaker,1,1890,0,2,0
+L00377,2025-04-20,M0901,İstanbul,E-posta,Kitap,Ajanda,1,310,20,4,0
+L00378,2025-04-21,M0007,Ankara,Tavsiye,Giyim,Sweatshirt,1,740,20,2,0
+L00379,2025-04-21,M0411,Antalya,Tavsiye,Giyim,Mont,2,2150,30,4,0
+L00380,2025-04-21,M0887,Gaziantep,Google,Ev & Yaşam,Kahve Seti,1,1120,0,5,0
+L00381,2025-04-22,M0114,İstanbul,Tavsiye,Ev & Yaşam,Kahve Seti,2,1120,20,3,0
+L00382,2025-04-22,M0305,Antalya,Tavsiye,Giyim,Sneaker,3,1890,0,5,0
+L00383,2025-04-22,M0581,İstanbul,Google,Elektronik,Powerbank,2,890,0,2,0
+L00384,2025-04-22,M0669,İstanbul,E-posta,Ev & Yaşam,Kahve Seti,1,1120,20,1,0
+L00385,2025-04-22,M1016,Gaziantep,E-posta,Giyim,Mont,1,2150,0,6,0
+L00386,2025-04-22,M1112,İstanbul,Google,Kitap,Roman Seti,1,540,0,1,0
+L00387,2025-04-23,M0230,Ankara,Google,Ev & Yaşam,Masa Lambası,1,620,20,4,0
+L00388,2025-04-23,M0273,İstanbul,Google,Giyim,Sweatshirt,2,740,0,2,0
+L00389,2025-04-23,M0399,Bursa,E-posta,Kitap,Roman Seti,1,540,10,4,0
+L00390,2025-04-23,M0730,,E-posta,Giyim,Sneaker,2,1890,10,3,0
+L00391,2025-04-23,M0841,Bursa,Instagram,Kitap,Ajanda,3,310,20,3,0
+L00392,2025-04-23,M1082,İstanbul,Instagram,Elektronik,Kulaklık,2,1290,20,2,0
+L00393,2025-04-23,M1101,İstanbul,Instagram,Giyim,Sweatshirt,1,740,0,2,0
+L00394,2025-04-23,M1107,İstanbul,Instagram,Elektronik,Powerbank,1,890,0,3,0
+L00395,2025-04-24,M1115,İzmir,E-posta,Kitap,Çizgi Roman,1,420,0,4,0
+L00396,2025-04-25,M0091,İstanbul,Instagram,Ev & Yaşam,Nevresim,1,980,30,1,0
+L00397,2025-04-25,M0188,Ankara,Google,Giyim,Mont,1,2150,20,2,0
+L00398,2025-04-25,M0330,İstanbul,Tavsiye,Kozmetik,Saç Bakım,1,460,0,1,0
+L00399,2025-04-25,M0663,Gaziantep,Instagram,Giyim,Mont,1,2150,0,5,0
+L00400,2025-04-25,M0807,İzmir,E-posta,Ev & Yaşam,Kahve Seti,1,1120,0,4,0
+L00401,2025-04-26,M0078,İstanbul,E-posta,Giyim,Mont,1,2150,20,1,0
+L00402,2025-04-26,M0502,İstanbul,E-posta,Kitap,Ajanda,2,310,0,3,0
+L00403,2025-04-26,M0587,İstanbul,Google,Giyim,Sweatshirt,1,740,0,4,0
+L00404,2025-04-26,M0843,Bursa,Tavsiye,Elektronik,Kulaklık,1,1290,30,4,0
+L00405,2025-04-26,M0986,İstanbul,Google,Giyim,Mont,1,2150,0,3,0
+L00406,2025-04-27,M0058,İstanbul,Instagram,Elektronik,Kulaklık,1,1290,30,2,0
+L00407,2025-04-27,M0338,İstanbul,E-posta,Giyim,Mont,1,2150,10,3,0
+L00408,2025-04-27,M0510,İstanbul,Instagram,Elektronik,Powerbank,1,890,10,1,0
+L00409,2025-04-27,M0534,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,20,2,0
+L00410,2025-04-27,M0950,Ankara,E-posta,Elektronik,Powerbank,1,890,0,2,0
+L00411,2025-04-27,M1008,Ankara,E-posta,Giyim,Sneaker,1,1890,0,3,0
+L00412,2025-04-27,M1055,Ankara,E-posta,Giyim,Sweatshirt,1,740,20,2,0
+L00413,2025-04-28,M0613,Antalya,Tavsiye,Ev & Yaşam,Nevresim,2,980,0,4,0
+L00414,2025-04-29,M0014,Ankara,Google,Elektronik,Klavye,1,1650,0,2,0
+L00415,2025-04-29,M0111,İstanbul,Tavsiye,Elektronik,Powerbank,1,890,0,1,0
+L00416,2025-04-29,M0494,İstanbul,Instagram,Ev & Yaşam,Nevresim,1,980,30,2,0
+L00417,2025-04-29,M0687,,E-posta,Elektronik,Kulaklık,1,1290,10,4,0
+L00418,2025-04-30,M0428,İzmir,Google,Elektronik,Kulaklık,1,1290,20,3,0
+L00419,2025-05-01,M0005,İstanbul,Tavsiye,Kitap,Ajanda,1,310,0,1,0
+L00420,2025-05-01,M0174,İstanbul,Instagram,Giyim,Sweatshirt,1,740,0,2,0
+L00421,2025-05-01,M0276,İstanbul,Google,Giyim,Sweatshirt,1,740,20,1,0
+L00422,2025-05-01,M0415,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,0,1,0
+L00423,2025-05-01,M0592,İzmir,Tavsiye,Kitap,Roman Seti,1,540,0,3,0
+L00424,2025-05-01,M1040,Antalya,Google,Kozmetik,Saç Bakım,3,460,20,5,0
+L00425,2025-05-02,M0622,İzmir,Google,Ev & Yaşam,Nevresim,3,980,30,3,0
+L00426,2025-05-03,M0234,İzmir,E-posta,Kozmetik,Cilt Seti,2,790,30,1,1
+L00427,2025-05-03,M0369,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,1,620,30,3,0
+L00428,2025-05-04,M0388,İstanbul,Tavsiye,Kitap,Roman Seti,3,540,30,3,0
+L00429,2025-05-04,M0689,Ankara,E-posta,Elektronik,Klavye,1,1650,30,3,0
+L00430,2025-05-04,M0960,Gaziantep,Instagram,Elektronik,Kulaklık,1,1290,0,5,0
+L00431,2025-05-04,M1010,Gaziantep,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,0,6,0
+L00432,2025-05-05,M0010,İstanbul,Google,Kozmetik,Cilt Seti,1,790,0,2,0
+L00433,2025-05-05,M0051,İstanbul,Instagram,Ev & Yaşam,Masa Lambası,1,620,0,2,0
+L00434,2025-05-05,M0145,İstanbul,E-posta,Giyim,Sweatshirt,1,740,0,1,0
+L00435,2025-05-05,M0224,Ankara,Tavsiye,Giyim,Mont,1,2150,10,3,0
+L00436,2025-05-05,M0359,Ankara,Instagram,Giyim,Sneaker,1,1890,20,2,1
+L00437,2025-05-05,M0421,Ankara,Instagram,Kozmetik,Saç Bakım,1,460,0,4,0
+L00438,2025-05-05,M0474,Bursa,Google,Kozmetik,Cilt Seti,1,790,0,5,0
+L00439,2025-05-05,M0491,İstanbul,Instagram,Kozmetik,Parfüm,1,1380,0,1,0
+L00440,2025-05-05,M0845,İzmir,Google,Elektronik,Kulaklık,1,1290,0,4,0
+L00441,2025-05-05,M0959,İzmir,Tavsiye,Elektronik,Klavye,2,1650,10,3,0
+L00442,2025-05-06,M0034,,Google,Kozmetik,Cilt Seti,2,790,20,2,0
+L00443,2025-05-06,M0297,İstanbul,Tavsiye,Giyim,Mont,1,2150,0,2,0
+L00444,2025-05-06,M1009,İzmir,Instagram,Giyim,Mont,1,215000,10,3,0
+L00445,2025-05-06,M1096,Ankara,E-posta,Kozmetik,Cilt Seti,2,790,20,3,0
+L00446,2025-05-07,M0131,İstanbul,Google,Ev & Yaşam,Kahve Seti,1,1120,0,1,0
+L00447,2025-05-07,M0214,İstanbul,Google,Ev & Yaşam,Masa Lambası,1,620,0,4,0
+L00448,2025-05-07,M0417,İzmir,E-posta,Kozmetik,Parfüm,1,1380,20,2,0
+L00449,2025-05-07,M0483,İstanbul,Google,Kozmetik,Parfüm,1,1380,0,3,0
+L00450,2025-05-07,M1122,İstanbul,Instagram,Giyim,Mont,1,2150,10,1,0
+L00451,2025-05-08,M0252,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,1,620,30,3,0
+L00452,2025-05-08,M0402,Bursa,Google,Elektronik,Kulaklık,1,1290,10,3,0
+L00453,2025-05-08,M0434,İzmir,Google,Ev & Yaşam,Kahve Seti,1,1120,0,3,0
+L00454,2025-05-08,M0436,İzmir,Tavsiye,Ev & Yaşam,Nevresim,2,980,0,3,0
+L00455,2025-05-08,M0533,Bursa,E-posta,Giyim,Mont,1,2150,20,2,0
+L00456,2025-05-08,M0672,Bursa,Instagram,Giyim,Sweatshirt,2,740,0,3,0
+L00457,2025-05-08,M0695,İstanbul,Google,Giyim,Sneaker,2,1890,10,4,0
+L00458,2025-05-08,M0998,Gaziantep,Google,Kozmetik,Parfüm,2,1380,0,6,0
+L00459,2025-05-08,M1054,Ankara,Tavsiye,Kitap,Ajanda,1,310,0,2,0
+L00460,2025-05-08,M1147,Ankara,E-posta,Elektronik,Kulaklık,1,1290,0,3,0
+L00461,2025-05-09,M0440,İzmir,Google,Giyim,Sneaker,1,1890,20,3,1
+L00462,2025-05-09,M0478,Bursa,Google,Elektronik,Powerbank,2,890,20,3,0
+L00463,2025-05-09,M0706,İzmir,Google,Kitap,Çizgi Roman,1,420,10,3,0
+L00464,2025-05-09,M0733,Gaziantep,E-posta,Elektronik,Powerbank,1,890,0,5,1
+L00465,2025-05-10,M0493,Ankara,Tavsiye,Kozmetik,Parfüm,2,1380,10,1,0
+L00466,2025-05-10,M0956,Ankara,Instagram,Elektronik,Powerbank,1,890,10,2,0
+L00467,2025-05-10,M0970,İstanbul,Google,Elektronik,Klavye,1,165000,10,1,0
+L00468,2025-05-11,M0766,Antalya,Instagram,Elektronik,Kulaklık,2,1290,0,3,0
+L00469,2025-05-12,M0087,Antalya,E-posta,Elektronik,Klavye,2,1650,20,3,0
+L00470,2025-05-12,M0251,İstanbul,Google,Ev & Yaşam,Kahve Seti,1,1120,0,1,0
+L00471,2025-05-12,M0308,Bursa,Google,Giyim,Mont,1,2150,10,2,0
+L00472,2025-05-12,M0488,Antalya,Instagram,Giyim,Sweatshirt,2,740,20,4,0
+L00473,2025-05-12,M0662,Ankara,Instagram,Elektronik,Kulaklık,3,1290,0,4,0
+L00474,2025-05-12,M0911,İstanbul,Instagram,Elektronik,Powerbank,1,890,20,1,0
+L00475,2025-05-12,M1128,İzmir,Instagram,Kozmetik,Cilt Seti,1,790,0,2,1
+L00476,2025-05-13,M0184,İzmir,Google,Kozmetik,Saç Bakım,1,460,0,2,0
+L00477,2025-05-13,M0643,Gaziantep,E-posta,Kitap,Roman Seti,1,540,0,4,0
+L00478,2025-05-13,M0871,Ankara,Tavsiye,Elektronik,Powerbank,1,890,0,2,0
+L00479,2025-05-13,M0992,Antalya,E-posta,Elektronik,Kulaklık,2,1290,0,4,0
+L00480,2025-05-14,M0075,İstanbul,Google,Giyim,Sweatshirt,2,740,10,2,0
+L00481,2025-05-14,M0213,Gaziantep,E-posta,Ev & Yaşam,Nevresim,1,980,0,5,1
+L00482,2025-05-14,M0253,İzmir,Google,Ev & Yaşam,Nevresim,1,980,0,3,0
+L00483,2025-05-14,M0418,İstanbul,Google,Kozmetik,Cilt Seti,1,790,0,1,0
+L00484,2025-05-14,M0468,Ankara,Google,Giyim,Sneaker,1,1890,20,3,0
+L00485,2025-05-14,M0674,Ankara,Google,Kitap,Roman Seti,2,540,20,2,0
+L00486,2025-05-14,M0747,Bursa,Tavsiye,Giyim,Sweatshirt,1,740,0,4,0
+L00487,2025-05-14,M0955,İstanbul,Instagram,Elektronik,Kulaklık,1,1290,20,2,1
+L00488,2025-05-14,M1148,İstanbul,Google,Giyim,Mont,1,2150,20,1,0
+L00489,2025-05-15,M0400,Gaziantep,Google,Elektronik,Klavye,1,1650,0,5,0
+L00490,2025-05-15,M0452,İstanbul,Instagram,Elektronik,Kulaklık,1,1290,30,2,0
+L00491,2025-05-15,M0644,İzmir,Instagram,Giyim,Sweatshirt,1,740,10,2,0
+L00492,2025-05-15,M1119,İzmir,Google,Kitap,Ajanda,1,310,0,4,0
+L00493,2025-05-15,M1125,İstanbul,Instagram,Ev & Yaşam,Kahve Seti,1,1120,0,2,0
+L00494,2025-05-16,M0099,İstanbul,Instagram,Giyim,Mont,1,2150,30,2,0
+L00495,2025-05-16,M0159,Gaziantep,Tavsiye,Giyim,Sweatshirt,1,740,20,6,0
+L00496,2025-05-16,M0225,İzmir,Tavsiye,Kozmetik,Parfüm,2,1380,30,3,0
+L00497,2025-05-16,M0345,İzmir,E-posta,Ev & Yaşam,Nevresim,1,980,10,4,0
+L00498,2025-05-16,M0376,İstanbul,E-posta,Ev & Yaşam,Kahve Seti,3,1120,10,2,0
+L00499,2025-05-16,M0664,İstanbul,Google,Elektronik,Kulaklık,2,1290,10,3,0
+L00500,2025-05-16,M0791,İstanbul,Google,Elektronik,Kulaklık,2,1290,30,1,0
+L00501,2025-05-16,M0857,Ankara,Instagram,Giyim,Mont,1,2150,30,3,0
+L00502,2025-05-17,M0026,İstanbul,E-posta,Giyim,Mont,1,2150,10,1,0
+L00503,2025-05-17,M0349,Gaziantep,Google,Kitap,Çizgi Roman,2,420,0,4,0
+L00504,2025-05-17,M0710,İstanbul,E-posta,Elektronik,Powerbank,1,890,20,3,0
+L00505,2025-05-17,M0839,Antalya,Google,Ev & Yaşam,Kahve Seti,2,1120,30,3,0
+L00506,2025-05-18,M0110,İstanbul,Google,Giyim,Sneaker,1,1890,10,1,0
+L00507,2025-05-18,M0161,İstanbul,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,0,3,0
+L00508,2025-05-18,M0282,İzmir,Google,Giyim,Sneaker,1,1890,0,4,0
+L00509,2025-05-18,M0796,Gaziantep,Instagram,Giyim,Sweatshirt,1,740,0,4,0
+L00510,2025-05-18,M0993,Ankara,Tavsiye,Giyim,Sweatshirt,1,740,10,3,0
+L00511,2025-05-18,M1115,İzmir,E-posta,Giyim,Mont,1,2150,30,3,0
+L00512,2025-05-19,M0014,Ankara,Google,Elektronik,Kulaklık,1,1290,0,4,0
+L00513,2025-05-19,M0266,Antalya,Instagram,Giyim,Sneaker,1,1890,0,4,0
+L00514,2025-05-19,M0337,İzmir,Google,Elektronik,Kulaklık,1,1290,0,3,0
+L00515,2025-05-19,M0401,Gaziantep,Google,Giyim,Mont,1,2150,10,6,0
+L00516,2025-05-19,M0682,İzmir,Instagram,Ev & Yaşam,Nevresim,1,980,30,3,0
+L00517,2025-05-19,M0946,Ankara,Tavsiye,Giyim,Mont,1,2150,10,2,0
+L00518,2025-05-19,M1055,Ankara,E-posta,Kozmetik,Saç Bakım,1,460,0,2,0
+L00519,2025-05-20,M0105,İstanbul,Instagram,Elektronik,Powerbank,1,890,20,2,0
+L00520,2025-05-20,M0448,Bursa,E-posta,Giyim,Mont,1,2150,10,1,1
+L00521,2025-05-20,M0858,istanbul,Instagram,Giyim,Sneaker,2,1890,0,2,0
+L00522,2025-05-21,M0369,İstanbul,E-posta,Giyim,Sneaker,1,1890,20,1,1
+L00523,2025-05-21,M0383,İzmir,Tavsiye,Kozmetik,Cilt Seti,1,790,0,3,0
+L00524,2025-05-21,M1015,İstanbul,Google,Giyim,Sneaker,1,1890,10,2,0
+L00525,2025-05-21,M1113,Ankara,Google,Kitap,Roman Seti,1,540,0,4,1
+L00526,2025-05-22,M0062,Ankara,Instagram,Ev & Yaşam,Nevresim,1,980,30,1,0
+L00527,2025-05-22,M0294,Ankara,Google,Ev & Yaşam,Nevresim,1,980,0,4,0
+L00528,2025-05-22,M0391,Ankara,Instagram,Elektronik,Klavye,1,1650,10,2,0
+L00529,2025-05-22,M0510,İstanbul,Instagram,Elektronik,Kulaklık,2,1290,0,1,0
+L00530,2025-05-22,M0711,Ankara,Google,Giyim,Sneaker,2,1890,0,3,0
+L00531,2025-05-22,M0807,İzmir,E-posta,Giyim,Sweatshirt,2,740,10,3,1
+L00532,2025-05-23,M0223,Antalya,Google,Ev & Yaşam,Kahve Seti,1,1120,10,3,0
+L00533,2025-05-23,M0897,Bursa,Google,Kitap,Ajanda,1,310,0,3,0
+L00534,2025-05-24,M0236,İstanbul,Instagram,Kozmetik,Cilt Seti,1,790,30,1,0
+L00535,2025-05-24,M0678,Ankara,Instagram,Elektronik,Klavye,2,1650,0,3,0
+L00536,2025-05-24,M1006,İzmir,E-posta,Kitap,Ajanda,1,310,0,4,0
+L00537,2025-05-24,M1037,İzmir,Instagram,Elektronik,Kulaklık,1,1290,0,4,0
+L00538,2025-05-25,M0136,İzmir,Tavsiye,Kitap,Ajanda,1,310,30,2,0
+L00539,2025-05-26,M0226,Ankara,Google,Ev & Yaşam,Masa Lambası,1,620,0,4,0
+L00540,2025-05-26,M0321,İstanbul,Instagram,Kitap,Ajanda,1,310,0,1,0
+L00541,2025-05-26,M0343,Ankara,Google,Ev & Yaşam,Masa Lambası,1,620,30,4,0
+L00542,2025-05-26,M0652,İstanbul,Google,Kozmetik,Saç Bakım,1,460,30,2,0
+L00543,2025-05-26,M0782,İzmir,Google,Ev & Yaşam,Masa Lambası,1,620,20,3,0
+L00544,2025-05-26,M0880,Ankara,Instagram,Giyim,Sneaker,1,1890,10,3,0
+L00545,2025-05-27,M0035,Ankara,Google,Elektronik,Klavye,2,1650,0,3,0
+L00546,2025-05-27,M0172,Ankara,E-posta,Ev & Yaşam,Kahve Seti,1,1120,30,2,0
+L00547,2025-05-27,M0336,Ankara,Instagram,Giyim,Sweatshirt,1,740,20,2,0
+L00548,2025-05-27,M0428,İzmir,Google,Kozmetik,Saç Bakım,1,460,10,2,0
+L00549,2025-05-27,M1026,İstanbul,Instagram,Kozmetik,Saç Bakım,1,46000,20,2,0
+L00550,2025-05-28,M0104,İstanbul,Google,Giyim,Mont,1,2150,0,2,0
+L00551,2025-05-28,M0203,İstanbul,Instagram,Kozmetik,Parfüm,1,1380,0,3,0
+L00552,2025-05-28,M0355,Bursa,E-posta,Elektronik,Klavye,1,1650,10,5,0
+L00553,2025-05-28,M0680,İstanbul,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,0,1,0
+L00554,2025-05-28,M1003,İstanbul,Instagram,Ev & Yaşam,Kahve Seti,1,1120,20,1,1
+L00555,2025-05-28,M1054,Ankara,Tavsiye,Giyim,Mont,2,2150,0,2,0
+L00555,2025-05-28,M1054,Ankara,Tavsiye,Giyim,Mont,2,2150,0,2,0
+L00556,2025-05-29,M0022,İstanbul,E-posta,Giyim,Sweatshirt,1,740,0,2,0
+L00557,2025-05-29,M0332,ANKARA,Instagram,Ev & Yaşam,Masa Lambası,1,620,30,3,0
+L00558,2025-05-29,M0625,İstanbul,Instagram,Giyim,Sneaker,1,1890,20,1,0
+L00559,2025-05-30,M0415,İstanbul,Google,Giyim,Sweatshirt,2,740,0,2,0
+L00560,2025-05-30,M0976,Antalya,Tavsiye,Giyim,Sweatshirt,1,740,20,5,0
+L00561,2025-05-31,M0114,İstanbul,Tavsiye,Kitap,Ajanda,1,310,10,1,0
+L00562,2025-05-31,M0119,Ankara,Tavsiye,Kozmetik,Saç Bakım,1,460,10,2,0
+L00563,2025-05-31,M0515,İstanbul,Tavsiye,Ev & Yaşam,Nevresim,1,980,10,2,0
+L00564,2025-06-01,M0063,İstanbul,Tavsiye,Kitap,Çizgi Roman,1,420,30,4,0
+L00565,2025-06-01,M0269,Ankara,Tavsiye,Elektronik,Powerbank,3,890,20,2,0
+L00566,2025-06-01,M0449,Bursa,Google,Elektronik,Powerbank,1,890,0,3,0
+L00567,2025-06-01,M0464,İstanbul,E-posta,Giyim,Sneaker,2,1890,0,2,0
+L00568,2025-06-01,M0613,Antalya,Tavsiye,Giyim,Mont,1,2150,0,4,0
+L00569,2025-06-01,M0817,İstanbul,Tavsiye,Elektronik,Kulaklık,1,1290,10,2,0
+L00570,2025-06-01,M0978,İzmir,Google,Giyim,Sweatshirt,1,740,20,4,0
+L00571,2025-06-02,M0426,İzmir,Instagram,Giyim,Sneaker,3,1890,0,3,0
+L00572,2025-06-02,M0457,İstanbul,Google,Kitap,Çizgi Roman,1,420,30,3,0
+L00573,2025-06-02,M1120,Bursa,Tavsiye,Kozmetik,Cilt Seti,1,790,0,3,0
+L00574,2025-06-03,M0085,İstanbul,Instagram,Ev & Yaşam,Masa Lambası,3,620,30,2,0
+L00575,2025-06-03,M0273,İstanbul,Google,Elektronik,Klavye,1,1650,10,1,0
+L00576,2025-06-03,M0419,Bursa,Instagram,Kitap,Ajanda,2,310,30,2,0
+L00577,2025-06-03,M0492,İstanbul,Google,Kozmetik,Parfüm,1,1380,0,1,0
+L00578,2025-06-03,M0540,Gaziantep,Google,Kozmetik,Parfüm,2,1380,0,5,0
+L00579,2025-06-03,M0712,Gaziantep,Google,Kozmetik,Saç Bakım,1,460,10,5,0
+L00580,2025-06-03,M0938,Bursa,Instagram,Kitap,Çizgi Roman,1,420,0,3,0
+L00581,2025-06-04,M0329,İstanbul,E-posta,Giyim,Sweatshirt,1,740,20,2,0
+L00582,2025-06-04,M0482,İstanbul,Google,Ev & Yaşam,Masa Lambası,2,620,0,2,0
+L00583,2025-06-04,M0655,İzmir,Tavsiye,Giyim,Sneaker,1,1890,0,4,0
+L00584,2025-06-04,M0887,Gaziantep,Google,Giyim,Sweatshirt,1,740,30,6,0
+L00585,2025-06-04,M1002,İstanbul,Google,Kozmetik,Parfüm,1,138000,10,2,0
+L00586,2025-06-05,M0076,Bursa,Tavsiye,Kitap,Çizgi Roman,2,420,20,3,0
+L00587,2025-06-05,M0327,ANKARA,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,20,2,0
+L00588,2025-06-05,M0335,İstanbul,Google,Kitap,Ajanda,1,310,0,3,0
+L00589,2025-06-05,M0400,Gaziantep,Google,Kitap,Roman Seti,1,540,0,6,0
+L00590,2025-06-05,M0407,Ankara,Instagram,Elektronik,Klavye,2,1650,10,4,0
+L00591,2025-06-05,M0497,İstanbul,Instagram,Kitap,Roman Seti,1,540,0,3,0
+L00592,2025-06-05,M0583,İzmir,Google,Elektronik,Kulaklık,1,1290,0,2,0
+L00593,2025-06-05,M0827,İstanbul,Instagram,Kitap,Çizgi Roman,1,420,10,3,0
+L00594,2025-06-05,M0907,İstanbul,Google,Elektronik,Powerbank,1,890,0,2,1
+L00595,2025-06-06,M0188,Ankara,Google,Elektronik,Powerbank,1,890,10,3,0
+L00596,2025-06-06,M0506,İstanbul,Tavsiye,Elektronik,Klavye,1,1650,10,3,0
+L00597,2025-06-06,M0616,Ankara,Google,Kitap,Çizgi Roman,1,420,0,3,0
+L00598,2025-06-06,M0673,Antalya,Instagram,Kitap,Ajanda,1,310,0,3,0
+L00599,2025-06-07,M0034,Ankara,Google,Kozmetik,Parfüm,3,1380,30,4,0
+L00600,2025-06-07,M0036,Ankara,E-posta,Giyim,Sweatshirt,1,740,10,3,0
+L00601,2025-06-07,M0198,İstanbul,Instagram,Elektronik,Powerbank,1,890,30,1,0
+L00602,2025-06-07,M0370,Bursa,E-posta,Kozmetik,Parfüm,1,1380,0,2,0
+L00603,2025-06-07,M0440,İzmir,Google,Giyim,Sneaker,1,1890,10,3,0
+L00604,2025-06-07,M0555,Ankara,E-posta,Kozmetik,Saç Bakım,3,460,0,4,0
+L00605,2025-06-07,M0586,Bursa,E-posta,Elektronik,Klavye,1,1650,0,5,1
+L00606,2025-06-07,M0636,İstanbul,Tavsiye,Giyim,Mont,2,2150,10,2,0
+L00607,2025-06-08,M0001,Antalya,E-posta,Elektronik,Klavye,1,1650,0,4,0
+L00608,2025-06-08,M0225,İzmir,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,0,4,0
+L00609,2025-06-08,M0304,İstanbul,E-posta,Giyim,Mont,1,2150,10,3,0
+L00610,2025-06-08,M0337,İzmir,Google,Ev & Yaşam,Masa Lambası,1,620,0,4,0
+L00611,2025-06-08,M0968,Gaziantep,E-posta,Giyim,Sweatshirt,1,740,0,4,0
+L00612,2025-06-08,M1077,Bursa,Google,Ev & Yaşam,Masa Lambası,1,620,20,4,0
+L00613,2025-06-08,M1106,İstanbul,Google,Giyim,Mont,2,215000,20,1,0
+L00614,2025-06-09,M0138,İzmir,Tavsiye,Kozmetik,Saç Bakım,1,460,0,3,0
+L00615,2025-06-09,M0205,İstanbul,E-posta,Kozmetik,Parfüm,2,1380,0,3,0
+L00616,2025-06-09,M0533,Bursa,E-posta,Kozmetik,Saç Bakım,1,460,0,4,0
+L00617,2025-06-09,M0720,İstanbul,Instagram,Giyim,Mont,1,2150,20,2,0
+L00617,2025-06-09,M0720,İstanbul,Instagram,Giyim,Mont,1,2150,20,2,0
+L00618,2025-06-09,M1041,İstanbul,Tavsiye,Kozmetik,Cilt Seti,1,790,0,1,0
+L00619,2025-06-10,M0086,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,1,620,20,3,0
+L00620,2025-06-10,M0089,Ankara,Tavsiye,Elektronik,Klavye,1,1650,0,3,0
+L00621,2025-06-10,M0267,İstanbul,Instagram,Giyim,Mont,3,2150,0,2,0
+L00622,2025-06-10,M0367,İstanbul,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,20,3,0
+L00623,2025-06-10,M0520,İstanbul,E-posta,Ev & Yaşam,Kahve Seti,1,1120,10,3,0
+L00624,2025-06-10,M0607,Gaziantep,Instagram,Kozmetik,Parfüm,1,1380,0,5,0
+L00625,2025-06-10,M0993,Ankara,Tavsiye,Giyim,Sweatshirt,1,740,0,3,0
+L00626,2025-06-10,M1005,İstanbul,Instagram,Giyim,Sneaker,2,1890,0,2,0
+L00627,2025-06-10,M1016,Gaziantep,E-posta,Elektronik,Powerbank,1,890,0,4,0
+L00628,2025-06-10,M1115,İzmir,E-posta,Ev & Yaşam,Nevresim,1,980,10,1,0
+L00629,2025-06-11,M0340,İstanbul,Tavsiye,Giyim,Mont,1,2150,30,2,0
+L00630,2025-06-11,M0356,İstanbul,Instagram,Elektronik,Klavye,1,1650,10,2,0
+L00631,2025-06-11,M0572,İstanbul,Instagram,Kitap,Roman Seti,1,540,0,2,0
+L00632,2025-06-11,M0649,İzmir,Google,Giyim,Mont,1,2150,0,3,0
+L00633,2025-06-11,M0695,İstanbul,Google,Elektronik,Powerbank,1,890,10,1,0
+L00634,2025-06-11,M0803,İzmir,E-posta,Elektronik,Kulaklık,1,1290,0,3,0
+L00635,2025-06-11,M1049,Gaziantep,E-posta,Giyim,Sneaker,1,1890,10,6,0
+L00636,2025-06-12,M0005,İstanbul,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,0,2,0
+L00637,2025-06-12,M0112,Ankara,Google,Giyim,Mont,2,2150,20,3,0
+L00638,2025-06-12,M0218,Bursa,Instagram,Kozmetik,Cilt Seti,1,790,20,4,0
+L00639,2025-06-12,M0300,Ankara,Tavsiye,Giyim,Sneaker,1,1890,0,4,1
+L00640,2025-06-12,M0466,Ankara,Instagram,Elektronik,Powerbank,2,890,20,3,0
+L00641,2025-06-12,M0910,İstanbul,E-posta,Kitap,Ajanda,1,310,0,3,0
+L00642,2025-06-13,M0152,Ankara,E-posta,Giyim,Sneaker,2,1890,30,4,0
+L00643,2025-06-13,M0162,İstanbul,E-posta,Kozmetik,Saç Bakım,1,460,0,3,0
+L00644,2025-06-13,M0199,Bursa,Google,Giyim,Sweatshirt,1,740,10,3,0
+L00645,2025-06-13,M0413,İstanbul,Instagram,Giyim,Mont,1,2150,0,2,1
+L00646,2025-06-13,M0661,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,0,2,0
+L00647,2025-06-13,M0703,Ankara,E-posta,Kitap,Çizgi Roman,1,420,0,2,0
+L00648,2025-06-13,M0951,İstanbul,E-posta,Kitap,Çizgi Roman,1,420,0,3,0
+L00649,2025-06-14,M0180,Ankara,Google,Giyim,Mont,1,2150,30,3,0
+L00650,2025-06-14,M0699,Ankara,E-posta,Elektronik,Klavye,1,1650,20,4,0
+L00651,2025-06-14,M0915,Ankara,E-posta,Kozmetik,Parfüm,2,1380,10,4,0
+L00652,2025-06-14,M1095,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,1,620,0,3,0
+L00653,2025-06-15,M0078,İstanbul,E-posta,Giyim,Mont,1,2150,0,2,0
+L00654,2025-06-15,M0223,ANTALYA,Google,Elektronik,Klavye,1,1650,0,5,0
+L00655,2025-06-15,M0387,İstanbul,Tavsiye,Kozmetik,Saç Bakım,1,460,20,2,0
+L00656,2025-06-15,M0394,İzmir,Instagram,Giyim,Sweatshirt,1,740,0,2,0
+L00657,2025-06-15,M0622,İzmir,Google,Kozmetik,Parfüm,1,1380,30,2,0
+L00658,2025-06-15,M0818,Gaziantep,Tavsiye,Elektronik,Powerbank,1,890,20,4,0
+L00659,2025-06-15,M0935,İzmir,Instagram,Elektronik,Powerbank,2,890,20,2,0
+L00660,2025-06-15,M1025,Antalya,Google,Elektronik,Powerbank,1,890,20,2,0
+L00661,2025-06-16,M0254,İstanbul,E-posta,Kozmetik,Cilt Seti,2,790,0,1,0
+L00662,2025-06-16,M0452,İstanbul,Instagram,Giyim,Mont,3,2150,20,3,0
+L00663,2025-06-16,M0873,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,1,620,0,4,0
+L00664,2025-06-16,M1149,İstanbul,Tavsiye,Elektronik,Klavye,1,1650,30,1,0
+L00665,2025-06-17,M0294,Ankara,Google,Elektronik,Kulaklık,1,1290,20,4,0
+L00666,2025-06-17,M1073,İzmir,Instagram,Elektronik,Kulaklık,1,1290,20,3,0
+L00667,2025-06-18,M0592,İzmir,Tavsiye,Elektronik,Powerbank,1,890,10,4,0
+L00668,2025-06-18,M0688,Ankara,Instagram,Ev & Yaşam,Kahve Seti,1,1120,0,2,0
+L00669,2025-06-18,M0886,İzmir,Instagram,Giyim,Sneaker,3,1890,30,4,0
+L00670,2025-06-18,M1024,ISTANBUL,Instagram,Kitap,Ajanda,1,310,20,2,0
+L00671,2025-06-18,M1089,Ankara,Instagram,Giyim,Sweatshirt,1,740,0,2,0
+L00672,2025-06-19,M0065,İstanbul,Instagram,Giyim,Sneaker,1,1890,0,3,0
+L00673,2025-06-19,M0416,Ankara,Tavsiye,Kozmetik,Parfüm,1,1380,20,4,0
+L00674,2025-06-19,M0479,Ankara,E-posta,Ev & Yaşam,Masa Lambası,1,620,0,3,0
+L00675,2025-06-19,M0567,İzmir,Google,Giyim,Mont,1,2150,30,3,0
+L00676,2025-06-19,M0730,Bursa,E-posta,Elektronik,Powerbank,1,890,10,3,0
+L00677,2025-06-20,M0010,İstanbul,Google,Kozmetik,Cilt Seti,1,790,0,1,0
+L00677,2025-06-20,M0010,İstanbul,Google,Kozmetik,Cilt Seti,1,790,0,1,0
+L00678,2025-06-20,M0039,İstanbul,Tavsiye,Kozmetik,Saç Bakım,2,460,10,3,0
+L00679,2025-06-20,M0608,Ankara,Tavsiye,Elektronik,Kulaklık,1,1290,30,4,0
+L00680,2025-06-20,M0628,Ankara,Google,Kozmetik,Saç Bakım,1,460,30,3,0
+L00681,2025-06-20,M0905,İstanbul,Instagram,Giyim,Sneaker,1,1890,10,2,0
+L00682,2025-06-21,M0083,İstanbul,Google,Giyim,Mont,1,2150,30,4,0
+L00683,2025-06-21,M0172,Ankara,E-posta,Elektronik,Klavye,2,1650,0,3,0
+L00684,2025-06-21,M0305,Antalya,Tavsiye,Elektronik,Kulaklık,1,1290,0,3,0
+L00685,2025-06-21,M0315,İstanbul,Instagram,Elektronik,Kulaklık,2,1290,0,1,0
+L00686,2025-06-21,M0422,İstanbul,Tavsiye,Giyim,Sneaker,1,1890,0,2,0
+L00687,2025-06-21,M0492,İstanbul,Google,Elektronik,Klavye,1,1650,30,2,0
+L00688,2025-06-21,M0504,Antalya,Tavsiye,Giyim,Mont,1,2150,0,3,0
+L00689,2025-06-21,M0618,İzmir,Google,Kitap,Çizgi Roman,1,420,10,3,0
+L00690,2025-06-22,M0044,Bursa,Google,Kozmetik,Cilt Seti,1,790,10,2,0
+L00691,2025-06-22,M0088,Ankara,Instagram,Kitap,Ajanda,1,310,30,3,0
+L00692,2025-06-22,M0573,İstanbul,E-posta,Giyim,Sweatshirt,2,740,30,2,0
+L00693,2025-06-22,M0994,İstanbul,E-posta,Kitap,Çizgi Roman,1,420,0,3,0
+L00694,2025-06-22,M1055,Ankara,E-posta,Kozmetik,Saç Bakım,1,460,0,4,0
+L00695,2025-06-22,M1076,İstanbul,Google,Ev & Yaşam,Nevresim,2,980,10,3,0
+L00696,2025-06-22,M1147,Ankara,E-posta,Kitap,Roman Seti,2,540,0,4,0
+L00697,2025-06-23,M0183,Antalya,E-posta,Giyim,Sweatshirt,1,740,20,3,0
+L00698,2025-06-23,M0208,İstanbul,Google,Kozmetik,Saç Bakım,1,460,20,1,0
+L00699,2025-06-23,M0235,Antalya,Google,Ev & Yaşam,Nevresim,1,980,10,4,0
+L00700,2025-06-23,M0478,Bursa,Google,Elektronik,Klavye,1,1650,0,3,0
+L00701,2025-06-23,M0674,Ankara,Google,Ev & Yaşam,Kahve Seti,1,1120,10,4,0
+L00702,2025-06-23,M0976,Antalya,Tavsiye,Elektronik,Kulaklık,1,1290,0,5,0
+L00703,2025-06-23,M1135,İzmir,E-posta,Elektronik,Kulaklık,1,1290,0,2,0
+L00704,2025-06-24,M0047,İstanbul,Google,Kitap,Çizgi Roman,1,420,10,4,0
+L00705,2025-06-24,M0091,İstanbul,Instagram,Elektronik,Klavye,2,1650,0,3,0
+L00706,2025-06-24,M0446,İstanbul,Tavsiye,Kozmetik,Saç Bakım,1,460,20,2,0
+L00707,2025-06-24,M1054,Ankara,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,0,3,0
+L00708,2025-06-25,M0376,İstanbul,E-posta,Kitap,Çizgi Roman,1,420,0,1,0
+L00709,2025-06-25,M0709,Ankara,Google,Giyim,Mont,1,2150,0,1,0
+L00710,2025-06-25,M0870,İstanbul,Instagram,Elektronik,Kulaklık,2,1290,0,1,0
+L00711,2025-06-25,M1111,İzmir,Google,Elektronik,Klavye,2,1650,20,4,0
+L00712,2025-06-26,M0349,Gaziantep,Google,Elektronik,Kulaklık,2,1290,0,5,0
+L00713,2025-06-26,M0506,İstanbul,Tavsiye,Kozmetik,Saç Bakım,1,460,10,1,0
+L00714,2025-06-26,M0732,Bursa,Instagram,Elektronik,Powerbank,1,890,0,3,0
+L00715,2025-06-26,M1127,Ankara,Tavsiye,Kozmetik,Cilt Seti,1,790,10,3,0
+L00716,2025-06-27,M0125,Ankara,Google,Giyim,Sweatshirt,2,740,0,3,0
+L00717,2025-06-27,M0146,Antalya,Instagram,Elektronik,Klavye,2,1650,0,3,0
+L00718,2025-06-27,M0230,Ankara,Google,Kitap,Roman Seti,1,540,0,3,0
+L00719,2025-06-27,M0338,İstanbul,E-posta,Elektronik,Klavye,1,1650,20,1,0
+L00720,2025-06-27,M0734,İzmir,Instagram,Kozmetik,Parfüm,1,138000,0,3,0
+L00721,2025-06-27,M0757,Antalya,Instagram,Ev & Yaşam,Nevresim,1,980,10,4,0
+L00722,2025-06-27,M0778,Ankara,Instagram,Giyim,Sweatshirt,1,740,0,4,1
+L00723,2025-06-27,M0784,İzmir,Google,Kozmetik,Saç Bakım,2,460,20,2,0
+L00724,2025-06-27,M0932,İstanbul,Google,Ev & Yaşam,Kahve Seti,1,1120,30,3,0
+L00725,2025-06-27,M1082,İstanbul,Instagram,Ev & Yaşam,Kahve Seti,1,1120,0,2,0
+L00726,2025-06-28,M0052,Gaziantep,Instagram,Kozmetik,Parfüm,1,1380,0,5,0
+L00727,2025-06-28,M0111,İstanbul,Tavsiye,Elektronik,Kulaklık,2,1290,0,1,0
+L00728,2025-06-28,M0796,Gaziantep,Instagram,Giyim,Sweatshirt,2,740,10,4,1
+L00729,2025-06-28,M0916,Ankara,E-posta,Giyim,Sweatshirt,1,740,30,4,0
+L00730,2025-06-28,M0960,Gaziantep,Instagram,Giyim,Sneaker,1,1890,0,4,0
+L00731,2025-06-29,M0007,Ankara,Tavsiye,Elektronik,Kulaklık,1,1290,0,2,0
+L00732,2025-06-29,M0212,gaziantep,E-posta,Elektronik,Kulaklık,1,1290,0,5,0
+L00733,2025-06-29,M0355,Bursa,E-posta,Giyim,Mont,1,2150,30,3,0
+L00734,2025-06-29,M1002,İstanbul,Google,Giyim,Sneaker,3,1890,30,2,0
+L00735,2025-06-30,M0502,İstanbul,E-posta,Kitap,Ajanda,2,310,30,2,0
+L00736,2025-06-30,M0711,Ankara,Google,Kozmetik,Parfüm,1,1380,0,3,0
+L00737,2025-07-01,M0167,Bursa,E-posta,Kitap,Çizgi Roman,1,420,0,2,0
+L00738,2025-07-01,M0728,İzmir,Google,Elektronik,Powerbank,1,890,0,3,0
+L00739,2025-07-01,M1057,Bursa,Google,Giyim,Sweatshirt,2,740,30,3,0
+L00740,2025-07-01,M1120,Bursa,Tavsiye,Ev & Yaşam,Masa Lambası,2,620,0,3,0
+L00741,2025-07-01,M1146,Gaziantep,Instagram,Kozmetik,Saç Bakım,1,460,30,6,1
+L00742,2025-07-02,M0286,İstanbul,Instagram,Kozmetik,Parfüm,1,1380,0,3,0
+L00743,2025-07-02,M0309,İstanbul,Instagram,Giyim,Mont,2,2150,0,2,0
+L00744,2025-07-02,M0765,İzmir,Tavsiye,Kitap,Çizgi Roman,1,420,0,3,0
+L00745,2025-07-02,M0894,Ankara,E-posta,Giyim,Sweatshirt,1,740,0,3,0
+L00746,2025-07-03,M0145,Istanbul ,E-posta,Ev & Yaşam,Nevresim,2,980,0,3,0
+L00747,2025-07-03,M0300,Ankara,Tavsiye,Giyim,Sneaker,1,1890,20,4,0
+L00748,2025-07-03,M0523,İstanbul,Tavsiye,Elektronik,Kulaklık,1,1290,20,4,0
+L00749,2025-07-03,M0629,İzmir,Google,Giyim,Sneaker,1,1890,10,3,0
+L00750,2025-07-03,M0921,İstanbul,Google,Elektronik,Powerbank,2,890,0,1,0
+L00751,2025-07-04,M0226,Ankara,Google,Giyim,Sneaker,1,1890,0,2,0
+L00752,2025-07-04,M0303,Ankara,Instagram,Giyim,Sneaker,1,189000,0,2,0
+L00753,2025-07-04,M0590,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,2,620,20,4,0
+L00754,2025-07-04,M0738,Ankara,Instagram,Giyim,Sneaker,2,1890,0,2,0
+L00755,2025-07-05,M0011,İstanbul,E-posta,Kozmetik,Cilt Seti,1,790,0,3,0
+L00756,2025-07-05,M0035,Ankara,Google,Giyim,Sneaker,1,1890,30,3,1
+L00757,2025-07-05,M0613,Antalya,Tavsiye,Elektronik,Klavye,1,1650,10,3,0
+L00758,2025-07-05,M0646,Gaziantep,E-posta,Kozmetik,Saç Bakım,1,460,0,5,0
+L00759,2025-07-05,M0763,Ankara,Tavsiye,Kozmetik,Saç Bakım,3,460,10,3,0
+L00760,2025-07-05,M0936,İstanbul,Tavsiye,Kitap,Ajanda,1,310,0,2,0
+L00761,2025-07-05,M0986,İstanbul,Google,Kitap,Çizgi Roman,1,420,0,3,0
+L00762,2025-07-05,M1006,İzmir,E-posta,Giyim,Mont,1,2150,0,4,1
+L00763,2025-07-05,M1078,İzmir,Google,Elektronik,Klavye,1,1650,30,2,0
+L00764,2025-07-06,M0438,İstanbul,Google,Giyim,Mont,1,2150,30,2,0
+L00765,2025-07-06,M0576,İzmir,E-posta,Kozmetik,Cilt Seti,1,790,10,1,0
+L00765,2025-07-06,M0576,İzmir,E-posta,Kozmetik,Cilt Seti,1,790,10,1,0
+L00766,2025-07-06,M0687,Ankara,E-posta,Ev & Yaşam,Kahve Seti,1,1120,10,2,0
+L00767,2025-07-06,M0704,İzmir,Google,Kozmetik,Parfüm,1,1380,30,4,1
+L00768,2025-07-06,M0749,,Instagram,Giyim,Mont,2,2150,30,3,0
+L00769,2025-07-06,M0901,İstanbul,E-posta,Ev & Yaşam,Kahve Seti,1,1120,20,3,0
+L00770,2025-07-06,M1036,İstanbul,Google,Giyim,Mont,1,2150,0,3,0
+L00771,2025-07-07,M0013,İzmir,Tavsiye,Giyim,Sweatshirt,1,740,20,2,1
+L00772,2025-07-07,M0055,Ankara,Instagram,Ev & Yaşam,Nevresim,1,980,0,2,0
+L00773,2025-07-07,M0263,Ankara,Google,Kozmetik,Parfüm,1,1380,10,4,0
+L00774,2025-07-07,M0381,İstanbul,E-posta,Kozmetik,Cilt Seti,1,790,20,1,0
+L00775,2025-07-07,M0581,İstanbul,Google,Giyim,Sneaker,1,1890,20,1,0
+L00776,2025-07-07,M0761,Ankara,Instagram,Giyim,Mont,1,2150,30,2,0
+L00777,2025-07-07,M0965,İzmir,Google,Ev & Yaşam,Nevresim,2,980,0,3,0
+L00778,2025-07-08,M0119,Ankara,Tavsiye,Elektronik,Kulaklık,2,1290,30,3,0
+L00779,2025-07-08,M0620,İstanbul,Instagram,Elektronik,Kulaklık,1,1290,0,1,0
+L00780,2025-07-08,M0873,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,3,620,0,3,0
+L00781,2025-07-08,M1041,İstanbul,Tavsiye,Elektronik,Kulaklık,2,1290,20,2,0
+L00782,2025-07-08,M1100,Gaziantep,E-posta,Ev & Yaşam,Masa Lambası,1,620,0,5,0
+L00783,2025-07-08,M1110,Gaziantep,E-posta,Ev & Yaşam,Masa Lambası,1,62000,10,6,0
+L00784,2025-07-09,M0113,İzmir,Instagram,Elektronik,Powerbank,1,890,10,4,1
+L00785,2025-07-09,M0180,Ankara,Google,Elektronik,Kulaklık,1,1290,20,1,0
+L00786,2025-07-09,M0606,İstanbul,Instagram,Kozmetik,Saç Bakım,1,460,30,1,1
+L00787,2025-07-09,M0858,İstanbul,Instagram,Elektronik,Kulaklık,1,1290,0,2,0
+L00788,2025-07-09,M0876,G.Antep,Google,Giyim,Sweatshirt,1,740,20,6,1
+L00789,2025-07-09,M1112,İstanbul,Google,Giyim,Sneaker,2,1890,20,2,0
+L00790,2025-07-10,M0648,İstanbul,Instagram,Giyim,Sweatshirt,1,740,30,2,1
+L00791,2025-07-10,M0695,İstanbul,Google,Elektronik,Kulaklık,1,1290,30,3,0
+L00792,2025-07-10,M0747,Bursa,Tavsiye,Kozmetik,Cilt Seti,1,790,10,4,0
+L00793,2025-07-10,M1032,Bursa,Google,Elektronik,Powerbank,1,890,0,3,0
+L00794,2025-07-11,M0044,Bursa ,Google,Giyim,Sneaker,1,1890,20,4,1
+L00795,2025-07-11,M0058,İstanbul,Instagram,Ev & Yaşam,Kahve Seti,2,1120,10,1,0
+L00796,2025-07-11,M0060,İstanbul,Tavsiye,Kozmetik,Parfüm,1,1380,20,2,0
+L00797,2025-07-11,M0242,İstanbul,Tavsiye,Ev & Yaşam,Masa Lambası,2,620,0,3,0
+L00798,2025-07-11,M0478,Bursa,Google,Giyim,Mont,2,2150,20,4,0
+L00799,2025-07-11,M0563,İzmir,E-posta,Giyim,Sneaker,1,1890,30,3,0
+L00800,2025-07-11,M0585,Ankara,Google,Elektronik,Kulaklık,1,1290,30,1,0
+L00801,2025-07-11,M0641,İstanbul,Instagram,Giyim,Mont,1,2150,0,1,0
+L00802,2025-07-11,M1114,İstanbul,Google,Ev & Yaşam,Kahve Seti,2,1120,10,2,0
+L00803,2025-07-12,M0467,Bursa,E-posta,Giyim,Sweatshirt,1,740,10,3,0
+L00804,2025-07-12,M0605,İstanbul,Tavsiye,Elektronik,Powerbank,1,890,10,3,0
+L00805,2025-07-12,M0972,Gaziantep,Instagram,Elektronik,Powerbank,1,890,20,5,0
+L00806,2025-07-12,M1064,Ankara,E-posta,Ev & Yaşam,Kahve Seti,1,1120,0,3,0
+L00807,2025-07-12,M1075,Istanbul ,Instagram,Giyim,Mont,1,2150,0,1,0
+L00808,2025-07-12,M1149,İstanbul,Tavsiye,Elektronik,Kulaklık,1,1290,10,1,0
+L00809,2025-07-13,M0032,İstanbul,Instagram,Kozmetik,Cilt Seti,1,790,0,2,0
+L00810,2025-07-13,M0105,İstanbul,Instagram,Elektronik,Klavye,1,1650,0,3,0
+L00811,2025-07-13,M0493,Ankara,Tavsiye,Kitap,Ajanda,1,310,10,3,0
+L00812,2025-07-13,M0592,İzmir,Tavsiye,Elektronik,Kulaklık,2,1290,0,2,0
+L00813,2025-07-13,M0791,İstanbul,Google,Elektronik,Klavye,1,1650,0,1,0
+L00814,2025-07-13,M1009,İzmir,Instagram,Giyim,Mont,1,2150,30,3,0
+L00815,2025-07-14,M0457,İstanbul,Google,Ev & Yaşam,Kahve Seti,1,1120,20,1,0
+L00816,2025-07-14,M0468,Ankara,Google,Elektronik,Kulaklık,2,1290,30,3,0
+L00817,2025-07-14,M0536,İstanbul,E-posta,Kozmetik,Parfüm,2,1380,30,2,0
+L00818,2025-07-14,M0547,İzmir,Tavsiye,Elektronik,Kulaklık,2,1290,0,2,0
+L00819,2025-07-14,M0682,İzmir,Instagram,Kitap,Ajanda,1,310,0,3,0
+L00820,2025-07-14,M0817,İstanbul,Tavsiye,Elektronik,Powerbank,1,890,30,2,1
+L00821,2025-07-14,M1040,Antalya,Google,Kozmetik,Cilt Seti,1,790,0,3,0
+L00822,2025-07-14,M1056,İzmir,Google,Giyim,Mont,1,2150,0,2,0
+L00823,2025-07-14,M1101,İstanbul,Instagram,Ev & Yaşam,Masa Lambası,2,620,0,2,0
+L00824,2025-07-15,M0136,İzmir,Tavsiye,Giyim,Mont,1,2150,20,3,0
+L00825,2025-07-15,M0802,İzmir,Instagram,Kitap,Çizgi Roman,2,420,20,3,0
+L00826,2025-07-16,M0135,Ankara,Google,Ev & Yaşam,Kahve Seti,1,1120,0,2,0
+L00827,2025-07-16,M0214,İstanbul,Google,Elektronik,Powerbank,1,890,20,2,0
+L00828,2025-07-16,M0332,Ankara,Instagram,Giyim,Mont,2,2150,30,3,0
+L00829,2025-07-16,M0436,İzmir,Tavsiye,Elektronik,Powerbank,2,890,10,3,0
+L00830,2025-07-16,M0673,Antalya,Instagram,Giyim,Sweatshirt,1,740,30,2,0
+L00831,2025-07-17,M0141,Antalya,Instagram,Ev & Yaşam,Kahve Seti,2,1120,0,5,1
+L00832,2025-07-17,M0225,İzmir,Tavsiye,Kitap,Ajanda,1,310,0,3,0
+L00833,2025-07-17,M0843,Bursa,Tavsiye,Elektronik,Klavye,1,1650,10,2,0
+L00834,2025-07-17,M0845,izmir,Google,Kozmetik,Cilt Seti,1,790,20,2,1
+L00835,2025-07-17,M0925,İzmir,E-posta,Kozmetik,Cilt Seti,2,790,10,2,0
+L00836,2025-07-18,M0080,Ankara,Instagram,Kozmetik,Cilt Seti,1,790,10,4,0
+L00837,2025-07-18,M0534,İstanbul,Google,Giyim,Sneaker,2,1890,20,1,0
+L00838,2025-07-18,M1127,Ankara,Tavsiye,Elektronik,Kulaklık,1,1290,10,3,0
+L00839,2025-07-19,M0006,İzmir,Google,Kozmetik,Saç Bakım,1,460,10,2,0
+L00840,2025-07-19,M0104,İstanbul,Google,Kozmetik,Parfüm,1,1380,0,2,0
+L00841,2025-07-19,M0162,İstanbul,E-posta,Elektronik,Klavye,1,1650,10,2,0
+L00842,2025-07-19,M0224,Ankara,Tavsiye,Kozmetik,Parfüm,2,1380,20,3,0
+L00843,2025-07-19,M0234,İzmir,E-posta,Elektronik,Klavye,1,1650,30,3,0
+L00844,2025-07-19,M0338,İstanbul,E-posta,Kitap,Roman Seti,1,540,0,3,1
+L00845,2025-07-19,M1136,İzmir,Instagram,Ev & Yaşam,Masa Lambası,1,620,10,3,0
+L00846,2025-07-20,M0329,İstanbul,E-posta,Giyim,Sneaker,2,1890,10,2,0
+L00847,2025-07-20,M0330,İstanbul,Tavsiye,Giyim,Sneaker,1,1890,0,3,0
+L00848,2025-07-21,M0114,İstanbul,Tavsiye,Kozmetik,Parfüm,1,1380,20,2,0
+L00849,2025-07-21,M0198,İstanbul,Instagram,Kozmetik,Cilt Seti,2,790,0,2,0
+L00850,2025-07-21,M0202,Ankara,Google,Giyim,Mont,2,2150,0,2,0
+L00851,2025-07-21,M0407,Ankara,Instagram,Kitap,Çizgi Roman,2,420,10,3,0
+L00852,2025-07-21,M0466,Ankara,Instagram,Kozmetik,Cilt Seti,1,790,30,3,0
+L00853,2025-07-21,M0743,İstanbul,Google,Ev & Yaşam,Kahve Seti,1,1120,10,1,0
+L00854,2025-07-21,M0943,Gaziantep,Instagram,Ev & Yaşam,Nevresim,1,980,0,6,0
+L00855,2025-07-21,M0970,İstanbul,Google,Kozmetik,Parfüm,1,1380,30,2,0
+L00856,2025-07-22,M0014,Ankara,Google,Giyim,Sneaker,1,1890,20,2,0
+L00857,2025-07-22,M0150,İstanbul,Instagram,Ev & Yaşam,Masa Lambası,2,620,10,4,0
+L00858,2025-07-22,M0417,İzmir,E-posta,Elektronik,Kulaklık,1,1290,30,3,0
+L00859,2025-07-22,M0589,Antalya,Google,Ev & Yaşam,Kahve Seti,1,1120,0,4,0
+L00860,2025-07-22,M0720,İstanbul,Instagram,Kozmetik,Saç Bakım,1,460,0,1,0
+L00861,2025-07-22,M0940,Antalya,Instagram,Ev & Yaşam,Kahve Seti,1,1120,10,4,0
+L00862,2025-07-22,M1000,İzmir,E-posta,Kozmetik,Saç Bakım,2,460,0,2,0
+L00863,2025-07-23,M0115,Ankara,E-posta,Ev & Yaşam,Kahve Seti,1,1120,0,2,0
+L00864,2025-07-23,M0161,İstanbul,Tavsiye,Elektronik,Klavye,1,1650,0,1,0
+L00865,2025-07-23,M0276,İstanbul,Google,Giyim,Sweatshirt,2,740,0,2,0
+L00866,2025-07-23,M0283,Ankara,Google,Elektronik,Klavye,2,1650,20,3,0
+L00867,2025-07-23,M0556,Bursa,E-posta,Elektronik,Klavye,2,1650,0,2,0
+L00867,2025-07-23,M0556,Bursa,E-posta,Elektronik,Klavye,2,1650,0,2,0
+L00868,2025-07-23,M0725,Ankara,Tavsiye,Ev & Yaşam,Nevresim,1,980,0,2,0
+L00869,2025-07-23,M0751,İstanbul,E-posta,Elektronik,Kulaklık,1,1290,30,1,1
+L00870,2025-07-24,M0597,İstanbul,Tavsiye,Giyim,Mont,1,2150,30,2,0
+L00871,2025-07-24,M0902,İzmir,Instagram,Kitap,Çizgi Roman,1,420,0,2,0
+L00872,2025-07-24,M0914,İstanbul,Instagram,Elektronik,Klavye,1,1650,30,2,0
+L00873,2025-07-24,M0959,İzmir,Tavsiye,Kozmetik,Parfüm,2,1380,20,2,0
+L00874,2025-07-24,M1029,İstanbul,Tavsiye,Giyim,Sneaker,1,1890,0,3,0
+L00875,2025-07-25,M0203,İstanbul,Instagram,Giyim,Sneaker,1,1890,0,1,0
+L00876,2025-07-25,M0271,İzmir,Instagram,Ev & Yaşam,Kahve Seti,1,1120,20,3,0
+L00877,2025-07-25,M0391,Ankara,Instagram,Ev & Yaşam,Masa Lambası,1,620,10,2,0
+L00878,2025-07-25,M0452,İstanbul,Instagram,Giyim,Sneaker,2,1890,10,1,1
+L00879,2025-07-25,M0471,İzmir,Instagram,Giyim,Mont,1,2150,0,2,0
+L00880,2025-07-25,M0506,İstanbul,Tavsiye,Elektronik,Powerbank,1,890,10,2,0
+L00881,2025-07-25,M0650,İstanbul,Google,Giyim,Sweatshirt,1,740,10,1,0
+L00882,2025-07-25,M0691,ANTALYA,Google,Kitap,Ajanda,2,310,20,4,0
+L00883,2025-07-25,M0716,İstanbul,Google,Giyim,Sneaker,1,1890,30,3,0
+L00884,2025-07-25,M0855,Antalya,Instagram,Giyim,Sneaker,1,1890,30,3,0
+L00885,2025-07-25,M1133,İzmir,Instagram,Kozmetik,Parfüm,2,1380,0,3,0
+L00886,2025-07-26,M0722,Gaziantep,E-posta,Ev & Yaşam,Nevresim,1,980,0,7,1
+L00887,2025-07-26,M0736,Bursa,E-posta,Ev & Yaşam,Nevresim,1,980,30,2,1
+L00888,2025-07-27,M0170,Antalya,E-posta,Elektronik,Kulaklık,2,1290,10,4,0
+L00889,2025-07-27,M0183,Antalya,E-posta,Kozmetik,Cilt Seti,1,790,10,3,0
+L00890,2025-07-27,M0423,İstanbul,E-posta,Elektronik,Klavye,1,1650,0,2,0
+L00891,2025-07-27,M0649,İzmir,Google,Kitap,Roman Seti,1,540,30,4,0
+L00892,2025-07-27,M0906,,E-posta,Giyim,Mont,1,2150,0,1,1
+L00893,2025-07-27,M1077,Bursa,Google,Ev & Yaşam,Kahve Seti,1,1120,0,4,0
+L00894,2025-07-27,M1102,Bursa,Tavsiye,Giyim,Mont,1,2150,0,3,1
+L00895,2025-07-27,M1105,Gaziantep,Tavsiye,Giyim,Sneaker,1,1890,30,5,1
+L00896,2025-07-28,M0233,Ankara,Instagram,Kitap,Ajanda,1,310,0,2,0
+L00897,2025-07-28,M0294,Ankara,Google,Kozmetik,Saç Bakım,2,460,0,4,0
+L00898,2025-07-28,M0297,İstanbul,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,0,3,0
+L00899,2025-07-28,M0528,İstanbul,Instagram,Giyim,Mont,1,2150,0,1,0
+L00900,2025-07-28,M0910,İstanbul,E-posta,Ev & Yaşam,Nevresim,2,980,0,2,0
+L00901,2025-07-28,M0936,İstanbul,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,10,2,0
+L00902,2025-07-28,M1073,İzmir,Instagram,Giyim,Sneaker,1,1890,30,3,1
+L00903,2025-07-29,M0998,Gaziantep,Google,Ev & Yaşam,Masa Lambası,2,620,20,3,0
+L00904,2025-07-30,M0212,Gaziantep,E-posta,Ev & Yaşam,Nevresim,1,980,20,4,0
+L00905,2025-07-30,M0502,İstanbul,E-posta,Giyim,Sneaker,1,1890,20,2,0
+L00906,2025-07-30,M0871,Ankara,Tavsiye,Giyim,Mont,1,2150,0,4,0
+L00907,2025-07-31,M0345,İzmir,E-posta,Elektronik,Klavye,1,1650,10,4,1
+L00908,2025-08-01,M0364,İzmir,Google,Ev & Yaşam,Nevresim,3,980,0,2,0
+L00908,2025-08-01,M0364,İzmir,Google,Ev & Yaşam,Nevresim,3,980,0,2,0
+L00909,2025-08-01,M0379,Ankara,Instagram,Giyim,Sweatshirt,1,740,30,3,0
+L00910,2025-08-01,M0504,Antalya,Tavsiye,Ev & Yaşam,Kahve Seti,3,1120,0,5,0
+L00911,2025-08-01,M0593,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,0,3,0
+L00912,2025-08-01,M0635,Bursa,Tavsiye,Giyim,Mont,2,2150,30,4,0
+L00913,2025-08-01,M0734,İzmir,Instagram,Ev & Yaşam,Kahve Seti,1,1120,0,3,0
+L00914,2025-08-01,M0749,Bursa,Instagram,Ev & Yaşam,Nevresim,1,980,0,4,0
+L00915,2025-08-01,M0968,Gaziantep,E-posta,Kozmetik,Cilt Seti,1,790,30,6,0
+L00916,2025-08-01,M1010,Gaziantep,Tavsiye,Kozmetik,Parfüm,1,1380,20,7,1
+L00917,2025-08-02,M0111,İstanbul,Tavsiye,Giyim,Sweatshirt,2,740,0,3,0
+L00918,2025-08-02,M0327,Ankara,Tavsiye,Kitap,Çizgi Roman,1,420,30,4,0
+L00919,2025-08-02,M0430,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,1,620,10,2,0
+L00920,2025-08-02,M0495,İzmir,Tavsiye,Giyim,Sneaker,1,1890,30,2,0
+L00921,2025-08-02,M0536,İstanbul,E-posta,Giyim,Sweatshirt,1,740,20,3,0
+L00922,2025-08-02,M0582,Antalya,Instagram,Kozmetik,Saç Bakım,1,460,10,3,0
+L00923,2025-08-02,M0613,Antalya,Tavsiye,Ev & Yaşam,Nevresim,2,980,0,3,0
+L00924,2025-08-02,M0834,Ankara,E-posta,Giyim,Sweatshirt,1,740,10,2,0
+L00925,2025-08-02,M0911,İstanbul,Instagram,Kitap,Çizgi Roman,3,420,20,2,0
+L00926,2025-08-03,M0043,Ankara,Tavsiye,Giyim,Mont,3,2150,0,4,0
+L00927,2025-08-03,M0159,Gaziantep,Tavsiye,Giyim,Sweatshirt,1,740,10,6,0
+L00928,2025-08-03,M0260,İzmir,Instagram,Kozmetik,Cilt Seti,1,790,10,3,0
+L00929,2025-08-03,M0316,İstanbul,Google,Giyim,Sweatshirt,1,740,0,3,0
+L00930,2025-08-03,M0643,Gaziantep,E-posta,Elektronik,Powerbank,1,890,10,6,1
+L00931,2025-08-03,M0711,Ankara,Google,Ev & Yaşam,Kahve Seti,2,1120,0,3,0
+L00932,2025-08-03,M0733,Gaziantep,E-posta,Giyim,Sneaker,1,1890,10,5,0
+L00933,2025-08-03,M1040,Antalya,Google,Ev & Yaşam,Masa Lambası,1,620,20,4,0
+L00934,2025-08-04,M0344,Gaziantep,E-posta,Kozmetik,Parfüm,2,1380,30,5,0
+L00935,2025-08-04,M0419,Bursa,Instagram,Kozmetik,Cilt Seti,2,790,20,3,0
+L00936,2025-08-04,M0472,İzmir,Instagram,Giyim,Sneaker,1,1890,30,2,0
+L00937,2025-08-04,M0714,Ankara,Instagram,Giyim,Mont,1,2150,20,4,0
+L00938,2025-08-04,M0763,Ankara,Tavsiye,Giyim,Sneaker,1,1890,20,3,1
+L00939,2025-08-04,M0951,İstanbul,E-posta,Giyim,Sneaker,1,1890,30,4,0
+L00940,2025-08-04,M0972,Gaziantep,Instagram,Elektronik,Kulaklık,2,1290,0,4,0
+L00941,2025-08-04,M1038,İstanbul,Tavsiye,Kozmetik,Saç Bakım,1,460,30,2,0
+L00942,2025-08-04,M1054,Ankara,Tavsiye,Giyim,Mont,1,2150,20,3,0
+L00943,2025-08-05,M0089,Ankara,Tavsiye,Kitap,Ajanda,2,310,20,2,0
+L00944,2025-08-05,M0335,İstanbul,Google,Giyim,Sweatshirt,1,740,0,1,0
+L00945,2025-08-05,M0388,İstanbul,Tavsiye,Elektronik,Klavye,1,1650,0,3,0
+L00946,2025-08-05,M0424,İzmir,E-posta,Kitap,Roman Seti,1,540,0,4,0
+L00947,2025-08-05,M0514,İstanbul,Instagram,Kitap,Çizgi Roman,1,420,0,3,0
+L00948,2025-08-05,M0680,İstanbul,Tavsiye,Elektronik,Klavye,1,1650,0,3,0
+L00949,2025-08-05,M0768,İstanbul,Tavsiye,Giyim,Mont,2,2150,0,4,0
+L00950,2025-08-05,M0812,İstanbul,Google,Giyim,Sneaker,1,1890,0,2,0
+L00951,2025-08-05,M1095,İstanbul,E-posta,Giyim,Sneaker,1,1890,0,4,0
+L00952,2025-08-06,M0131,İstanbul,Google,Ev & Yaşam,Masa Lambası,1,620,0,3,0
+L00953,2025-08-06,M0171,İstanbul,Google,Elektronik,Klavye,2,1650,10,2,0
+L00954,2025-08-06,M0235,Antalya,Google,Giyim,Mont,1,2150,20,3,0
+L00955,2025-08-06,M0249,İstanbul,Instagram,Kitap,Ajanda,1,310,30,3,0
+L00956,2025-08-06,M0842,İstanbul,E-posta,Kozmetik,Saç Bakım,2,460,0,2,0
+L00957,2025-08-06,M1033,Bursa,Google,Giyim,Sweatshirt,2,740,0,4,0
+L00958,2025-08-07,M0012,Ankara,E-posta,Kitap,Çizgi Roman,1,420,0,2,0
+L00959,2025-08-07,M0066,İstanbul,Google,Ev & Yaşam,Masa Lambası,2,620,0,2,0
+L00960,2025-08-07,M0119,Ankara,Tavsiye,Ev & Yaşam,Nevresim,1,980,0,3,0
+L00961,2025-08-07,M0256,İzmir,E-posta,Kitap,Roman Seti,1,540,30,3,0
+L00962,2025-08-07,M0291,İzmir,Google,Elektronik,Powerbank,1,890,30,4,1
+L00963,2025-08-07,M0483,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,0,3,0
+L00964,2025-08-07,M0548,Bursa,Google,Giyim,Sweatshirt,1,740,30,3,0
+L00965,2025-08-07,M0703,Ankara,E-posta,Giyim,Sneaker,1,1890,30,2,0
+L00966,2025-08-07,M0748,İstanbul,Tavsiye,Giyim,Sneaker,1,1890,0,2,0
+L00967,2025-08-07,M0750,Gaziantep,Instagram,Kitap,Roman Seti,1,540,0,5,0
+L00968,2025-08-07,M0803,İzmir,E-posta,Kozmetik,Cilt Seti,1,790,0,5,0
+L00969,2025-08-07,M0944,İstanbul,Instagram,Ev & Yaşam,Nevresim,1,980,20,3,0
+L00970,2025-08-07,M1075,İstanbul,Instagram,Elektronik,Klavye,1,1650,0,2,0
+L00971,2025-08-08,M0448,,E-posta,Kitap,Roman Seti,1,540,0,3,0
+L00972,2025-08-08,M0805,İzmir,E-posta,Kozmetik,Parfüm,1,1380,30,3,0
+L00973,2025-08-08,M0989,Antalya,E-posta,Giyim,Sweatshirt,2,740,10,4,0
+L00974,2025-08-09,M0464,İstanbul,E-posta,Kitap,Roman Seti,1,540,0,3,0
+L00975,2025-08-09,M0628,Ankara,Google,Ev & Yaşam,Masa Lambası,1,620,10,3,0
+L00976,2025-08-09,M1090,Ankara,Google,Kitap,Çizgi Roman,1,420,20,2,0
+L00977,2025-08-10,M0518,İstanbul,E-posta,Elektronik,Powerbank,2,890,0,4,0
+L00978,2025-08-10,M0728,İzmir,Google,Elektronik,Klavye,1,1650,20,4,0
+L00979,2025-08-11,M1006,İzmir,E-posta,Kozmetik,Saç Bakım,1,460,0,3,0
+L00980,2025-08-12,M0063,İstanbul,Tavsiye,Elektronik,Powerbank,1,890,10,3,0
+L00981,2025-08-12,M0076,Bursa,Tavsiye,Elektronik,Kulaklık,1,1290,0,2,0
+L00982,2025-08-12,M0304,İstanbul,E-posta,Kozmetik,Parfüm,1,1380,20,2,0
+L00983,2025-08-12,M0671,Antalya,Instagram,Kitap,Roman Seti,1,540,30,4,1
+L00984,2025-08-12,M0778,Ankara,Instagram,Giyim,Mont,1,2150,10,4,1
+L00985,2025-08-13,M0052,Gaziantep,Instagram,Ev & Yaşam,Masa Lambası,1,620,0,5,0
+L00986,2025-08-13,M0234,İzmir,E-posta,Kozmetik,Cilt Seti,1,790,20,2,0
+L00987,2025-08-13,M0308,Bursa,Google,Kozmetik,Parfüm,2,1380,0,3,1
+L00988,2025-08-13,M0965,İzmir,Google,Ev & Yaşam,Kahve Seti,1,1120,0,2,0
+L00989,2025-08-14,M0122,İstanbul,Tavsiye,Elektronik,Powerbank,2,890,30,3,0
+L00990,2025-08-14,M0363,Ankara,Instagram,Ev & Yaşam,Nevresim,1,980,0,2,0
+L00991,2025-08-14,M0381,İstanbul,E-posta,Elektronik,Kulaklık,3,1290,0,3,0
+L00992,2025-08-14,M0521,Gaziantep,E-posta,Giyim,Sweatshirt,3,740,30,6,1
+L00993,2025-08-14,M0612,Ankara,Google,Kozmetik,Saç Bakım,1,460,30,3,0
+L00994,2025-08-14,M0668,Gaziantep,Tavsiye,Giyim,Sneaker,1,1890,20,5,0
+L00995,2025-08-14,M0700,İzmir,Google,Giyim,Sneaker,1,1890,0,4,0
+L00996,2025-08-14,M0946,Ankara,Tavsiye,Giyim,Sneaker,2,1890,30,1,0
+L00997,2025-08-14,M1080,İzmir,Instagram,Giyim,Mont,1,2150,0,2,0
+L00998,2025-08-15,M0264,İstanbul,Instagram,Kozmetik,Saç Bakım,2,460,20,2,0
+L00999,2025-08-15,M0279,İstanbul,Google,Giyim,Sweatshirt,2,740,20,1,0
+L01000,2025-08-15,M0513,Ankara,Tavsiye,Elektronik,Powerbank,1,890,10,2,0
+L01001,2025-08-15,M0629,İzmir,Google,Giyim,Sweatshirt,1,740,0,2,0
+L01002,2025-08-16,M0110,İstanbul,Google,Ev & Yaşam,Nevresim,2,980,10,2,0
+L01003,2025-08-16,M0230,Ankara,Google,Giyim,Mont,1,2150,0,2,1
+L01004,2025-08-16,M0392,İzmir,Instagram,Elektronik,Kulaklık,2,1290,20,3,0
+L01005,2025-08-16,M0477,İstanbul,E-posta,Ev & Yaşam,Kahve Seti,1,1120,0,1,0
+L01006,2025-08-16,M1147,Ankara,E-posta,Kitap,Çizgi Roman,3,420,20,5,1
+L01007,2025-08-17,M0121,İzmir,Tavsiye,Elektronik,Kulaklık,1,1290,20,3,0
+L01008,2025-08-17,M0137,İstanbul,Instagram,Giyim,Mont,3,2150,20,1,0
+L01009,2025-08-17,M0309,İstanbul,Instagram,Ev & Yaşam,Masa Lambası,1,620,0,4,0
+L01010,2025-08-17,M0563,İzmir,E-posta,Elektronik,Kulaklık,1,1290,30,1,0
+L01011,2025-08-17,M0626,İzmir,Instagram,Kitap,Ajanda,1,310,0,3,0
+L01012,2025-08-17,M0722,Gaziantep,E-posta,Elektronik,Klavye,1,1650,30,5,0
+L01013,2025-08-17,M0790,Gaziantep,Instagram,Elektronik,Kulaklık,2,1290,20,4,0
+L01014,2025-08-17,M0796,Gaziantep,Instagram,Kitap,Çizgi Roman,1,420,10,4,0
+L01015,2025-08-17,M0891,İstanbul,E-posta,Giyim,Sweatshirt,1,74000,0,3,0
+L01016,2025-08-17,M1027,Ankara,Instagram,Elektronik,Powerbank,1,890,10,1,0
+L01017,2025-08-18,M0167,Bursa,E-posta,Giyim,Mont,2,2150,20,2,0
+L01018,2025-08-18,M0551,İstanbul,Instagram,Elektronik,Kulaklık,1,1290,20,1,0
+L01019,2025-08-18,M0623,İstanbul,E-posta,Elektronik,Klavye,1,1650,0,2,0
+L01020,2025-08-18,M0792,Bursa,Instagram,Giyim,Mont,1,2150,0,4,0
+L01021,2025-08-18,M1117,Bursa,Instagram,Kozmetik,Parfüm,2,1380,0,3,0
+L01022,2025-08-19,M0022,İstanbul,E-posta,Elektronik,Powerbank,1,890,10,2,0
+L01023,2025-08-19,M0126,Bursa,Instagram,Giyim,Mont,1,2150,30,3,0
+L01024,2025-08-19,M0340,İstanbul,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,10,2,0
+L01025,2025-08-19,M0478,Bursa,Google,Giyim,Mont,1,2150,30,3,0
+L01026,2025-08-19,M0679,İstanbul,Google,Giyim,Sweatshirt,1,740,0,2,0
+L01027,2025-08-19,M0883,Bursa,Instagram,Elektronik,Powerbank,2,890,10,4,0
+L01028,2025-08-19,M1014,ISTANBUL,Tavsiye,Kozmetik,Cilt Seti,1,790,0,1,0
+L01029,2025-08-20,M0015,Ankara,Google,Giyim,Sneaker,1,1890,20,2,0
+L01030,2025-08-20,M0078,İstanbul,E-posta,Elektronik,Kulaklık,1,1290,0,2,0
+L01031,2025-08-20,M0254,istanbul,E-posta,Elektronik,Kulaklık,2,1290,0,4,0
+L01032,2025-08-20,M0324,,Tavsiye,Kozmetik,Parfüm,2,1380,10,3,0
+L01033,2025-08-20,M0695,İstanbul,Google,Giyim,Mont,1,2150,0,2,0
+L01034,2025-08-20,M0730,Bursa,E-posta,Giyim,Mont,1,2150,0,4,0
+L01035,2025-08-20,M0774,Ankara,Tavsiye,Kitap,Ajanda,1,310,20,3,0
+L01036,2025-08-20,M0872,Gaziantep,Google,Elektronik,Powerbank,1,890,0,4,0
+L01037,2025-08-20,M1016,Gaziantep,E-posta,Ev & Yaşam,Masa Lambası,2,620,30,7,0
+L01038,2025-08-20,M1138,Bursa,E-posta,Kozmetik,Saç Bakım,1,460,20,4,0
+L01039,2025-08-21,M0080,Ankara,Instagram,Kozmetik,Cilt Seti,1,790,20,3,0
+L01040,2025-08-21,M0125,Ankara,Google,Kitap,Roman Seti,1,540,10,2,0
+L01041,2025-08-21,M0168,İstanbul,Instagram,Elektronik,Klavye,1,1650,30,3,0
+L01042,2025-08-21,M0197,Ankara,Google,Kitap,Roman Seti,1,540,20,1,0
+L01043,2025-08-21,M0260,İzmir,Instagram,Kozmetik,Cilt Seti,1,790,10,2,0
+L01044,2025-08-21,M0328,İzmir,Instagram,Elektronik,Klavye,2,1650,20,4,0
+L01045,2025-08-21,M0440,İzmir,Google,Giyim,Sneaker,2,1890,0,4,0
+L01046,2025-08-21,M0533,Bursa,E-posta,Giyim,Sweatshirt,2,740,20,2,0
+L01047,2025-08-21,M1011,Ankara,Instagram,Ev & Yaşam,Kahve Seti,1,1120,0,3,0
+L01048,2025-08-21,M1113,Ankara,Google,Kozmetik,Cilt Seti,1,790,10,2,0
+L01049,2025-08-22,M0117,İstanbul,Google,Kozmetik,Parfüm,1,1380,0,3,1
+L01050,2025-08-22,M0209,Bursa,E-posta,Giyim,Sneaker,1,1890,0,3,0
+L01051,2025-08-22,M0479,Ankara,E-posta,Kozmetik,Saç Bakım,3,460,20,3,0
+L01052,2025-08-22,M0502,İstanbul,E-posta,Giyim,Mont,3,2150,0,1,0
+L01053,2025-08-22,M0622,İzmir,Google,Elektronik,Powerbank,1,890,0,3,0
+L01054,2025-08-23,M0323,izmir,Google,Elektronik,Powerbank,3,890,0,2,0
+L01055,2025-08-23,M0472,İzmir,Instagram,Giyim,Sweatshirt,1,740,0,2,0
+L01056,2025-08-23,M0797,İstanbul,Tavsiye,Kozmetik,Cilt Seti,1,790,10,1,0
+L01057,2025-08-23,M0867,Ankara,Instagram,Ev & Yaşam,Masa Lambası,1,620,10,1,0
+L01058,2025-08-23,M0871,Ankara,Tavsiye,Giyim,Mont,3,2150,10,3,0
+L01059,2025-08-24,M0001,Antalya,E-posta,Kitap,Ajanda,1,310,0,3,0
+L01060,2025-08-24,M0016,Ankara,Instagram,Elektronik,Kulaklık,2,1290,0,3,0
+L01061,2025-08-24,M0178,İstanbul,Google,Kozmetik,Cilt Seti,2,790,10,3,0
+L01062,2025-08-24,M0360,Ankara,Instagram,Kitap,Roman Seti,1,540,0,2,0
+L01063,2025-08-24,M0432,Ankara,Instagram,Ev & Yaşam,Kahve Seti,1,1120,30,1,0
+L01064,2025-08-25,M0152,Ankara,E-posta,Giyim,Mont,1,2150,10,3,0
+L01065,2025-08-25,M0153,gaziantep,E-posta,Giyim,Sneaker,1,1890,0,5,0
+L01066,2025-08-25,M0162,İstanbul,E-posta,Kozmetik,Parfüm,1,1380,30,3,0
+L01067,2025-08-25,M0218,,Instagram,Elektronik,Kulaklık,1,1290,0,2,0
+L01068,2025-08-25,M0239,İzmir,Instagram,Elektronik,Powerbank,2,890,0,1,0
+L01069,2025-08-25,M0387,İstanbul,Tavsiye,Ev & Yaşam,Nevresim,1,980,10,2,0
+L01070,2025-08-25,M0691,Antalya,Google,Ev & Yaşam,Masa Lambası,3,620,0,5,0
+L01071,2025-08-25,M0718,Bursa,E-posta,Giyim,Sweatshirt,1,740,30,3,0
+L01072,2025-08-26,M0005,İstanbul,Tavsiye,Ev & Yaşam,Nevresim,1,980,30,1,0
+L01073,2025-08-26,M0033,istanbul,Google,Ev & Yaşam,Masa Lambası,3,620,30,1,0
+L01074,2025-08-26,M0223,Antalya,Google,Ev & Yaşam,Masa Lambası,2,620,20,3,0
+L01075,2025-08-26,M0325,Istanbul ,E-posta,Elektronik,Powerbank,2,890,20,2,0
+L01076,2025-08-26,M0422,İstanbul,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,20,2,0
+L01077,2025-08-26,M0436,İzmir,Tavsiye,Ev & Yaşam,Nevresim,1,980,10,2,0
+L01078,2025-08-26,M0608,Ankara,Tavsiye,Giyim,Sneaker,1,1890,0,3,0
+L01079,2025-08-26,M0715,İstanbul,E-posta,Elektronik,Klavye,1,1650,30,2,0
+L01080,2025-08-26,M0810,Ankara,Instagram,Kozmetik,Saç Bakım,1,460,0,3,0
+L01081,2025-08-26,M1085,İzmir,Instagram,Giyim,Mont,1,2150,10,2,0
+L01082,2025-08-26,M1095,İstanbul,E-posta,Kozmetik,Cilt Seti,1,790,30,2,0
+L01083,2025-08-27,M0116,İstanbul,Google,Kozmetik,Cilt Seti,1,790,0,3,0
+L01084,2025-08-27,M0193,Bursa,Tavsiye,Elektronik,Kulaklık,1,1290,10,1,0
+L01085,2025-08-27,M0292,Bursa,Instagram,Giyim,Sneaker,1,1890,10,3,0
+L01086,2025-08-27,M0828,İzmir,Instagram,Kitap,Roman Seti,2,540,30,4,0
+L01087,2025-08-28,M0388,İstanbul,Tavsiye,Giyim,Sneaker,1,1890,0,2,0
+L01088,2025-08-28,M0520,İstanbul,E-posta,Elektronik,Klavye,2,1650,30,2,0
+L01089,2025-08-28,M0542,İzmir,Google,Kozmetik,Saç Bakım,1,460,30,3,0
+L01090,2025-08-28,M0548,Bursa,Google,Kozmetik,Saç Bakım,1,460,30,2,0
+L01091,2025-08-28,M0654,ankara,Tavsiye,Giyim,Sneaker,2,1890,10,3,0
+L01092,2025-08-28,M0688,Ankara,Instagram,Kitap,Ajanda,1,310,10,2,0
+L01093,2025-08-28,M0910,İstanbul,E-posta,Kitap,Ajanda,3,310,0,3,0
+L01094,2025-08-29,M0034,Ankara,Google,Giyim,Sweatshirt,1,740,0,3,0
+L01095,2025-08-29,M0112,Ankara,Google,Ev & Yaşam,Nevresim,1,980,10,3,0
+L01095,2025-08-29,M0112,Ankara,Google,Ev & Yaşam,Nevresim,1,980,10,3,0
+L01096,2025-08-29,M0457,İstanbul,Google,Kozmetik,Saç Bakım,3,460,0,3,0
+L01097,2025-08-29,M1078,İzmir,Google,Kitap,Roman Seti,1,540,20,1,0
+L01098,2025-08-30,M0256,İzmir,E-posta,Elektronik,Kulaklık,1,1290,0,4,0
+L01099,2025-08-30,M0267,İstanbul,Instagram,Kozmetik,Cilt Seti,1,790,30,2,0
+L01100,2025-08-30,M0269,Ankara,Tavsiye,Elektronik,Kulaklık,1,1290,30,2,0
+L01101,2025-08-30,M1041,İstanbul,Tavsiye,Elektronik,Klavye,2,1650,10,2,0
+L01102,2025-08-30,M1127,Ankara,Tavsiye,Kozmetik,Saç Bakım,1,460,0,3,0
+L01103,2025-08-31,M0035,Ankara,Google,Kozmetik,Parfüm,1,1380,10,3,0
+L01104,2025-08-31,M0297,İstanbul,Tavsiye,Kitap,Roman Seti,2,540,0,3,0
+L01105,2025-08-31,M0616,Ankara,Google,Giyim,Sweatshirt,1,740,10,3,0
+L01105,2025-08-31,M0616,Ankara,Google,Giyim,Sweatshirt,1,740,10,3,0
+L01106,2025-08-31,M0687,Ankara,E-posta,Giyim,Sneaker,2,1890,20,3,0
+L01107,2025-08-31,M0916,Ankara,E-posta,Kozmetik,Parfüm,1,1380,0,2,0
+L01108,2025-09-01,M0140,Bursa,Instagram,Elektronik,Powerbank,1,890,20,2,0
+L01109,2025-09-01,M0182,Gaziantep,Tavsiye,Kozmetik,Saç Bakım,1,460,30,6,0
+L01110,2025-09-01,M0277,İzmir,Tavsiye,Kozmetik,Saç Bakım,1,460,0,4,0
+L01111,2025-09-01,M0391,Ankara,Instagram,Giyim,Sweatshirt,1,740,20,4,1
+L01112,2025-09-01,M0464,İstanbul,E-posta,Giyim,Sneaker,1,1890,30,3,0
+L01113,2025-09-01,M0575,Antalya,Google,Ev & Yaşam,Masa Lambası,3,620,0,4,0
+L01114,2025-09-01,M0959,İzmir,Tavsiye,Kozmetik,Cilt Seti,1,790,20,3,0
+L01115,2025-09-02,M0043,Ankara,Tavsiye,Elektronik,Powerbank,1,890,0,2,0
+L01116,2025-09-02,M0063,İstanbul,Tavsiye,Kozmetik,Parfüm,1,1380,10,2,0
+L01117,2025-09-02,M0374,İstanbul,Instagram,Ev & Yaşam,Nevresim,1,980,20,1,1
+L01118,2025-09-02,M0465,İstanbul,Google,Ev & Yaşam,Kahve Seti,1,1120,10,2,0
+L01119,2025-09-02,M0632,İstanbul,Tavsiye,Ev & Yaşam,Nevresim,2,980,0,1,0
+L01120,2025-09-03,M0192,İstanbul,Instagram,Kitap,Ajanda,1,310,10,1,0
+L01121,2025-09-03,M0333,İstanbul,E-posta,Giyim,Mont,1,2150,0,1,0
+L01122,2025-09-03,M0431,Antalya,Tavsiye,Elektronik,Klavye,1,1650,0,3,0
+L01123,2025-09-03,M0877,izmir,Instagram,Kitap,Ajanda,1,310,0,3,0
+L01124,2025-09-03,M0927,Antalya,Instagram,Kozmetik,Saç Bakım,1,460,0,5,1
+L01125,2025-09-03,M0968,Gaziantep,E-posta,Giyim,Sweatshirt,3,740,20,6,0
+L01126,2025-09-03,M1049,Gaziantep,E-posta,Ev & Yaşam,Masa Lambası,1,620,30,6,0
+L01127,2025-09-04,M0109,Ankara,Instagram,Elektronik,Klavye,1,1650,0,3,1
+L01128,2025-09-04,M0247,İstanbul,Instagram,Elektronik,Kulaklık,1,1290,30,2,0
+L01129,2025-09-04,M0250,İstanbul,Google,Ev & Yaşam,Masa Lambası,1,620,20,2,0
+L01130,2025-09-04,M0308,Bursa,Google,Kozmetik,Saç Bakım,2,460,30,5,0
+L01131,2025-09-04,M0408,Bursa,Instagram,Kozmetik,Parfüm,1,1380,0,4,0
+L01132,2025-09-04,M0563,İzmir,E-posta,Ev & Yaşam,Masa Lambası,2,620,20,3,0
+L01133,2025-09-04,M0746,İzmir,Instagram,Giyim,Sneaker,1,1890,30,4,0
+L01134,2025-09-04,M0921,İstanbul,Google,Elektronik,Klavye,1,1650,0,2,0
+L01135,2025-09-05,M0024,İstanbul,Instagram,Kozmetik,Cilt Seti,1,790,0,1,0
+L01136,2025-09-05,M0230,Ankara,Google,Giyim,Mont,1,2150,20,3,0
+L01137,2025-09-05,M0235,Antalya,Google,Giyim,Mont,1,2150,20,3,1
+L01138,2025-09-05,M0504,Antalya,Tavsiye,Giyim,Sweatshirt,1,740,30,3,0
+L01139,2025-09-05,M0984,İstanbul,E-posta,Kozmetik,Cilt Seti,1,790,0,2,0
+L01140,2025-09-05,M1097,İstanbul,Google,Kitap,Ajanda,1,310,30,4,0
+L01141,2025-09-05,M1105,Gaziantep,Tavsiye,Giyim,Mont,1,2150,30,5,0
+L01142,2025-09-05,M1110,Gaziantep,E-posta,Kozmetik,Parfüm,2,1380,20,3,0
+L01143,2025-09-05,M1135,İzmir,E-posta,Elektronik,Powerbank,2,890,10,2,0
+L01144,2025-09-06,M0486,İzmir,Instagram,Elektronik,Klavye,1,1650,10,2,0
+L01145,2025-09-06,M0505,İstanbul,E-posta,Kitap,Çizgi Roman,2,420,0,2,0
+L01146,2025-09-06,M0611,İzmir,E-posta,Kozmetik,Saç Bakım,1,460,10,4,0
+L01147,2025-09-06,M0985,İstanbul,Google,Kitap,Çizgi Roman,1,420,0,1,0
+L01148,2025-09-07,M0129,Gaziantep,Instagram,Kitap,Roman Seti,2,540,10,4,0
+L01149,2025-09-07,M0294,Ankara,Google,Kitap,Ajanda,1,310,20,2,0
+L01150,2025-09-07,M0301,Bursa,Instagram,Ev & Yaşam,Masa Lambası,1,620,30,2,0
+L01151,2025-09-07,M0335,İstanbul,Google,Kitap,Çizgi Roman,1,420,0,1,0
+L01152,2025-09-07,M0448,Bursa,E-posta,Kozmetik,Parfüm,1,1380,0,4,0
+L01153,2025-09-07,M0650,İstanbul,Google,Giyim,Mont,1,2150,10,1,0
+L01154,2025-09-07,M0651,Antalya,Google,Ev & Yaşam,Masa Lambası,1,620,20,3,0
+L01155,2025-09-07,M0975,İzmir,Google,Ev & Yaşam,Nevresim,1,980,10,2,0
+L01156,2025-09-08,M0307,Ankara,Instagram,Elektronik,Powerbank,1,890,30,4,0
+L01157,2025-09-08,M0529,Ankara,Instagram,Kitap,Çizgi Roman,1,420,30,4,0
+L01158,2025-09-08,M0631,İstanbul,E-posta,Kozmetik,Parfüm,1,1380,10,1,1
+L01158,2025-09-08,M0631,İstanbul,E-posta,Kozmetik,Parfüm,1,1380,10,1,1
+L01159,2025-09-09,M0076,Bursa,Tavsiye,Kozmetik,Saç Bakım,1,46000,30,1,0
+L01160,2025-09-09,M0105,İstanbul,Instagram,Ev & Yaşam,Kahve Seti,1,1120,30,2,0
+L01161,2025-09-09,M0225,İzmir,Tavsiye,Kozmetik,Cilt Seti,1,790,0,2,0
+L01162,2025-09-09,M0302,Ankara,Instagram,Giyim,Sweatshirt,1,740,0,3,0
+L01163,2025-09-09,M0670,Antalya,Tavsiye,Giyim,Mont,1,2150,20,3,0
+L01164,2025-09-09,M0740,İstanbul,Instagram,Ev & Yaşam,Nevresim,1,980,20,2,0
+L01165,2025-09-09,M1029,İstanbul,Tavsiye,Kozmetik,Saç Bakım,3,460,20,2,0
+L01166,2025-09-10,M0299,İstanbul,Google,Kozmetik,Cilt Seti,1,790,20,2,0
+L01166,2025-09-10,M0299,İstanbul,Google,Kozmetik,Cilt Seti,1,790,20,2,0
+L01167,2025-09-10,M0345,İzmir,E-posta,Ev & Yaşam,Masa Lambası,3,620,10,4,0
+L01168,2025-09-10,M0726,ANKARA,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,30,4,0
+L01169,2025-09-10,M0748,İstanbul,Tavsiye,Kozmetik,Parfüm,1,1380,20,3,0
+L01170,2025-09-10,M0773,İzmir,Instagram,Ev & Yaşam,Nevresim,3,980,0,3,0
+L01171,2025-09-10,M0856,İstanbul,Tavsiye,Giyim,Mont,3,2150,0,2,0
+L01172,2025-09-10,M0925,İzmir,E-posta,Ev & Yaşam,Nevresim,2,980,10,3,0
+L01173,2025-09-10,M1017,İzmir,Tavsiye,Giyim,Sweatshirt,2,740,20,3,0
+L01174,2025-09-10,M1062,Ankara,Google,Ev & Yaşam,Kahve Seti,1,1120,20,3,0
+L01175,2025-09-11,M0020,İstanbul,Instagram,Kozmetik,Cilt Seti,1,790,10,2,0
+L01176,2025-09-11,M0023,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,1,620,0,1,0
+L01177,2025-09-11,M0412,İstanbul,E-posta,Giyim,Mont,1,2150,30,3,0
+L01178,2025-09-11,M0610,İstanbul,Google,Elektronik,Kulaklık,1,1290,10,1,0
+L01179,2025-09-11,M0617,Antalya,Google,Elektronik,Kulaklık,1,1290,30,2,1
+L01180,2025-09-11,M0889,Gaziantep,Instagram,Elektronik,Powerbank,1,89000,0,4,0
+L01181,2025-09-11,M0901,İstanbul,E-posta,Kozmetik,Cilt Seti,1,790,0,1,0
+L01182,2025-09-11,M0993,Ankara,Tavsiye,Elektronik,Kulaklık,2,1290,20,3,0
+L01183,2025-09-11,M1053,İstanbul,Google,Kozmetik,Saç Bakım,1,460,10,1,0
+L01184,2025-09-12,M0061,İstanbul,E-posta,Giyim,Mont,1,2150,30,2,0
+L01185,2025-09-12,M0212,Gaziantep,E-posta,Kozmetik,Parfüm,2,1380,20,3,0
+L01186,2025-09-12,M0498,İstanbul,Google,Ev & Yaşam,Kahve Seti,1,1120,30,2,0
+L01187,2025-09-12,M0707,Gaziantep,Instagram,Kozmetik,Parfüm,3,1380,10,6,1
+L01188,2025-09-13,M0039,İstanbul,Tavsiye,Kozmetik,Parfüm,1,1380,20,2,0
+L01189,2025-09-13,M0171,İstanbul,Google,Kozmetik,Saç Bakım,1,460,10,1,0
+L01190,2025-09-13,M0208,İstanbul,Google,Giyim,Sneaker,1,1890,0,2,0
+L01191,2025-09-13,M0276,İstanbul,Google,Giyim,Sneaker,1,1890,0,3,1
+L01192,2025-09-13,M0430,İstanbul,E-posta,Giyim,Sweatshirt,2,740,30,2,0
+L01193,2025-09-13,M0495,İzmir,Tavsiye,Kozmetik,Saç Bakım,1,460,0,5,0
+L01194,2025-09-13,M0935,İzmir,Instagram,Kitap,Ajanda,1,310,30,3,0
+L01195,2025-09-13,M1004,İstanbul,Google,Elektronik,Powerbank,2,890,0,3,0
+L01196,2025-09-14,M0381,İstanbul,E-posta,Giyim,Sneaker,3,1890,10,1,1
+L01197,2025-09-14,M0396,İstanbul,Google,Giyim,Sneaker,1,189000,10,4,1
+L01198,2025-09-14,M0732,Bursa,Instagram,Elektronik,Klavye,1,1650,0,3,0
+L01199,2025-09-14,M0913,Ankara,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,30,4,0
+L01200,2025-09-14,M0949,Ankara,E-posta,Giyim,Mont,1,2150,20,2,0
+L01201,2025-09-14,M1010,Gaziantep,Tavsiye,Kitap,Ajanda,2,310,10,6,0
+L01202,2025-09-14,M1134,İzmir,Instagram,Giyim,Sweatshirt,1,740,0,3,0
+L01203,2025-09-15,M0073,İzmir,Google,Giyim,Sneaker,1,1890,30,3,0
+L01203,2025-09-15,M0073,İzmir,Google,Giyim,Sneaker,1,1890,30,3,0
+L01204,2025-09-15,M0280,İstanbul,Instagram,Kitap,Roman Seti,1,540,10,2,0
+L01205,2025-09-15,M0349,Gaziantep,Google,Ev & Yaşam,Kahve Seti,3,1120,20,6,0
+L01206,2025-09-15,M0438,İstanbul,Google,Kitap,Ajanda,1,310,30,3,0
+L01207,2025-09-15,M0453,İzmir,Google,Elektronik,Klavye,1,1650,10,3,0
+L01208,2025-09-15,M0549,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,1,620,30,4,0
+L01209,2025-09-15,M0933,İstanbul,Google,Giyim,Sneaker,1,1890,20,3,1
+L01210,2025-09-16,M0021,İzmir,Instagram,Elektronik,Powerbank,1,890,0,1,0
+L01211,2025-09-16,M0161,İstanbul,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,0,3,0
+L01212,2025-09-16,M0187,İzmir,Instagram,Giyim,Mont,2,2150,0,1,0
+L01213,2025-09-16,M0404,Bursa,Instagram,Giyim,Mont,1,2150,0,3,0
+L01214,2025-09-16,M0703,Ankara,E-posta,Ev & Yaşam,Kahve Seti,2,1120,30,2,0
+L01215,2025-09-16,M0817,İstanbul,Tavsiye,Ev & Yaşam,Nevresim,2,980,0,2,0
+L01216,2025-09-16,M0829,İzmir,Google,Ev & Yaşam,Kahve Seti,2,1120,20,4,1
+L01217,2025-09-16,M1001,Ankara,Instagram,Kozmetik,Parfüm,2,1380,10,2,0
+L01218,2025-09-16,M1131,İstanbul,E-posta,Ev & Yaşam,Nevresim,1,980,0,1,0
+L01219,2025-09-17,M0113,İzmir,Instagram,Elektronik,Kulaklık,1,1290,10,3,0
+L01220,2025-09-17,M0175,Ankara,E-posta,Giyim,Mont,2,2150,20,3,0
+L01221,2025-09-17,M0796,Gaziantep,Instagram,Elektronik,Klavye,3,1650,0,4,0
+L01222,2025-09-17,M0909,Antalya,Tavsiye,Ev & Yaşam,Nevresim,1,980,0,3,0
+L01223,2025-09-17,M0932,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,20,4,1
+L01224,2025-09-17,M0971,İzmir,E-posta,Elektronik,Klavye,2,1650,0,5,1
+L01225,2025-09-17,M0977,İstanbul,Google,Kozmetik,Saç Bakım,1,460,20,2,0
+L01226,2025-09-17,M1006,İzmir,E-posta,Giyim,Sneaker,2,1890,10,3,0
+L01227,2025-09-17,M1136,İzmir,Instagram,Kozmetik,Saç Bakım,1,460,0,4,0
+L01228,2025-09-18,M0605,İstanbul,Tavsiye,Ev & Yaşam,Masa Lambası,2,620,20,2,0
+L01229,2025-09-18,M0680,İstanbul,Tavsiye,Elektronik,Powerbank,1,890,0,2,0
+L01230,2025-09-18,M0688,Ankara,Instagram,Kozmetik,Saç Bakım,1,460,10,3,0
+L01231,2025-09-18,M0863,Bursa,Instagram,Giyim,Mont,1,2150,10,3,0
+L01232,2025-09-18,M0988,İzmir,Instagram,Kozmetik,Saç Bakım,1,460,0,3,0
+L01233,2025-09-18,M1113,Ankara,Google,Kozmetik,Parfüm,1,1380,20,2,0
+L01234,2025-09-19,M0172,Ankara,E-posta,Elektronik,Klavye,1,1650,30,2,0
+L01235,2025-09-19,M0248,İstanbul,Google,Ev & Yaşam,Masa Lambası,2,620,0,2,0
+L01236,2025-09-19,M0257,Gaziantep,Google,Elektronik,Powerbank,2,890,0,6,0
+L01237,2025-09-19,M0547,İzmir,Tavsiye,Giyim,Sneaker,1,1890,0,3,0
+L01238,2025-09-19,M0584,İstanbul,Google,Giyim,Sneaker,1,1890,0,3,0
+L01239,2025-09-19,M0940,Antalya,Instagram,Ev & Yaşam,Kahve Seti,1,1120,10,4,0
+L01240,2025-09-19,M1087,Antalya,Google,Giyim,Mont,1,2150,10,3,0
+L01241,2025-09-20,M0022,İstanbul,E-posta,Kozmetik,Parfüm,1,1380,0,2,0
+L01242,2025-09-20,M0338,İstanbul,E-posta,Kozmetik,Parfüm,1,1380,20,2,0
+L01243,2025-09-20,M0379,Ankara,Instagram,Elektronik,Klavye,1,1650,0,3,0
+L01244,2025-09-20,M1000,İzmir,E-posta,Giyim,Sweatshirt,1,740,0,3,0
+L01245,2025-09-20,M1055,Ankara,E-posta,Kitap,Çizgi Roman,1,420,10,3,0
+L01246,2025-09-21,M0037,İstanbul,Tavsiye,Giyim,Mont,1,2150,10,2,0
+L01247,2025-09-21,M0074,İstanbul,Google,Elektronik,Kulaklık,1,1290,0,3,0
+L01248,2025-09-21,M0214,İstanbul,Google,Kitap,Roman Seti,3,540,30,2,0
+L01248,2025-09-21,M0214,İstanbul,Google,Kitap,Roman Seti,3,540,30,2,0
+L01249,2025-09-21,M0305,Antalya,Tavsiye,Elektronik,Powerbank,1,890,10,5,1
+L01250,2025-09-21,M0390,Gaziantep,Instagram,Kozmetik,Saç Bakım,2,460,30,4,0
+L01251,2025-09-21,M0431,Antalya,Tavsiye,Kozmetik,Cilt Seti,2,790,10,5,0
+L01252,2025-09-21,M0503,Ankara,Tavsiye,Giyim,Sneaker,3,1890,10,2,0
+L01253,2025-09-21,M0513,Ankara,Tavsiye,Elektronik,Kulaklık,1,1290,10,2,0
+L01254,2025-09-21,M0738,Ankara,Instagram,Kitap,Roman Seti,2,540,0,4,0
+L01255,2025-09-21,M0923,İstanbul,Tavsiye,Elektronik,Klavye,1,1650,0,3,0
+L01256,2025-09-21,M1019,Ankara,Instagram,Kitap,Ajanda,1,310,10,2,0
+L01257,2025-09-21,M1030,Bursa,Instagram,Elektronik,Powerbank,1,890,30,4,0
+L01258,2025-09-22,M0111,İstanbul,Tavsiye,Giyim,Sweatshirt,1,740,0,2,0
+L01259,2025-09-22,M0357,İstanbul,Google,Kozmetik,Saç Bakım,1,460,10,2,0
+L01260,2025-09-22,M0457,İstanbul,Google,Ev & Yaşam,Kahve Seti,1,1120,20,2,0
+L01261,2025-09-22,M0511,İstanbul,Instagram,Kozmetik,Cilt Seti,3,790,30,3,0
+L01262,2025-09-22,M0894,Ankara,E-posta,Kozmetik,Saç Bakım,1,460,20,2,0
+L01263,2025-09-22,M0939,İstanbul,Tavsiye,Elektronik,Klavye,1,1650,30,1,0
+L01264,2025-09-22,M1032,Bursa,Google,Elektronik,Klavye,1,1650,20,3,0
+L01265,2025-09-22,M1075,İstanbul,Instagram,Kitap,Ajanda,1,310,20,1,0
+L01266,2025-09-23,M0011,İstanbul,E-posta,Kitap,Ajanda,1,310,10,3,0
+L01267,2025-09-23,M0071,İstanbul,Google,Giyim,Sneaker,3,1890,30,3,0
+L01268,2025-09-23,M0097,Bursa,Google,Kozmetik,Cilt Seti,1,790,30,3,0
+L01269,2025-09-23,M0223,Antalya,Google,Elektronik,Klavye,1,1650,10,4,0
+L01270,2025-09-23,M0275,İzmir,E-posta,Kitap,Ajanda,2,310,10,1,0
+L01271,2025-09-23,M0292,Bursa,Instagram,Kozmetik,Cilt Seti,1,790,0,4,0
+L01272,2025-09-23,M0324,İzmir,Tavsiye,Kitap,Roman Seti,2,540,30,3,0
+L01273,2025-09-24,M0136,İzmir,Tavsiye,Kitap,Ajanda,2,310,0,3,0
+L01274,2025-09-24,M0238,İstanbul,Instagram,Giyim,Sweatshirt,3,740,20,1,0
+L01275,2025-09-24,M0242,Istanbul ,Tavsiye,Elektronik,Klavye,2,1650,20,2,0
+L01276,2025-09-24,M0519,Antalya,Instagram,Elektronik,Klavye,1,1650,0,5,1
+L01277,2025-09-24,M0533,Bursa,E-posta,Giyim,Mont,1,2150,30,2,0
+L01278,2025-09-24,M0746,İzmir,Instagram,Ev & Yaşam,Kahve Seti,1,1120,10,4,0
+L01279,2025-09-24,M0919,İstanbul,Google,Kozmetik,Saç Bakım,1,460,30,3,0
+L01280,2025-09-24,M0994,İstanbul,E-posta,Kozmetik,Saç Bakım,1,460,0,2,0
+L01281,2025-09-24,M1038,İstanbul,Tavsiye,Kozmetik,Cilt Seti,1,790,0,2,0
+L01282,2025-09-25,M0170,Antalya,E-posta,Elektronik,Kulaklık,1,1290,10,4,1
+L01283,2025-09-25,M0429,İstanbul,E-posta,Ev & Yaşam,Kahve Seti,1,1120,0,3,0
+L01284,2025-09-25,M0502,İstanbul,E-posta,Kitap,Ajanda,1,310,0,1,0
+L01285,2025-09-25,M0851,İstanbul,E-posta,Kitap,Ajanda,2,310,30,3,0
+L01286,2025-09-26,M0015,Ankara,Google,Giyim,Sneaker,1,1890,0,4,0
+L01287,2025-09-26,M0038,Antalya,Google,Kozmetik,Saç Bakım,1,460,0,4,0
+L01288,2025-09-26,M0789,Bursa,E-posta,Elektronik,Klavye,3,1650,20,3,0
+L01289,2025-09-26,M0865,İstanbul,E-posta,Elektronik,Kulaklık,1,1290,30,3,0
+L01290,2025-09-27,M0024,,Instagram,Ev & Yaşam,Nevresim,1,980,0,2,0
+L01291,2025-09-27,M0332,Ankara,Instagram,Ev & Yaşam,Masa Lambası,1,620,0,4,0
+L01292,2025-09-27,M0437,Ankara,Google,Elektronik,Kulaklık,1,1290,20,4,0
+L01293,2025-09-27,M0439,Gaziantep,Instagram,Elektronik,Klavye,2,1650,10,4,0
+L01294,2025-09-27,M0530,Bursa,Tavsiye,Elektronik,Klavye,1,1650,30,3,1
+L01295,2025-09-27,M0742,Gaziantep,Instagram,Kozmetik,Cilt Seti,1,790,10,4,0
+L01296,2025-09-27,M0799,Antalya,Instagram,Giyim,Mont,3,2150,10,3,0
+L01297,2025-09-27,M0871,Ankara,Tavsiye,Giyim,Mont,2,2150,0,2,0
+L01298,2025-09-27,M1068,İzmir,Instagram,Giyim,Mont,1,2150,0,1,0
+L01299,2025-09-27,M1140,Bursa,E-posta,Giyim,Sweatshirt,1,740,30,4,1
+L01300,2025-09-28,M0007,Ankara,Tavsiye,Kozmetik,Saç Bakım,1,460,30,3,0
+L01300,2025-09-28,M0007,Ankara,Tavsiye,Kozmetik,Saç Bakım,1,460,30,3,0
+L01301,2025-09-28,M0127,İstanbul,Instagram,Elektronik,Powerbank,1,890,20,2,0
+L01302,2025-09-28,M0371,İzmir,Tavsiye,Elektronik,Powerbank,1,890,0,3,0
+L01303,2025-09-28,M0504,Antalya,Tavsiye,Kozmetik,Saç Bakım,1,460,0,3,0
+L01304,2025-09-28,M0595,İstanbul,Instagram,Elektronik,Powerbank,1,890,30,3,0
+L01305,2025-09-28,M1130,İzmir,Instagram,Ev & Yaşam,Nevresim,1,980,0,4,0
+L01306,2025-09-29,M0327,Ankara,Tavsiye,Elektronik,Kulaklık,3,1290,0,1,0
+L01307,2025-09-29,M0632,İstanbul,Tavsiye,Ev & Yaşam,Masa Lambası,3,620,0,1,0
+L01308,2025-09-29,M1077,Bursa,Google,Elektronik,Powerbank,1,890,0,3,0
+L01309,2025-10-01,M0068,İstanbul,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,30,2,0
+L01310,2025-10-01,M0152,Ankara,E-posta,Ev & Yaşam,Nevresim,1,980,30,2,0
+L01311,2025-10-01,M0229,İstanbul,Instagram,Kitap,Ajanda,2,310,30,2,0
+L01312,2025-10-01,M0985,İstanbul,Google,Elektronik,Kulaklık,1,1290,0,1,0
+L01313,2025-10-01,M1036,İstanbul,Google,Ev & Yaşam,Masa Lambası,1,620,20,3,0
+L01314,2025-10-02,M0364,İzmir,Google,Giyim,Sneaker,1,1890,0,4,0
+L01315,2025-10-02,M0366,Antalya,Instagram,Ev & Yaşam,Nevresim,1,980,10,3,0
+L01316,2025-10-02,M0465,İstanbul,Google,Ev & Yaşam,Masa Lambası,1,620,20,1,0
+L01317,2025-10-02,M0486,İzmir,Instagram,Elektronik,Klavye,2,1650,0,3,0
+L01318,2025-10-02,M0543,İstanbul,Google,Elektronik,Powerbank,1,890,0,1,0
+L01319,2025-10-02,M0624,İstanbul,Instagram,Kozmetik,Saç Bakım,1,460,30,1,0
+L01320,2025-10-02,M0670,Antalya,Tavsiye,Elektronik,Powerbank,2,890,20,3,0
+L01321,2025-10-03,M0125,Ankara,Google,Elektronik,Kulaklık,1,1290,30,4,0
+L01322,2025-10-03,M0286,,Instagram,Giyim,Sweatshirt,1,740,20,2,0
+L01323,2025-10-03,M0299,İstanbul,Google,Kozmetik,Saç Bakım,1,460,20,4,0
+L01324,2025-10-03,M0476,Antalya,Tavsiye,Elektronik,Powerbank,2,890,0,3,0
+L01325,2025-10-03,M0589,Antalya,Google,Ev & Yaşam,Masa Lambası,1,620,0,4,0
+L01326,2025-10-03,M0755,İstanbul,Instagram,Kozmetik,Saç Bakım,1,460,10,2,0
+L01327,2025-10-03,M0895,Bursa,Instagram,Ev & Yaşam,Kahve Seti,1,1120,0,4,0
+L01328,2025-10-04,M0189,İzmir,E-posta,Elektronik,Powerbank,2,890,20,2,0
+L01329,2025-10-04,M0211,Antalya,Google,Elektronik,Kulaklık,2,1290,0,5,0
+L01330,2025-10-04,M0433,Bursa,Google,Kitap,Roman Seti,1,540,0,4,0
+L01331,2025-10-04,M0590,İstanbul,E-posta,Elektronik,Powerbank,1,890,0,2,0
+L01332,2025-10-05,M0021,İzmir,Instagram,Elektronik,Kulaklık,2,1290,20,2,0
+L01333,2025-10-05,M0348,İstanbul,Tavsiye,Kitap,Roman Seti,3,540,20,2,0
+L01334,2025-10-05,M0762,İstanbul,E-posta,Giyim,Mont,1,2150,10,2,0
+L01335,2025-10-05,M0812,İstanbul,Google,Ev & Yaşam,Masa Lambası,1,620,20,2,0
+L01336,2025-10-05,M0843,Bursa,Tavsiye,Giyim,Sneaker,2,1890,20,4,0
+L01337,2025-10-06,M0043,Ankara,Tavsiye,Kitap,Ajanda,1,310,0,1,0
+L01338,2025-10-06,M0215,İzmir,Instagram,Ev & Yaşam,Masa Lambası,1,620,0,4,0
+L01339,2025-10-06,M0329,ISTANBUL,E-posta,Ev & Yaşam,Nevresim,1,980,10,3,1
+L01340,2025-10-06,M0393,Antalya,Instagram,Giyim,Sweatshirt,1,740,0,4,0
+L01341,2025-10-06,M0430,İstanbul,E-posta,Elektronik,Kulaklık,1,1290,20,4,0
+L01342,2025-10-06,M0468,Ankara,Google,Kozmetik,Parfüm,1,1380,0,2,0
+L01343,2025-10-06,M0478,Bursa,Google,Ev & Yaşam,Kahve Seti,2,1120,10,2,0
+L01344,2025-10-06,M0499,Ankara,Instagram,Giyim,Sweatshirt,2,740,10,3,0
+L01345,2025-10-06,M0861,İstanbul,Instagram,Kozmetik,Parfüm,3,1380,0,3,0
+L01346,2025-10-06,M0942,İstanbul,E-posta,Elektronik,Klavye,1,1650,10,3,0
+L01347,2025-10-06,M0980,Ankara,E-posta,Ev & Yaşam,Masa Lambası,1,620,30,2,0
+L01348,2025-10-06,M1044,Gaziantep,Tavsiye,Giyim,Mont,3,2150,10,6,0
+L01348,2025-10-06,M1044,Gaziantep,Tavsiye,Giyim,Mont,3,2150,10,6,0
+L01349,2025-10-07,M0149,Bursa,Google,Elektronik,Kulaklık,1,1290,0,4,0
+L01350,2025-10-07,M0151,İstanbul,Google,Giyim,Sweatshirt,2,740,30,2,0
+L01351,2025-10-07,M0288,İstanbul,Google,Kozmetik,Cilt Seti,3,790,20,3,0
+L01352,2025-10-07,M0405,Ankara,Tavsiye,Giyim,Sweatshirt,1,740,0,2,0
+L01353,2025-10-07,M0768,İstanbul,Tavsiye,Giyim,Mont,1,2150,30,2,0
+L01354,2025-10-07,M0835,İstanbul,Instagram,Kozmetik,Saç Bakım,1,460,30,1,0
+L01355,2025-10-07,M0874,Ankara,E-posta,Elektronik,Kulaklık,1,1290,30,1,0
+L01356,2025-10-07,M0999,Istanbul ,Google,Elektronik,Kulaklık,1,1290,10,2,0
+L01357,2025-10-08,M0392,İzmir,Instagram,Kitap,Roman Seti,1,540,10,4,0
+L01358,2025-10-08,M0541,İstanbul,Google,Giyim,Sneaker,1,1890,30,3,0
+L01359,2025-10-08,M0646,Gaziantep,E-posta,Kitap,Çizgi Roman,1,420,30,4,0
+L01360,2025-10-08,M1013,İstanbul,Tavsiye,Giyim,Mont,2,2150,10,1,0
+L01361,2025-10-08,M1056,İzmir,Google,Kitap,Roman Seti,2,540,20,4,0
+L01362,2025-10-09,M0039,İstanbul,Tavsiye,Kitap,Roman Seti,2,540,0,2,0
+L01363,2025-10-09,M0110,İstanbul,Google,Giyim,Sweatshirt,1,740,0,2,0
+L01364,2025-10-09,M0353,Ankara,Instagram,Kozmetik,Saç Bakım,1,460,30,3,0
+L01365,2025-10-09,M0467,Bursa,E-posta,Ev & Yaşam,Kahve Seti,2,1120,0,3,0
+L01366,2025-10-09,M0493,Ankara,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,10,2,0
+L01367,2025-10-09,M0551,İstanbul,Instagram,Giyim,Sweatshirt,2,740,20,2,0
+L01368,2025-10-09,M0611,İzmir,E-posta,Ev & Yaşam,Nevresim,2,980,0,4,0
+L01369,2025-10-09,M0921,,Google,Giyim,Sneaker,1,1890,0,2,0
+L01370,2025-10-09,M0944,İstanbul,Instagram,Kitap,Roman Seti,1,540,30,1,0
+L01371,2025-10-09,M0946,Ankara,Tavsiye,Elektronik,Kulaklık,1,1290,20,3,0
+L01372,2025-10-09,M0951,İstanbul,E-posta,Kozmetik,Saç Bakım,3,460,0,2,0
+L01373,2025-10-09,M1030,Bursa,Instagram,Giyim,Mont,2,2150,0,3,0
+L01374,2025-10-09,M1102,Bursa,Tavsiye,Kitap,Çizgi Roman,1,420,0,3,0
+L01375,2025-10-10,M0030,İzmir,Google,Kozmetik,Cilt Seti,1,790,0,3,0
+L01376,2025-10-10,M0119,Ankara,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,30,3,0
+L01377,2025-10-10,M0272,İstanbul,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,0,2,0
+L01378,2025-10-10,M0407,Ankara,Instagram,Ev & Yaşam,Kahve Seti,1,1120,30,2,0
+L01379,2025-10-10,M0545,Ankara,Instagram,Giyim,Sweatshirt,1,740,20,2,0
+L01380,2025-10-10,M0872,Gaziantep,Google,Ev & Yaşam,Masa Lambası,1,620,10,5,0
+L01381,2025-10-11,M0018,Ankara,E-posta,Ev & Yaşam,Kahve Seti,1,1120,10,2,0
+L01382,2025-10-11,M0057,İstanbul,Google,Elektronik,Kulaklık,1,1290,0,3,0
+L01383,2025-10-11,M0135,Ankara,Google,Kozmetik,Cilt Seti,1,790,0,2,0
+L01384,2025-10-11,M0270,Bursa,Instagram,Kozmetik,Saç Bakım,2,460,20,2,0
+L01385,2025-10-11,M0365,İstanbul,Google,Elektronik,Klavye,1,1650,30,1,0
+L01386,2025-10-11,M0380,İzmir,Google,Giyim,Mont,2,2150,0,4,0
+L01387,2025-10-11,M0479,Ankara,E-posta,Giyim,Sneaker,1,1890,20,2,0
+L01388,2025-10-11,M0557,İzmir,Instagram,Elektronik,Powerbank,1,890,30,3,0
+L01389,2025-10-11,M0602,Ankara,Instagram,Elektronik,Powerbank,1,890,0,2,0
+L01390,2025-10-11,M0719,İstanbul,E-posta,Giyim,Sneaker,1,1890,20,3,0
+L01391,2025-10-11,M0722,Gaziantep,E-posta,Kozmetik,Saç Bakım,2,460,0,6,0
+L01392,2025-10-11,M0797,İstanbul,Tavsiye,Ev & Yaşam,Nevresim,1,980,0,1,0
+L01393,2025-10-11,M0883,Bursa,Instagram,Kozmetik,Parfüm,1,1380,30,1,0
+L01394,2025-10-11,M1042,İzmir,Instagram,Elektronik,Kulaklık,2,1290,20,3,0
+L01395,2025-10-11,M1144,İstanbul,Tavsiye,Kozmetik,Parfüm,2,1380,10,1,0
+L01396,2025-10-12,M0147,Ankara,Tavsiye,Elektronik,Powerbank,1,890,20,2,0
+L01397,2025-10-12,M0182,Gaziantep,Tavsiye,Elektronik,Klavye,1,1650,20,6,0
+L01398,2025-10-12,M0314,ankara,E-posta,Giyim,Mont,1,2150,0,5,1
+L01399,2025-10-12,M0322,İzmir,E-posta,Kozmetik,Saç Bakım,2,46000,10,4,0
+L01400,2025-10-12,M0592,IZMIR,Tavsiye,Giyim,Sneaker,1,1890,10,2,1
+L01401,2025-10-12,M0614,İstanbul,Google,Kozmetik,Parfüm,1,1380,30,2,0
+L01402,2025-10-12,M0659,Bursa,Google,Elektronik,Powerbank,1,890,0,3,0
+L01403,2025-10-12,M0830,İzmir,Google,Elektronik,Kulaklık,1,1290,20,3,0
+L01404,2025-10-13,M0104,İstanbul,Google,Giyim,Sweatshirt,1,740,20,1,0
+L01405,2025-10-13,M0387,İstanbul,Tavsiye,Elektronik,Klavye,2,1650,30,2,0
+L01406,2025-10-13,M0816,İzmir,Google,Elektronik,Kulaklık,2,1290,30,3,0
+L01407,2025-10-13,M0933,İstanbul,Google,Kitap,Roman Seti,1,540,20,1,0
+L01408,2025-10-13,M0977,İstanbul,Google,Ev & Yaşam,Masa Lambası,1,620,30,1,0
+L01409,2025-10-13,M0982,Ankara,Google,Kozmetik,Parfüm,3,1380,30,2,0
+L01410,2025-10-14,M0115,Ankara,E-posta,Kozmetik,Parfüm,2,1380,10,2,1
+L01411,2025-10-14,M0204,İstanbul,Google,Giyim,Mont,1,2150,0,3,1
+L01412,2025-10-14,M0330,İstanbul,Tavsiye,Giyim,Sweatshirt,1,740,30,2,0
+L01413,2025-10-14,M0388,İstanbul,Tavsiye,Giyim,Mont,2,2150,20,2,0
+L01414,2025-10-14,M0508,İstanbul,Google,Giyim,Mont,3,2150,10,3,0
+L01415,2025-10-14,M0565,Antalya,Instagram,Elektronik,Powerbank,1,89000,0,4,0
+L01416,2025-10-14,M0657,Bursa,Google,Kitap,Ajanda,1,310,30,3,0
+L01417,2025-10-14,M0688,Ankara,Instagram,Giyim,Sneaker,1,1890,0,2,0
+L01418,2025-10-14,M0751,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,1,620,0,3,0
+L01419,2025-10-14,M0971,IZMIR,E-posta,Ev & Yaşam,Nevresim,1,980,0,3,0
+L01420,2025-10-14,M1081,İstanbul,E-posta,Kozmetik,Cilt Seti,1,790,10,4,0
+L01421,2025-10-14,M1133,İzmir,Instagram,Elektronik,Powerbank,1,890,0,4,0
+L01422,2025-10-15,M0161,İstanbul,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,20,1,0
+L01423,2025-10-15,M0518,İstanbul,E-posta,Elektronik,Klavye,1,1650,20,1,0
+L01424,2025-10-15,M0764,İstanbul,E-posta,Giyim,Mont,1,2150,0,3,0
+L01425,2025-10-15,M0906,İstanbul,E-posta,Kozmetik,Cilt Seti,1,790,30,2,0
+L01426,2025-10-15,M0995,Bursa ,E-posta,Kitap,Ajanda,2,310,0,3,0
+L01427,2025-10-15,M1149,İstanbul,Tavsiye,Kozmetik,Cilt Seti,1,790,20,1,0
+L01428,2025-10-16,M0181,İzmir,Instagram,Kozmetik,Saç Bakım,1,460,30,1,0
+L01429,2025-10-16,M0216,İzmir,Instagram,Ev & Yaşam,Nevresim,1,980,30,2,0
+L01430,2025-10-16,M0568,Antalya,Tavsiye,Elektronik,Powerbank,1,890,20,5,0
+L01431,2025-10-16,M1067,Antalya,E-posta,Elektronik,Kulaklık,1,1290,10,4,0
+L01432,2025-10-17,M0480,Ankara,Instagram,Elektronik,Kulaklık,2,1290,10,3,0
+L01433,2025-10-17,M0544,İstanbul,Tavsiye,Kozmetik,Saç Bakım,1,460,30,2,0
+L01434,2025-10-17,M0596,Ankara,Tavsiye,Elektronik,Powerbank,1,890,30,2,0
+L01435,2025-10-17,M0622,İzmir,Google,Kozmetik,Saç Bakım,2,460,10,2,0
+L01436,2025-10-17,M0690,Bursa,Instagram,Giyim,Sweatshirt,2,740,10,4,0
+L01437,2025-10-17,M0763,Ankara,Tavsiye,Giyim,Mont,1,2150,10,4,0
+L01438,2025-10-17,M0769,İstanbul,Google,Giyim,Mont,1,2150,30,1,0
+L01439,2025-10-17,M0787,İstanbul,Instagram,Kozmetik,Saç Bakım,2,460,0,1,0
+L01440,2025-10-17,M0803,İzmir,E-posta,Kitap,Çizgi Roman,1,420,10,4,0
+L01441,2025-10-17,M1118,İstanbul,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,10,1,0
+L01442,2025-10-18,M0256,İzmir,E-posta,Kozmetik,Parfüm,3,1380,20,2,0
+L01443,2025-10-18,M0453,İzmir,Google,Kozmetik,Cilt Seti,1,790,20,3,0
+L01444,2025-10-18,M0512,İstanbul,Google,Kozmetik,Saç Bakım,1,460,0,3,0
+L01445,2025-10-18,M0665,İstanbul,E-posta,Kozmetik,Saç Bakım,1,460,30,1,0
+L01446,2025-10-18,M0802,İzmir,Instagram,Giyim,Sneaker,1,1890,30,3,0
+L01447,2025-10-19,M0003,İstanbul,Instagram,Giyim,Sweatshirt,2,740,20,3,0
+L01448,2025-10-19,M0143,İstanbul,Instagram,Kitap,Ajanda,1,310,10,3,0
+L01449,2025-10-19,M0271,İzmir,Instagram,Elektronik,Powerbank,1,890,0,2,0
+L01450,2025-10-19,M0304,İstanbul,E-posta,Giyim,Sweatshirt,2,740,0,1,0
+L01451,2025-10-19,M0305,Antalya,Tavsiye,Elektronik,Kulaklık,1,1290,10,4,0
+L01452,2025-10-19,M0548,Bursa,Google,Kozmetik,Cilt Seti,1,790,0,2,0
+L01453,2025-10-19,M1091,Bursa,E-posta,Giyim,Mont,2,2150,10,2,0
+L01454,2025-10-20,M0093,İstanbul,Instagram,Giyim,Sweatshirt,1,740,0,3,0
+L01455,2025-10-20,M0160,İzmir,Google,Ev & Yaşam,Masa Lambası,1,620,10,2,0
+L01456,2025-10-20,M0698,Bursa,Instagram,Giyim,Sneaker,1,1890,0,3,0
+L01457,2025-10-20,M0731,İzmir,Instagram,Ev & Yaşam,Masa Lambası,1,620,10,4,0
+L01458,2025-10-20,M1041,İstanbul,Tavsiye,Elektronik,Kulaklık,1,1290,30,2,0
+L01459,2025-10-20,M1104,Antalya,Google,Elektronik,Kulaklık,1,1290,0,3,0
+L01460,2025-10-21,M0214,İstanbul,Google,Ev & Yaşam,Kahve Seti,2,1120,20,4,0
+L01461,2025-10-21,M0310,Ankara,Google,Kitap,Ajanda,1,310,0,1,0
+L01462,2025-10-21,M0715,İstanbul,E-posta,Giyim,Sneaker,1,1890,20,2,0
+L01463,2025-10-21,M0881,İzmir,Google,Kozmetik,Cilt Seti,1,790,30,2,0
+L01464,2025-10-21,M1036,İstanbul,Google,Ev & Yaşam,Kahve Seti,1,1120,0,1,0
+L01465,2025-10-21,M1085,İzmir,Instagram,Ev & Yaşam,Kahve Seti,1,1120,30,2,0
+L01466,2025-10-21,M1140,Bursa,E-posta,Kitap,Çizgi Roman,1,420,10,2,0
+L01467,2025-10-22,M0114,İstanbul,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,0,4,0
+L01468,2025-10-22,M0176,Bursa,Instagram,Giyim,Mont,1,2150,0,2,0
+L01469,2025-10-22,M0257,Gaziantep,Google,Kitap,Ajanda,1,310,0,5,0
+L01470,2025-10-22,M0462,İzmir,Instagram,Elektronik,Powerbank,1,890,0,2,0
+L01470,2025-10-22,M0462,İzmir,Instagram,Elektronik,Powerbank,1,890,0,2,0
+L01471,2025-10-22,M0469,İstanbul,Tavsiye,Giyim,Sweatshirt,1,740,30,2,0
+L01472,2025-10-22,M0542,İzmir,Google,Ev & Yaşam,Masa Lambası,1,620,0,1,0
+L01473,2025-10-22,M0679,İstanbul,Google,Ev & Yaşam,Masa Lambası,1,620,10,3,0
+L01474,2025-10-22,M0922,İstanbul,E-posta,Ev & Yaşam,Kahve Seti,2,1120,10,2,0
+L01475,2025-10-23,M0899,Gaziantep,Instagram,Giyim,Sneaker,2,1890,10,7,0
+L01476,2025-10-23,M0925,İzmir,E-posta,Giyim,Sweatshirt,3,740,30,3,0
+L01477,2025-10-23,M1010,Gaziantep,Tavsiye,Ev & Yaşam,Nevresim,3,980,0,5,0
+L01478,2025-10-24,M0034,Ankara,Google,Giyim,Mont,2,2150,30,2,0
+L01479,2025-10-24,M0203,İstanbul,Instagram,Elektronik,Kulaklık,2,1290,20,2,0
+L01480,2025-10-24,M0464,ISTANBUL,E-posta,Ev & Yaşam,Nevresim,1,980,20,1,0
+L01481,2025-10-24,M0770,İstanbul,E-posta,Giyim,Sweatshirt,2,740,0,1,0
+L01482,2025-10-24,M0991,İstanbul,Google,Ev & Yaşam,Kahve Seti,1,1120,10,4,0
+L01483,2025-10-24,M1071,Antalya,Tavsiye,Elektronik,Kulaklık,1,1290,10,3,0
+L01484,2025-10-24,M1086,İstanbul,Tavsiye,Elektronik,Powerbank,3,890,10,2,0
+L01485,2025-10-24,M1097,İstanbul,Google,Kitap,Roman Seti,1,540,10,1,0
+L01486,2025-10-25,M0092,Ankara,Google,Ev & Yaşam,Masa Lambası,1,620,30,3,0
+L01487,2025-10-25,M0140,Bursa,Instagram,Giyim,Sneaker,1,1890,10,3,0
+L01488,2025-10-25,M0372,Istanbul ,Google,Kozmetik,Cilt Seti,1,790,0,2,0
+L01489,2025-10-25,M0450,Ankara,E-posta,Ev & Yaşam,Masa Lambası,1,620,0,2,0
+L01490,2025-10-25,M0735,İstanbul,Google,Kitap,Roman Seti,1,540,30,2,0
+L01491,2025-10-25,M0755,İstanbul,Instagram,Elektronik,Kulaklık,1,1290,30,1,0
+L01492,2025-10-25,M0773,İzmir,Instagram,Giyim,Sneaker,1,1890,20,4,0
+L01493,2025-10-25,M0779,İstanbul,Google,Kitap,Ajanda,1,310,0,4,0
+L01494,2025-10-25,M0947,Bursa,Google,Kozmetik,Cilt Seti,1,790,0,3,0
+L01495,2025-10-25,M1000,,E-posta,Ev & Yaşam,Kahve Seti,2,1120,30,3,0
+L01496,2025-10-25,M1066,Antalya,Tavsiye,Ev & Yaşam,Nevresim,1,980,20,5,0
+L01497,2025-10-25,M1135,İzmir,E-posta,Giyim,Mont,1,2150,30,4,0
+L01498,2025-10-26,M0035,Ankara,Google,Kozmetik,Cilt Seti,1,790,20,3,0
+L01499,2025-10-26,M0120,İzmir,E-posta,Kozmetik,Parfüm,1,1380,10,4,0
+L01500,2025-10-26,M0711,Ankara,Google,Elektronik,Klavye,2,1650,0,2,0
+L01501,2025-10-26,M0789,Bursa,E-posta,Giyim,Sweatshirt,2,740,0,2,0
+L01502,2025-10-26,M0834,Ankara,E-posta,Giyim,Mont,1,2150,20,1,0
+L01503,2025-10-26,M0898,Ankara,E-posta,Elektronik,Powerbank,2,890,20,2,0
+L01504,2025-10-27,M0063,,Tavsiye,Kitap,Ajanda,1,310,10,3,0
+L01505,2025-10-27,M0346,istanbul,E-posta,Elektronik,Kulaklık,1,1290,10,3,0
+L01506,2025-10-27,M0440,İzmir,Google,Giyim,Mont,1,2150,20,4,0
+L01507,2025-10-27,M0507,Ankara,Tavsiye,Giyim,Mont,1,2150,30,3,0
+L01508,2025-10-27,M0611,İzmir,E-posta,Giyim,Sneaker,1,1890,20,3,0
+L01509,2025-10-27,M0613,Antalya,Tavsiye,Elektronik,Kulaklık,1,1290,0,5,0
+L01510,2025-10-27,M0635,Bursa,Tavsiye,Kitap,Roman Seti,1,540,0,2,0
+L01511,2025-10-28,M0112,Ankara,Google,Kozmetik,Parfüm,2,1380,0,3,0
+L01512,2025-10-28,M0165,İstanbul,Instagram,Kozmetik,Saç Bakım,1,460,20,2,0
+L01513,2025-10-28,M0233,Ankara,Instagram,Ev & Yaşam,Nevresim,1,980,20,2,0
+L01514,2025-10-28,M0239,İzmir,Instagram,Kitap,Ajanda,1,310,0,2,0
+L01515,2025-10-28,M0240,İzmir,Tavsiye,Elektronik,Klavye,2,1650,0,2,0
+L01515,2025-10-28,M0240,İzmir,Tavsiye,Elektronik,Klavye,2,1650,0,2,0
+L01516,2025-10-28,M0504,Antalya,Tavsiye,Elektronik,Kulaklık,1,1290,10,3,0
+L01517,2025-10-28,M0509,Antalya,E-posta,Kitap,Ajanda,1,310,20,4,0
+L01518,2025-10-28,M0660,İstanbul,Instagram,Kozmetik,Parfüm,1,1380,30,1,0
+L01519,2025-10-28,M0939,İstanbul,Tavsiye,Kozmetik,Cilt Seti,1,790,0,3,0
+L01520,2025-10-29,M0023,İstanbul,E-posta,Giyim,Sweatshirt,1,740,0,2,0
+L01521,2025-10-29,M0612,,Google,Elektronik,Klavye,2,1650,30,3,0
+L01522,2025-10-29,M0874,Ankara,E-posta,Giyim,Mont,1,2150,30,2,0
+L01523,2025-10-30,M0423,İstanbul,E-posta,Elektronik,Klavye,1,1650,20,3,0
+L01524,2025-10-31,M0654,Ankara,Tavsiye,Ev & Yaşam,Nevresim,1,980,30,2,0
+L01525,2025-10-31,M1013,İstanbul,Tavsiye,Giyim,Sweatshirt,1,740,30,1,0
+L01526,2025-11-01,M0046,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,1,620,30,4,0
+L01527,2025-11-01,M0048,İzmir,Google,Giyim,Sneaker,1,1890,10,3,0
+L01528,2025-11-01,M0081,Bursa,Instagram,Elektronik,Klavye,2,1650,0,5,0
+L01529,2025-11-01,M0175,Ankara,E-posta,Kozmetik,Cilt Seti,1,790,30,3,0
+L01530,2025-11-01,M0314,Ankara,E-posta,Kozmetik,Cilt Seti,1,790,0,5,0
+L01531,2025-11-01,M0465,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,10,3,0
+L01532,2025-11-01,M0545,Ankara,Instagram,Kozmetik,Cilt Seti,1,790,30,4,0
+L01533,2025-11-01,M0579,İstanbul,Instagram,Giyim,Mont,2,2150,30,3,0
+L01534,2025-11-01,M0605,İstanbul,Tavsiye,Giyim,Sweatshirt,1,740,0,2,0
+L01535,2025-11-01,M0811,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,0,3,0
+L01536,2025-11-01,M0836,Ankara,Tavsiye,Giyim,Sneaker,2,1890,30,4,0
+L01537,2025-11-01,M1060,İzmir,E-posta,Kozmetik,Saç Bakım,1,460,20,2,0
+L01538,2025-11-01,M1127,Ankara,Tavsiye,Ev & Yaşam,Masa Lambası,2,620,30,4,0
+L01539,2025-11-02,M0084,Ankara,Google,Kozmetik,Saç Bakım,2,460,0,5,1
+L01540,2025-11-02,M0098,İstanbul,Google,Ev & Yaşam,Masa Lambası,1,620,30,2,0
+L01541,2025-11-02,M0125,Ankara,Google,Giyim,Mont,2,2150,0,2,0
+L01542,2025-11-02,M0316,İstanbul,Google,Giyim,Sneaker,1,1890,0,3,0
+L01543,2025-11-02,M0341,Antalya,Instagram,Elektronik,Kulaklık,1,1290,0,5,0
+L01544,2025-11-02,M0600,Ankara,Instagram,Kitap,Ajanda,1,310,30,1,0
+L01545,2025-11-02,M0603,Bursa,Instagram,Elektronik,Kulaklık,1,1290,30,4,0
+L01546,2025-11-02,M0643,Gaziantep,E-posta,Ev & Yaşam,Kahve Seti,1,1120,20,6,0
+L01547,2025-11-02,M0813,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,1,620,30,3,0
+L01548,2025-11-02,M0862,Ankara,Instagram,Ev & Yaşam,Kahve Seti,1,1120,20,2,0
+L01549,2025-11-02,M0884,İstanbul,Instagram,Elektronik,Klavye,2,1650,30,2,0
+L01550,2025-11-02,M0930,Antalya,Google,Elektronik,Powerbank,1,890,20,4,0
+L01551,2025-11-03,M0274,İstanbul,Tavsiye,Ev & Yaşam,Kahve Seti,2,1120,30,3,0
+L01552,2025-11-03,M0496,İstanbul,Google,Kitap,Roman Seti,1,540,20,4,0
+L01553,2025-11-03,M0522,İstanbul,Google,Kitap,Çizgi Roman,1,420,0,1,0
+L01554,2025-11-03,M0546,İstanbul,Instagram,Elektronik,Kulaklık,1,1290,10,2,0
+L01555,2025-11-03,M0753,Gaziantep,Google,Ev & Yaşam,Kahve Seti,1,1120,30,5,0
+L01556,2025-11-03,M0941,Ankara,Instagram,Kitap,Ajanda,1,310,10,2,0
+L01557,2025-11-03,M1028,Ankara,Instagram,Ev & Yaşam,Kahve Seti,1,1120,0,2,0
+L01558,2025-11-03,M1033,Bursa,Google,Kozmetik,Parfüm,1,1380,10,3,0
+L01559,2025-11-03,M1072,İstanbul,E-posta,Giyim,Mont,2,2150,0,2,0
+L01560,2025-11-03,M1141,İstanbul,E-posta,Elektronik,Klavye,1,1650,10,1,0
+L01561,2025-11-04,M0004,Bursa,Google,Giyim,Sneaker,1,1890,20,3,0
+L01562,2025-11-04,M0072,Ankara,Instagram,Giyim,Mont,2,2150,0,3,0
+L01563,2025-11-04,M0148,Bursa,Instagram,Giyim,Sweatshirt,1,740,0,3,0
+L01564,2025-11-04,M0164,İstanbul,Instagram,Kitap,Roman Seti,1,540,30,4,0
+L01565,2025-11-04,M0247,İstanbul,Instagram,Giyim,Sneaker,1,1890,20,1,0
+L01566,2025-11-04,M0493,Ankara,Tavsiye,Elektronik,Kulaklık,3,1290,10,2,0
+L01567,2025-11-04,M0619,Antalya,Instagram,Giyim,Sneaker,1,1890,20,4,0
+L01568,2025-11-04,M0628,Ankara,Google,Kitap,Roman Seti,2,540,0,4,0
+L01569,2025-11-04,M0785,Gaziantep,Instagram,Giyim,Sneaker,1,1890,30,5,0
+L01570,2025-11-04,M0882,Ankara,Instagram,Giyim,Mont,1,2150,10,4,0
+L01571,2025-11-04,M0893,Gaziantep,Tavsiye,Kozmetik,Saç Bakım,1,460,10,5,1
+L01572,2025-11-04,M1045,Ankara,E-posta,Ev & Yaşam,Kahve Seti,3,1120,30,3,0
+L01573,2025-11-05,M0234,İzmir,E-posta,Ev & Yaşam,Masa Lambası,2,620,0,3,1
+L01574,2025-11-05,M0442,İstanbul,E-posta,Giyim,Sweatshirt,1,740,10,3,0
+L01575,2025-11-05,M0591,Gaziantep,E-posta,Giyim,Sweatshirt,1,740,20,7,0
+L01576,2025-11-05,M0608,Ankara,Tavsiye,Giyim,Sweatshirt,1,740,20,4,0
+L01577,2025-11-05,M0653,İstanbul,Tavsiye,Kozmetik,Saç Bakım,1,460,0,2,0
+L01578,2025-11-05,M0805,İzmir,E-posta,Kozmetik,Parfüm,1,1380,30,4,0
+L01579,2025-11-05,M0848,İstanbul,Google,Elektronik,Klavye,1,1650,10,2,0
+L01580,2025-11-05,M1054,Ankara,Tavsiye,Ev & Yaşam,Masa Lambası,2,620,30,2,0
+L01581,2025-11-05,M1069,Bursa,Instagram,Giyim,Sweatshirt,1,740,30,3,0
+L01582,2025-11-06,M0142,İzmir,Instagram,Kitap,Ajanda,1,310,30,4,1
+L01583,2025-11-06,M0161,İstanbul,Tavsiye,Kozmetik,Parfüm,2,1380,20,3,0
+L01584,2025-11-06,M0231,İstanbul,Instagram,Giyim,Sweatshirt,1,740,0,3,0
+L01585,2025-11-06,M0293,Ankara,Google,Giyim,Mont,1,2150,0,3,0
+L01586,2025-11-06,M0311,Bursa,Tavsiye,Elektronik,Powerbank,1,890,0,3,0
+L01587,2025-11-06,M0325,İstanbul,E-posta,Kitap,Roman Seti,1,540,20,3,0
+L01588,2025-11-06,M0403,İstanbul,Google,Ev & Yaşam,Masa Lambası,1,620,10,3,0
+L01589,2025-11-06,M0461,antalya,Google,Kozmetik,Cilt Seti,1,790,30,4,0
+L01590,2025-11-06,M0489,Ankara,Instagram,Giyim,Sneaker,2,1890,20,5,0
+L01591,2025-11-06,M0558,İstanbul,Instagram,Ev & Yaşam,Kahve Seti,1,1120,30,1,0
+L01592,2025-11-06,M0684,İzmir,E-posta,Giyim,Sweatshirt,3,740,0,2,0
+L01593,2025-11-06,M0705,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,20,2,1
+L01594,2025-11-06,M0724,İstanbul,Instagram,Giyim,Mont,1,2150,20,4,0
+L01595,2025-11-06,M0846,İstanbul,Instagram,Ev & Yaşam,Masa Lambası,3,620,30,4,0
+L01596,2025-11-06,M0894,Ankara,E-posta,Giyim,Mont,1,2150,0,3,0
+L01597,2025-11-06,M1077,Bursa,Google,Elektronik,Kulaklık,2,1290,20,4,0
+L01598,2025-11-06,M1147,Ankara,E-posta,Ev & Yaşam,Masa Lambası,1,620,0,4,0
+L01599,2025-11-07,M0260,İzmir,Instagram,Giyim,Mont,1,2150,0,3,0
+L01600,2025-11-07,M0332,Ankara,Instagram,Kitap,Çizgi Roman,1,420,20,3,0
+L01601,2025-11-07,M0532,Ankara,Instagram,Elektronik,Kulaklık,1,1290,0,2,0
+L01602,2025-11-07,M0550,İstanbul,Google,Kitap,Roman Seti,3,540,30,3,0
+L01603,2025-11-07,M0561,İstanbul,Google,Giyim,Sneaker,1,1890,30,4,1
+L01604,2025-11-07,M0601,Ankara,Instagram,Ev & Yaşam,Nevresim,1,980,20,3,0
+L01605,2025-11-07,M0786,İstanbul,Google,Elektronik,Klavye,2,1650,0,3,0
+L01606,2025-11-07,M0821,İstanbul,Instagram,Ev & Yaşam,Kahve Seti,1,1120,30,3,0
+L01607,2025-11-07,M0853,Ankara,Google,Elektronik,Klavye,1,1650,0,3,0
+L01608,2025-11-07,M0962,Bursa,Instagram,Ev & Yaşam,Nevresim,2,980,20,5,0
+L01609,2025-11-07,M0977,İstanbul,Google,Giyim,Mont,1,2150,0,3,0
+L01610,2025-11-07,M0989,Antalya,E-posta,Kitap,Çizgi Roman,1,420,20,4,0
+L01611,2025-11-07,M1021,İstanbul,Instagram,Kozmetik,Cilt Seti,2,790,20,2,0
+L01612,2025-11-08,M0163,İstanbul,Instagram,Giyim,Sweatshirt,1,740,20,3,0
+L01613,2025-11-08,M0167,Bursa,E-posta,Elektronik,Klavye,1,1650,20,3,0
+L01614,2025-11-08,M0181,İzmir,Instagram,Elektronik,Kulaklık,1,1290,30,2,0
+L01615,2025-11-08,M0323,İzmir,Google,Elektronik,Powerbank,2,890,0,4,0
+L01616,2025-11-08,M0483,İstanbul,Google,Kitap,Ajanda,3,310,20,4,0
+L01617,2025-11-08,M0559,ISTANBUL,E-posta,Ev & Yaşam,Kahve Seti,1,1120,10,2,0
+L01618,2025-11-08,M0849,Istanbul ,Google,Kozmetik,Saç Bakım,2,460,10,1,0
+L01619,2025-11-08,M1132,İstanbul,Instagram,Kozmetik,Parfüm,1,1380,10,1,0
+L01620,2025-11-09,M0040,İstanbul,Instagram,Elektronik,Kulaklık,1,1290,20,2,0
+L01621,2025-11-09,M0102,Ankara,Tavsiye,Elektronik,Klavye,1,1650,20,3,0
+L01622,2025-11-09,M0244,İzmir,E-posta,Elektronik,Klavye,2,1650,0,5,0
+L01623,2025-11-09,M0354,Gaziantep,Tavsiye,Elektronik,Kulaklık,2,1290,30,4,0
+L01624,2025-11-09,M0444,İstanbul,E-posta,Giyim,Mont,1,2150,0,3,0
+L01625,2025-11-09,M0815,İstanbul,Instagram,Kozmetik,Parfüm,1,1380,30,3,0
+L01626,2025-11-10,M0005,İstanbul,Tavsiye,Elektronik,Kulaklık,1,1290,30,4,0
+L01627,2025-11-10,M0209,Bursa,E-posta,Elektronik,Kulaklık,1,1290,20,4,0
+L01628,2025-11-10,M0219,Ankara,Instagram,Giyim,Sneaker,1,1890,30,3,0
+L01629,2025-11-10,M0305,Antalya,Tavsiye,Giyim,Sweatshirt,1,740,30,4,0
+L01630,2025-11-10,M0422,İstanbul,Tavsiye,Kozmetik,Parfüm,2,1380,0,2,0
+L01631,2025-11-10,M0435,Antalya,Google,Giyim,Sweatshirt,1,740,30,6,0
+L01632,2025-11-10,M0651,Antalya,Google,Ev & Yaşam,Kahve Seti,1,112000,0,4,0
+L01633,2025-11-10,M0763,Ankara,Tavsiye,Elektronik,Kulaklık,1,1290,0,5,0
+L01634,2025-11-10,M1065,İstanbul,Instagram,Kozmetik,Saç Bakım,1,460,0,2,0
+L01635,2025-11-10,M1131,İstanbul,E-posta,Ev & Yaşam,Nevresim,1,980,30,4,0
+L01636,2025-11-11,M0117,İstanbul,Google,Kitap,Roman Seti,1,540,30,3,0
+L01637,2025-11-11,M0306,Ankara,Google,Giyim,Sweatshirt,1,740,30,3,0
+L01638,2025-11-11,M0473,Bursa,Instagram,Elektronik,Klavye,3,1650,30,3,0
+L01639,2025-11-11,M0516,Antalya,Tavsiye,Giyim,Mont,1,2150,10,5,0
+L01640,2025-11-11,M0901,İstanbul,E-posta,Giyim,Sneaker,1,1890,30,2,1
+L01641,2025-11-11,M1016,Gaziantep,E-posta,Giyim,Sneaker,3,1890,0,6,1
+L01642,2025-11-12,M0101,Ankara,Instagram,Elektronik,Kulaklık,1,1290,0,3,0
+L01643,2025-11-12,M0364,İzmir,Google,Ev & Yaşam,Nevresim,1,980,0,3,0
+L01644,2025-11-12,M0450,Ankara,E-posta,Ev & Yaşam,Kahve Seti,2,1120,0,3,0
+L01645,2025-11-12,M0994,İstanbul,E-posta,Giyim,Sweatshirt,3,740,0,2,0
+L01646,2025-11-12,M1049,Gaziantep,E-posta,Elektronik,Powerbank,1,890,10,6,1
+L01647,2025-11-13,M0262,İstanbul,Instagram,Kozmetik,Saç Bakım,2,460,0,3,0
+L01647,2025-11-13,M0262,İstanbul,Instagram,Kozmetik,Saç Bakım,2,460,0,3,0
+L01648,2025-11-13,M0275,İzmir,E-posta,Giyim,Mont,2,2150,30,3,0
+L01649,2025-11-13,M0290,İstanbul,Google,Elektronik,Powerbank,1,890,20,3,0
+L01650,2025-11-13,M0487,Ankara,Google,Ev & Yaşam,Kahve Seti,3,1120,30,3,0
+L01651,2025-11-13,M0505,İstanbul,E-posta,Elektronik,Klavye,1,1650,10,1,0
+L01652,2025-11-13,M0624,ISTANBUL,Instagram,Elektronik,Klavye,2,1650,30,4,0
+L01653,2025-11-13,M0840,İzmir,E-posta,Elektronik,Klavye,3,1650,30,5,0
+L01654,2025-11-13,M0909,Antalya,Tavsiye,Elektronik,Klavye,2,1650,10,4,0
+L01655,2025-11-13,M0993,Ankara,Tavsiye,Giyim,Mont,1,2150,20,4,0
+L01656,2025-11-13,M1017,İzmir,Tavsiye,Giyim,Mont,1,2150,10,4,1
+L01657,2025-11-13,M1018,İstanbul,E-posta,Kitap,Ajanda,2,310,30,1,0
+L01658,2025-11-13,M1079,Ankara,Tavsiye,Kozmetik,Parfüm,1,1380,20,2,0
+L01659,2025-11-14,M0200,Ankara,Tavsiye,Elektronik,Kulaklık,1,1290,20,4,0
+L01660,2025-11-14,M0207,İstanbul,Google,Ev & Yaşam,Masa Lambası,1,620,0,3,1
+L01661,2025-11-14,M0235,Antalya,Google,Ev & Yaşam,Masa Lambası,2,620,20,6,0
+L01662,2025-11-14,M0297,İstanbul,Tavsiye,Kozmetik,Parfüm,1,1380,10,2,0
+L01663,2025-11-14,M0345,İzmir,E-posta,Ev & Yaşam,Masa Lambası,1,620,0,4,0
+L01664,2025-11-14,M0463,Ankara,Instagram,Kozmetik,Saç Bakım,3,460,20,4,0
+L01665,2025-11-14,M0551,İstanbul,Instagram,Kozmetik,Saç Bakım,2,460,20,4,0
+L01666,2025-11-14,M0635,Bursa,Tavsiye,Giyim,Mont,2,2150,0,4,0
+L01667,2025-11-14,M0933,İstanbul,Google,Giyim,Sneaker,1,1890,20,4,1
+L01668,2025-11-14,M1061,Bursa,E-posta,Kozmetik,Cilt Seti,2,790,10,3,0
+L01669,2025-11-15,M0043,Ankara,Tavsiye,Kozmetik,Saç Bakım,1,460,30,2,0
+L01670,2025-11-15,M0152,Ankara,E-posta,Kozmetik,Cilt Seti,1,790,20,4,0
+L01671,2025-11-15,M0155,Bursa,Instagram,Giyim,Sneaker,2,1890,30,4,0
+L01672,2025-11-15,M0460,Ankara,Google,Kitap,Çizgi Roman,1,420,0,2,0
+L01673,2025-11-15,M0511,İstanbul,Instagram,Kozmetik,Parfüm,2,1380,0,4,1
+L01674,2025-11-15,M0538,Ankara,Tavsiye,Kozmetik,Parfüm,1,1380,0,3,0
+L01675,2025-11-15,M0627,Antalya,Google,Kozmetik,Parfüm,1,1380,30,3,0
+L01676,2025-11-15,M0739,İstanbul,Instagram,Elektronik,Powerbank,1,89000,0,3,0
+L01677,2025-11-15,M0837,Antalya,Google,Giyim,Sneaker,1,1890,20,5,1
+L01678,2025-11-15,M0881,İzmir,Google,Elektronik,Kulaklık,1,1290,30,2,0
+L01679,2025-11-15,M0937,Antalya,Google,Kitap,Roman Seti,1,540,30,4,0
+L01680,2025-11-15,M0968,Gaziantep,E-posta,Kozmetik,Parfüm,1,1380,10,5,0
+L01681,2025-11-15,M1104,ANTALYA,Google,Kozmetik,Saç Bakım,1,460,10,4,0
+L01682,2025-11-16,M0008,İstanbul,Google,Giyim,Sweatshirt,2,740,30,2,1
+L01683,2025-11-16,M0121,İzmir,Tavsiye,Elektronik,Klavye,2,1650,30,3,0
+L01684,2025-11-16,M0177,ISTANBUL,Tavsiye,Giyim,Mont,1,2150,0,1,0
+L01685,2025-11-16,M0397,İzmir,Tavsiye,Giyim,Sweatshirt,1,740,30,4,0
+L01686,2025-11-16,M0443,İzmir,Instagram,Kozmetik,Parfüm,1,1380,20,5,0
+L01687,2025-11-16,M0575,Antalya,Google,Ev & Yaşam,Kahve Seti,1,1120,0,4,0
+L01688,2025-11-16,M0781,İstanbul,Google,Kozmetik,Cilt Seti,1,79000,30,2,0
+L01689,2025-11-16,M0910,İstanbul,E-posta,Elektronik,Klavye,1,1650,30,2,0
+L01690,2025-11-16,M0924,Ankara,Google,Giyim,Sweatshirt,1,740,20,2,0
+L01691,2025-11-16,M0959,İzmir,Tavsiye,Elektronik,Kulaklık,1,1290,10,3,0
+L01692,2025-11-16,M1023,İzmir,Instagram,Kozmetik,Parfüm,1,1380,10,4,0
+L01693,2025-11-16,M1046,Bursa,Tavsiye,Giyim,Mont,1,2150,30,3,0
+L01694,2025-11-16,M1093,Bursa,Tavsiye,Elektronik,Klavye,1,1650,20,3,0
+L01695,2025-11-17,M0169,Ankara,Instagram,Ev & Yaşam,Masa Lambası,1,620,30,3,0
+L01696,2025-11-17,M0189,İzmir,E-posta,Giyim,Mont,1,2150,0,3,0
+L01697,2025-11-17,M0190,Istanbul ,E-posta,Ev & Yaşam,Kahve Seti,2,1120,30,3,0
+L01698,2025-11-17,M0212,gaziantep,E-posta,Elektronik,Klavye,1,1650,30,7,1
+L01699,2025-11-17,M0313,Bursa,E-posta,Giyim,Mont,1,2150,10,3,0
+L01700,2025-11-17,M0358,Ankara,Google,Giyim,Mont,1,2150,0,2,0
+L01701,2025-11-17,M0457,İstanbul,Google,Kozmetik,Cilt Seti,2,790,10,4,0
+L01702,2025-11-17,M0787,İstanbul,Instagram,Ev & Yaşam,Masa Lambası,1,620,20,1,0
+L01703,2025-11-17,M0833,Gaziantep,Instagram,Giyim,Sweatshirt,2,740,10,5,0
+L01704,2025-11-17,M1137,Gaziantep,Instagram,Elektronik,Powerbank,1,890,30,7,1
+L01705,2025-11-18,M0777,Antalya,E-posta,Giyim,Sweatshirt,1,740,0,5,0
+L01706,2025-11-18,M0850,İstanbul,E-posta,Ev & Yaşam,Kahve Seti,1,1120,0,3,0
+L01707,2025-11-18,M1035,Ankara,Instagram,Giyim,Mont,1,2150,30,3,0
+L01708,2025-11-19,M0079,Ankara,Google,Kitap,Roman Seti,2,540,0,2,0
+L01709,2025-11-19,M0082,İzmir,Instagram,Elektronik,Kulaklık,1,1290,30,4,0
+L01710,2025-11-19,M0096,İstanbul,Instagram,Kozmetik,Saç Bakım,1,460,0,2,0
+L01711,2025-11-19,M0158,Ankara,Google,Giyim,Mont,1,2150,30,3,0
+L01712,2025-11-19,M0269,Ankara,Tavsiye,Elektronik,Kulaklık,1,1290,0,3,0
+L01713,2025-11-19,M0472,İzmir,Instagram,Kitap,Ajanda,1,310,0,3,0
+L01714,2025-11-19,M0630,İstanbul,Tavsiye,Ev & Yaşam,Nevresim,1,980,0,2,0
+L01715,2025-11-19,M0639,İstanbul,Google,Giyim,Mont,1,2150,30,3,0
+L01716,2025-11-19,M0772,İstanbul,Google,Elektronik,Klavye,1,1650,20,2,0
+L01717,2025-11-19,M0822,İstanbul,Instagram,Kozmetik,Cilt Seti,1,790,30,3,0
+L01718,2025-11-19,M0871,ANKARA,Tavsiye,Elektronik,Klavye,1,1650,30,2,0
+L01719,2025-11-19,M1144,İstanbul,Tavsiye,Ev & Yaşam,Nevresim,2,980,30,2,0
+L01720,2025-11-20,M0153,Gaziantep,E-posta,Giyim,Sneaker,1,1890,30,8,0
+L01721,2025-11-20,M0276,İstanbul,Google,Elektronik,Klavye,1,1650,30,3,0
+L01722,2025-11-20,M0277,İzmir,Tavsiye,Elektronik,Powerbank,2,890,10,4,0
+L01723,2025-11-20,M0377,İstanbul,Tavsiye,Ev & Yaşam,Masa Lambası,2,620,20,4,0
+L01724,2025-11-20,M0571,İzmir,Instagram,Kozmetik,Saç Bakım,1,460,10,3,0
+L01725,2025-11-20,M0687,Ankara,E-posta,Elektronik,Powerbank,1,890,20,3,0
+L01726,2025-11-20,M0917,Antalya,Instagram,Giyim,Mont,1,2150,30,6,0
+L01727,2025-11-21,M0127,İstanbul,Instagram,Ev & Yaşam,Masa Lambası,1,620,30,1,0
+L01728,2025-11-21,M0268,Ankara,Google,Giyim,Mont,1,2150,0,4,0
+L01729,2025-11-21,M0331,İzmir,Instagram,Giyim,Mont,1,2150,10,5,0
+L01730,2025-11-21,M0479,Ankara,E-posta,Kozmetik,Cilt Seti,1,790,0,3,0
+L01731,2025-11-21,M0638,Bursa,Instagram,Kitap,Çizgi Roman,1,420,0,3,0
+L01732,2025-11-21,M0717,İzmir,Google,Kitap,Roman Seti,1,540,0,4,0
+L01733,2025-11-21,M0764,İstanbul,E-posta,Giyim,Sneaker,2,1890,0,2,0
+L01734,2025-11-21,M0774,Ankara,Tavsiye,Elektronik,Klavye,1,1650,30,2,0
+L01735,2025-11-21,M0895,Bursa,Instagram,Kozmetik,Parfüm,1,1380,20,4,0
+L01736,2025-11-21,M1098,İstanbul,Google,Elektronik,Klavye,2,1650,0,2,0
+L01737,2025-11-22,M0073,İzmir,Google,Elektronik,Powerbank,1,890,10,2,1
+L01738,2025-11-22,M0078,İstanbul,E-posta,Ev & Yaşam,Kahve Seti,3,1120,20,1,0
+L01739,2025-11-22,M0272,İstanbul,Tavsiye,Kitap,Çizgi Roman,1,420,0,3,0
+L01740,2025-11-22,M0333,Istanbul ,E-posta,Kozmetik,Saç Bakım,1,460,30,3,0
+L01741,2025-11-22,M0427,İstanbul,Instagram,Kozmetik,Cilt Seti,1,790,0,1,0
+L01742,2025-11-22,M0535,Ankara,Instagram,Elektronik,Klavye,1,1650,10,2,0
+L01743,2025-11-22,M0670,Antalya,Tavsiye,Giyim,Sneaker,1,1890,10,5,0
+L01744,2025-11-22,M0949,Ankara,E-posta,Kitap,Roman Seti,2,540,10,4,0
+L01745,2025-11-22,M0954,Ankara,Instagram,Kozmetik,Parfüm,2,1380,0,3,0
+L01746,2025-11-22,M1034,Gaziantep,E-posta,Elektronik,Klavye,2,1650,30,7,0
+L01747,2025-11-22,M1084,İstanbul,E-posta,Kozmetik,Saç Bakım,1,460,30,4,0
+L01748,2025-11-23,M0408,Bursa,Instagram,Ev & Yaşam,Nevresim,1,980,0,5,0
+L01749,2025-11-23,M0429,İstanbul,E-posta,Kozmetik,Parfüm,1,1380,20,2,0
+L01750,2025-11-23,M0633,İstanbul,E-posta,Elektronik,Powerbank,1,890,10,3,0
+L01751,2025-11-23,M0637,İstanbul,Google,Giyim,Sweatshirt,1,740,20,1,0
+L01752,2025-11-23,M0754,Antalya,Instagram,Kozmetik,Saç Bakım,1,460,30,5,0
+L01753,2025-11-23,M0800,Gaziantep,E-posta,Giyim,Sweatshirt,1,740,10,6,0
+L01754,2025-11-23,M0983,İzmir,Google,Giyim,Sweatshirt,1,740,20,3,0
+L01755,2025-11-23,M0988,İzmir,Instagram,Giyim,Sweatshirt,2,740,20,3,0
+L01756,2025-11-23,M1044,Gaziantep,Tavsiye,Elektronik,Kulaklık,1,1290,30,7,0
+L01757,2025-11-23,M1095,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,2,620,20,2,0
+L01758,2025-11-23,M1143,Ankara,Tavsiye,Giyim,Sneaker,1,1890,20,3,0
+L01759,2025-11-24,M0077,İstanbul,Google,Kozmetik,Saç Bakım,1,460,30,3,1
+L01760,2025-11-24,M0168,,Instagram,Kozmetik,Parfüm,2,1380,30,4,0
+L01761,2025-11-24,M0496,ISTANBUL,Google,Kozmetik,Cilt Seti,3,790,20,4,1
+L01762,2025-11-24,M0548,Bursa,Google,Ev & Yaşam,Kahve Seti,2,1120,30,4,0
+L01763,2025-11-24,M0680,İstanbul,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,20,4,0
+L01764,2025-11-24,M0752,Bursa,Instagram,Ev & Yaşam,Kahve Seti,2,1120,0,4,0
+L01765,2025-11-24,M0780,İstanbul,Instagram,Ev & Yaşam,Masa Lambası,2,620,30,3,0
+L01766,2025-11-24,M0820,İstanbul,Google,Kozmetik,Saç Bakım,1,460,20,3,0
+L01767,2025-11-24,M0824,İzmir,Instagram,Kitap,Çizgi Roman,1,420,20,2,0
+L01768,2025-11-24,M0843,Bursa,Tavsiye,Kitap,Roman Seti,1,540,20,4,0
+L01769,2025-11-24,M0931,İstanbul,Instagram,Elektronik,Powerbank,1,890,20,2,0
+L01770,2025-11-24,M1074,Ankara,Instagram,Elektronik,Kulaklık,3,1290,0,2,0
+L01771,2025-11-25,M0053,İzmir,Instagram,Giyim,Mont,3,2150,20,5,0
+L01772,2025-11-25,M0100,Antalya,Google,Elektronik,Klavye,1,1650,10,4,1
+L01773,2025-11-25,M0133,Antalya,Instagram,Ev & Yaşam,Nevresim,1,980,10,4,0
+L01774,2025-11-25,M0182,Gaziantep,Tavsiye,Kitap,Çizgi Roman,2,420,10,5,0
+L01775,2025-11-25,M0211,Antalya,Google,Kitap,Ajanda,2,310,10,3,0
+L01776,2025-11-25,M0610,İstanbul,Google,Kozmetik,Cilt Seti,1,790,10,1,0
+L01777,2025-11-25,M0645,Gaziantep,Instagram,Giyim,Mont,3,2150,30,6,1
+L01778,2025-11-25,M0737,Antalya,Instagram,Ev & Yaşam,Nevresim,1,980,30,4,0
+L01779,2025-11-25,M0854,Ankara,Instagram,Elektronik,Klavye,1,1650,20,5,1
+L01780,2025-11-25,M1054,Ankara,Tavsiye,Ev & Yaşam,Masa Lambası,3,620,30,3,0
+L01781,2025-11-25,M1081,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,3,620,20,3,0
+L01782,2025-11-25,M1147,Ankara,E-posta,Kozmetik,Saç Bakım,1,460,10,4,0
+L01783,2025-11-26,M0041,Ankara,Tavsiye,Kozmetik,Cilt Seti,1,790,30,4,0
+L01783,2025-11-26,M0041,Ankara,Tavsiye,Kozmetik,Cilt Seti,1,790,30,4,0
+L01784,2025-11-26,M0154,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,30,2,0
+L01785,2025-11-26,M0227,Ankara,Tavsiye,Kozmetik,Saç Bakım,1,460,30,3,0
+L01786,2025-11-26,M0380,İzmir,Google,Elektronik,Kulaklık,1,1290,20,3,0
+L01786,2025-11-26,M0380,İzmir,Google,Elektronik,Kulaklık,1,1290,20,3,0
+L01787,2025-11-26,M0568,Antalya,Tavsiye,Giyim,Mont,1,2150,30,3,0
+L01788,2025-11-26,M0598,İzmir,Instagram,Kozmetik,Parfüm,1,1380,20,3,0
+L01789,2025-11-26,M0819,İzmir,Tavsiye,Kozmetik,Parfüm,1,1380,30,3,0
+L01790,2025-11-26,M0975,İzmir,Google,Elektronik,Powerbank,1,890,10,3,0
+L01791,2025-11-26,M0997,Bursa ,E-posta,Kitap,Çizgi Roman,1,420,0,4,0
+L01792,2025-11-27,M0132,İzmir,Instagram,Elektronik,Klavye,1,1650,30,5,0
+L01793,2025-11-27,M0467,Bursa,E-posta,Giyim,Sneaker,1,1890,20,3,0
+L01794,2025-11-27,M0542,İzmir,Google,Ev & Yaşam,Kahve Seti,2,1120,0,3,0
+L01795,2025-11-27,M0562,İzmir,Instagram,Elektronik,Klavye,1,1650,0,5,0
+L01796,2025-11-27,M0801,İstanbul,Instagram,Elektronik,Powerbank,1,890,30,2,0
+L01797,2025-11-27,M0831,Gaziantep,E-posta,Elektronik,Klavye,1,1650,0,6,0
+L01798,2025-11-27,M1059,İzmir,Instagram,Ev & Yaşam,Masa Lambası,2,620,20,4,0
+L01799,2025-11-28,M0362,İstanbul,Instagram,Giyim,Mont,1,2150,10,4,1
+L01800,2025-11-28,M0526,İzmir,Instagram,Giyim,Sneaker,1,1890,30,5,0
+L01801,2025-11-28,M0721,İzmir,Google,Giyim,Sneaker,1,1890,30,3,0
+L01802,2025-11-28,M0860,Gaziantep,Instagram,Giyim,Sneaker,1,1890,10,7,0
+L01803,2025-11-28,M1033,Bursa,Google,Kozmetik,Parfüm,1,1380,0,3,0
+L01804,2025-11-28,M1121,İzmir,Instagram,Elektronik,Kulaklık,1,1290,30,3,0
+L01805,2025-11-28,M1124,İstanbul,E-posta,Elektronik,Powerbank,1,890,10,3,0
+L01806,2025-11-28,M1136,İzmir,Instagram,Kitap,Çizgi Roman,1,420,30,2,0
+L01807,2025-11-29,M0314,Ankara,E-posta,Giyim,Sweatshirt,1,740,10,4,0
+L01808,2025-11-29,M0849,İstanbul,Google,Giyim,Mont,1,2150,20,3,0
+L01809,2025-11-30,M0113,İzmir,Instagram,Elektronik,Powerbank,1,890,30,3,0
+L01810,2025-11-30,M0335,İstanbul,Google,Ev & Yaşam,Kahve Seti,1,1120,0,4,0
+L01810,2025-11-30,M0335,İstanbul,Google,Ev & Yaşam,Kahve Seti,1,1120,0,4,0
+L01811,2025-11-30,M0430,İstanbul,E-posta,Ev & Yaşam,Nevresim,1,980,0,3,0
+L01811,2025-11-30,M0430,İstanbul,E-posta,Ev & Yaşam,Nevresim,1,980,0,3,0
+L01812,2025-11-30,M0520,İstanbul,E-posta,Kozmetik,Saç Bakım,2,460,30,2,0
+L01813,2025-12-01,M0228,İstanbul,Instagram,Kozmetik,Saç Bakım,1,460,0,4,0
+L01814,2025-12-01,M0547,izmir,Tavsiye,Elektronik,Powerbank,1,890,30,3,0
+L01815,2025-12-01,M0654,Ankara,Tavsiye,Kozmetik,Parfüm,1,1380,10,4,0
+L01816,2025-12-02,M0098,İstanbul,Google,Giyim,Sweatshirt,1,740,20,1,0
+L01817,2025-12-02,M0187,İzmir,Instagram,Giyim,Sweatshirt,1,740,30,3,0
+L01818,2025-12-02,M0278,Ankara,Instagram,Elektronik,Klavye,1,1650,10,3,0
+L01819,2025-12-02,M0368,İstanbul,Google,Kitap,Roman Seti,1,540,10,1,0
+L01820,2025-12-02,M0517,Gaziantep,Instagram,Kitap,Çizgi Roman,1,420,30,7,0
+L01821,2025-12-02,M0634,Ankara,Google,Kitap,Çizgi Roman,1,420,10,4,0
+L01822,2025-12-02,M0657,Bursa,Google,Giyim,Sneaker,1,1890,10,3,0
+L01823,2025-12-02,M0686,İstanbul,E-posta,Elektronik,Klavye,1,1650,10,2,0
+L01824,2025-12-02,M0797,İstanbul,Tavsiye,Elektronik,Klavye,2,1650,20,2,0
+L01825,2025-12-02,M0883,Bursa,Instagram,Ev & Yaşam,Nevresim,1,980,0,3,0
+L01826,2025-12-02,M1126,Bursa,Google,Kitap,Çizgi Roman,1,420,30,2,0
+L01827,2025-12-03,M0022,İstanbul,E-posta,Kitap,Çizgi Roman,2,420,30,1,0
+L01828,2025-12-03,M0334,İstanbul,Tavsiye,Elektronik,Powerbank,3,890,20,3,0
+L01829,2025-12-03,M0339,İstanbul,Instagram,Giyim,Sweatshirt,2,740,10,1,1
+L01830,2025-12-03,M0513,Ankara,Tavsiye,Elektronik,Klavye,1,1650,0,2,0
+L01831,2025-12-03,M0527,Ankara,Google,Giyim,Sweatshirt,1,740,30,3,0
+L01832,2025-12-03,M0544,İstanbul,Tavsiye,Giyim,Sweatshirt,1,740,20,4,0
+L01833,2025-12-03,M0726,Ankara,Tavsiye,Elektronik,Klavye,1,1650,10,2,0
+L01834,2025-12-03,M0740,İstanbul,Instagram,Giyim,Sweatshirt,1,740,20,1,0
+L01835,2025-12-03,M0840,İzmir,E-posta,Kozmetik,Saç Bakım,2,460,0,2,0
+L01836,2025-12-03,M0944,İstanbul,Instagram,Giyim,Sneaker,2,1890,0,1,0
+L01837,2025-12-04,M0039,İstanbul,Tavsiye,Kitap,Çizgi Roman,1,420,30,2,0
+L01838,2025-12-04,M0208,İstanbul,Google,Kitap,Roman Seti,1,540,10,2,0
+L01839,2025-12-04,M0219,Ankara,Instagram,Elektronik,Klavye,1,1650,20,1,0
+L01840,2025-12-04,M0361,İstanbul,Tavsiye,Ev & Yaşam,Nevresim,1,980,30,1,0
+L01841,2025-12-04,M0464,İstanbul,E-posta,Elektronik,Klavye,1,1650,0,2,0
+L01842,2025-12-04,M0804,İstanbul,Instagram,Kitap,Roman Seti,1,540,20,3,0
+L01843,2025-12-04,M0817,ISTANBUL,Tavsiye,Elektronik,Kulaklık,1,1290,0,3,0
+L01844,2025-12-04,M0832,Ankara,Instagram,Kozmetik,Saç Bakım,2,460,0,2,0
+L01845,2025-12-04,M0892,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,30,3,0
+L01846,2025-12-04,M0982,Ankara,Google,Giyim,Sweatshirt,1,740,20,1,0
+L01847,2025-12-05,M0140,Bursa,Instagram,Ev & Yaşam,Masa Lambası,2,620,30,2,0
+L01848,2025-12-05,M0191,Antalya,E-posta,Kozmetik,Saç Bakım,2,460,20,5,1
+L01849,2025-12-05,M0398,Ankara,Instagram,Kitap,Roman Seti,2,540,10,1,0
+L01850,2025-12-05,M0454,Ankara,E-posta,Elektronik,Powerbank,2,890,20,2,0
+L01851,2025-12-05,M0503,Ankara,Tavsiye,Elektronik,Kulaklık,2,1290,0,2,0
+L01852,2025-12-05,M0865,İstanbul,E-posta,Kozmetik,Saç Bakım,1,460,0,1,0
+L01853,2025-12-05,M1030,Bursa,Instagram,Giyim,Sneaker,1,1890,20,3,0
+L01854,2025-12-05,M1038,İstanbul,Tavsiye,Kitap,Roman Seti,1,540,0,1,0
+L01855,2025-12-06,M0502,İstanbul,E-posta,Kitap,Çizgi Roman,1,420,30,3,0
+L01855,2025-12-06,M0502,İstanbul,E-posta,Kitap,Çizgi Roman,1,420,30,3,0
+L01856,2025-12-06,M0685,İstanbul,Google,Kitap,Ajanda,1,310,30,2,0
+L01856,2025-12-06,M0685,İstanbul,Google,Kitap,Ajanda,1,310,30,2,0
+L01857,2025-12-06,M0692,IZMIR,Instagram,Giyim,Sweatshirt,2,740,30,3,0
+L01858,2025-12-06,M1103,Bursa,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,30,3,0
+L01859,2025-12-07,M0029,İstanbul,Google,Giyim,Mont,1,2150,30,1,0
+L01860,2025-12-07,M0042,Gaziantep,Google,Giyim,Mont,1,2150,20,5,0
+L01861,2025-12-07,M0447,İstanbul,Instagram,Elektronik,Klavye,1,1650,20,3,0
+L01862,2025-12-07,M0642,,Google,Ev & Yaşam,Masa Lambası,1,620,20,3,0
+L01862,2025-12-07,M0642,,Google,Ev & Yaşam,Masa Lambası,1,620,20,3,0
+L01863,2025-12-07,M0667,İzmir,Instagram,Giyim,Sneaker,2,1890,10,3,0
+L01864,2025-12-07,M0795,Gaziantep,Tavsiye,Giyim,Sweatshirt,1,740,10,6,0
+L01865,2025-12-07,M0847,İzmir,Tavsiye,Elektronik,Klavye,1,1650,30,4,0
+L01866,2025-12-07,M1012,İstanbul,E-posta,Giyim,Sneaker,1,1890,0,2,0
+L01867,2025-12-08,M0244,IZMIR,E-posta,Elektronik,Powerbank,1,890,20,2,0
+L01868,2025-12-08,M0371,IZMIR,Tavsiye,Elektronik,Klavye,1,1650,30,4,0
+L01869,2025-12-08,M0375,Antalya,Instagram,Kozmetik,Cilt Seti,1,790,20,4,0
+L01870,2025-12-08,M0604,İstanbul,Google,Giyim,Sneaker,1,1890,0,2,0
+L01871,2025-12-08,M0715,İstanbul,E-posta,Giyim,Sweatshirt,3,740,20,3,0
+L01872,2025-12-08,M0770,İstanbul,E-posta,Elektronik,Klavye,1,1650,10,2,0
+L01873,2025-12-08,M0899,Gaziantep,Instagram,Kitap,Ajanda,1,310,10,6,0
+L01874,2025-12-08,M0935,İzmir,Instagram,Giyim,Sneaker,2,1890,10,4,0
+L01875,2025-12-08,M0958,İstanbul,Tavsiye,Kozmetik,Parfüm,1,1380,20,1,0
+L01876,2025-12-08,M0990,Ankara,E-posta,Kozmetik,Parfüm,1,1380,20,3,0
+L01877,2025-12-08,M1105,Gaziantep,Tavsiye,Kozmetik,Parfüm,1,1380,30,6,0
+L01878,2025-12-09,M0158,Ankara,Google,Kitap,Ajanda,2,310,10,4,0
+L01879,2025-12-09,M0232,İstanbul,Google,Kitap,Çizgi Roman,2,420,10,1,0
+L01880,2025-12-09,M0246,İzmir,Google,Kozmetik,Parfüm,2,1380,20,1,0
+L01881,2025-12-09,M0433,Bursa,Google,Giyim,Sweatshirt,1,740,0,3,0
+L01882,2025-12-09,M0601,Ankara,Instagram,Giyim,Mont,1,2150,20,3,0
+L01883,2025-12-09,M0767,İstanbul,Instagram,Ev & Yaşam,Nevresim,2,980,30,4,0
+L01884,2025-12-09,M0776,Ankara,Tavsiye,Giyim,Sneaker,2,1890,30,2,0
+L01885,2025-12-09,M0864,Antalya,Instagram,Giyim,Mont,1,2150,10,3,0
+L01886,2025-12-09,M1062,Ankara,Google,Elektronik,Powerbank,1,890,20,3,1
+L01887,2025-12-10,M0057,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,20,3,0
+L01888,2025-12-10,M0069,İstanbul,Instagram,Elektronik,Powerbank,1,890,30,2,0
+L01889,2025-12-10,M0179,Gaziantep,Instagram,Kozmetik,Parfüm,2,1380,10,5,0
+L01890,2025-12-10,M0422,İstanbul,Tavsiye,Giyim,Mont,1,2150,10,1,0
+L01891,2025-12-10,M0727,İzmir,Instagram,Elektronik,Kulaklık,2,1290,20,3,0
+L01892,2025-12-10,M0748,İstanbul,Tavsiye,Kozmetik,Parfüm,1,1380,10,2,0
+L01893,2025-12-10,M0751,İstanbul,E-posta,Kozmetik,Saç Bakım,1,460,30,2,0
+L01894,2025-12-10,M0896,İstanbul,Google,Giyim,Mont,1,2150,10,1,0
+L01895,2025-12-10,M0957,İstanbul,Google,Giyim,Mont,3,2150,10,2,0
+L01896,2025-12-10,M1129,Gaziantep,E-posta,Giyim,Sneaker,3,1890,30,5,0
+L01897,2025-12-11,M0027,Ankara,Tavsiye,Giyim,Sneaker,1,1890,20,2,0
+L01898,2025-12-11,M0123,İzmir,Google,Ev & Yaşam,Masa Lambası,2,620,20,3,0
+L01899,2025-12-11,M0147,Ankara,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,30,3,0
+L01900,2025-12-11,M0348,İstanbul,Tavsiye,Kozmetik,Saç Bakım,2,460,0,1,0
+L01901,2025-12-11,M0490,Antalya,Instagram,Giyim,Sweatshirt,1,740,10,5,0
+L01902,2025-12-11,M0741,Bursa,Google,Giyim,Sweatshirt,1,740,20,3,0
+L01903,2025-12-11,M0844,Ankara,E-posta,Kozmetik,Parfüm,1,138000,20,3,0
+L01904,2025-12-11,M0852,İstanbul,E-posta,Kitap,Roman Seti,2,540,0,2,0
+L01904,2025-12-11,M0852,İstanbul,E-posta,Kitap,Roman Seti,2,540,0,2,0
+L01905,2025-12-11,M1066,Antalya,Tavsiye,Kitap,Ajanda,1,310,10,4,0
+L01906,2025-12-12,M0061,İstanbul,E-posta,Elektronik,Klavye,1,1650,0,1,0
+L01907,2025-12-12,M0063,İstanbul,Tavsiye,Elektronik,Powerbank,1,890,30,2,0
+L01908,2025-12-12,M0157,İstanbul,E-posta,Elektronik,Klavye,1,1650,10,3,0
+L01909,2025-12-12,M0287,Antalya,E-posta,Elektronik,Klavye,3,1650,0,3,0
+L01910,2025-12-12,M0296,İzmir,Tavsiye,Kitap,Roman Seti,1,540,10,2,0
+L01911,2025-12-12,M0475,Bursa,Tavsiye,Giyim,Sweatshirt,2,740,30,3,0
+L01912,2025-12-12,M0578,Ankara,Google,Kitap,Çizgi Roman,1,420,30,3,0
+L01913,2025-12-12,M0632,İstanbul,Tavsiye,Kitap,Roman Seti,1,540,10,1,0
+L01914,2025-12-12,M0856,İstanbul,Tavsiye,Elektronik,Klavye,1,1650,20,2,0
+L01915,2025-12-12,M0879,İstanbul,Google,Kozmetik,Cilt Seti,1,790,10,2,0
+L01916,2025-12-12,M0881,İzmir,Google,Elektronik,Klavye,1,1650,20,4,0
+L01917,2025-12-12,M0962,Bursa,Instagram,Kozmetik,Cilt Seti,1,790,10,3,0
+L01918,2025-12-12,M1049,Gaziantep,E-posta,Giyim,Sneaker,1,1890,10,5,0
+L01919,2025-12-13,M0007,Ankara,Tavsiye,Kozmetik,Parfüm,1,1380,0,2,0
+L01920,2025-12-13,M0068,İstanbul,Tavsiye,Kitap,Çizgi Roman,1,420,30,2,0
+L01921,2025-12-13,M0332,Ankara,Instagram,Kozmetik,Parfüm,1,1380,30,1,0
+L01922,2025-12-13,M0420,İzmir,Instagram,Ev & Yaşam,Masa Lambası,2,620,20,4,0
+L01923,2025-12-13,M0565,Antalya,Instagram,Ev & Yaşam,Masa Lambası,1,620,10,3,0
+L01924,2025-12-13,M0945,İstanbul,Google,Giyim,Sweatshirt,1,740,30,2,0
+L01925,2025-12-14,M0110,İstanbul,Google,Elektronik,Powerbank,1,890,10,2,0
+L01926,2025-12-14,M0167,Bursa,E-posta,Kitap,Ajanda,1,310,20,4,0
+L01927,2025-12-14,M0410,İstanbul,Instagram,Ev & Yaşam,Kahve Seti,1,1120,10,1,0
+L01928,2025-12-14,M0701,Gaziantep,Instagram,Ev & Yaşam,Masa Lambası,1,620,20,5,0
+L01929,2025-12-14,M0834,ankara,E-posta,Ev & Yaşam,Nevresim,1,980,30,3,0
+L01930,2025-12-14,M0942,İstanbul,E-posta,Ev & Yaşam,Masa Lambası,3,620,20,1,0
+L01931,2025-12-14,M0954,Ankara,Instagram,Elektronik,Kulaklık,1,1290,30,3,0
+L01932,2025-12-14,M0967,gaziantep,Instagram,Giyim,Sweatshirt,2,740,10,5,0
+L01933,2025-12-14,M1047,istanbul,Google,Kozmetik,Parfüm,1,1380,10,2,0
+L01934,2025-12-14,M1051,İstanbul,Google,Kitap,Çizgi Roman,1,420,0,1,0
+L01935,2025-12-14,M1142,İstanbul,Google,Ev & Yaşam,Kahve Seti,2,1120,30,1,0
+L01936,2025-12-15,M0071,İstanbul,Google,Kitap,Çizgi Roman,1,420,20,1,0
+L01937,2025-12-15,M0445,Ankara,Instagram,Elektronik,Klavye,1,1650,30,4,0
+L01938,2025-12-15,M0470,İstanbul,Google,Giyim,Sweatshirt,2,740,30,2,0
+L01939,2025-12-15,M0775,İstanbul,Instagram,Giyim,Sweatshirt,1,740,0,2,0
+L01940,2025-12-15,M0798,İstanbul,Instagram,Giyim,Mont,1,2150,0,2,0
+L01941,2025-12-15,M0932,İstanbul,Google,Elektronik,Powerbank,1,890,0,1,0
+L01942,2025-12-15,M1056,İzmir,Google,Ev & Yaşam,Masa Lambası,1,620,30,1,0
+L01943,2025-12-16,M0038,Antalya,Google,Ev & Yaşam,Kahve Seti,1,1120,10,4,0
+L01944,2025-12-16,M0049,İstanbul,E-posta,Elektronik,Powerbank,2,890,20,4,0
+L01945,2025-12-16,M0074,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,20,2,0
+L01946,2025-12-16,M0112,Ankara,Google,Giyim,Mont,1,2150,0,3,0
+L01947,2025-12-16,M0265,Antalya,Instagram,Giyim,Mont,1,2150,10,3,0
+L01948,2025-12-16,M0455,İstanbul,Instagram,Giyim,Mont,2,2150,10,1,0
+L01949,2025-12-16,M0487,Ankara,Google,Giyim,Sweatshirt,2,740,10,3,0
+L01950,2025-12-16,M0495,İzmir,Tavsiye,Elektronik,Powerbank,1,890,20,3,0
+L01951,2025-12-16,M0501,Bursa,Instagram,Giyim,Sweatshirt,2,740,20,4,0
+L01952,2025-12-16,M0557,İzmir,Instagram,Elektronik,Kulaklık,2,1290,0,2,1
+L01953,2025-12-16,M0830,İzmir,Google,Ev & Yaşam,Masa Lambası,1,620,20,3,1
+L01954,2025-12-16,M0850,İstanbul,E-posta,Giyim,Mont,1,2150,10,1,0
+L01955,2025-12-16,M0863,Bursa,Instagram,Elektronik,Powerbank,1,890,30,4,0
+L01956,2025-12-16,M0963,İzmir,Instagram,Elektronik,Kulaklık,1,1290,0,2,0
+L01957,2025-12-16,M1007,İstanbul,Google,Giyim,Sneaker,1,1890,10,2,0
+L01958,2025-12-16,M1150,İstanbul,Instagram,Elektronik,Kulaklık,1,1290,30,1,0
+L01959,2025-12-17,M0002,İzmir,Tavsiye,Elektronik,Klavye,1,1650,10,1,0
+L01960,2025-12-17,M0149,Bursa,Google,Giyim,Sneaker,2,1890,30,4,0
+L01961,2025-12-17,M0382,Ankara,E-posta,Elektronik,Klavye,1,1650,20,3,0
+L01962,2025-12-17,M0753,Gaziantep,Google,Kozmetik,Cilt Seti,1,790,20,5,0
+L01963,2025-12-17,M0788,Antalya,Google,Giyim,Sweatshirt,1,740,0,2,0
+L01964,2025-12-17,M1010,Gaziantep,Tavsiye,Kitap,Ajanda,1,310,10,5,0
+L01965,2025-12-18,M0054,İstanbul,Instagram,Kozmetik,Saç Bakım,1,460,20,3,0
+L01966,2025-12-18,M0476,Antalya,Tavsiye,Elektronik,Kulaklık,1,1290,30,2,0
+L01967,2025-12-18,M0509,Antalya,E-posta,Giyim,Sweatshirt,1,740,10,4,0
+L01968,2025-12-18,M0646,Gaziantep,E-posta,Giyim,Sweatshirt,2,740,30,6,0
+L01969,2025-12-18,M0653,İstanbul,Tavsiye,Elektronik,Kulaklık,1,1290,20,3,0
+L01970,2025-12-19,M0045,İzmir,Instagram,Giyim,Sweatshirt,1,740,30,5,0
+L01971,2025-12-19,M0090,İzmir,Tavsiye,Ev & Yaşam,Masa Lambası,1,620,10,3,0
+L01972,2025-12-19,M0242,İstanbul,Tavsiye,Giyim,Sneaker,1,1890,0,2,0
+L01973,2025-12-19,M0352,İstanbul,E-posta,Kozmetik,Parfüm,2,1380,30,2,0
+L01974,2025-12-19,M0456,Bursa,E-posta,Giyim,Mont,1,2150,20,2,0
+L01975,2025-12-19,M0553,İstanbul,Google,Giyim,Sweatshirt,1,740,0,3,0
+L01976,2025-12-19,M0787,İstanbul,Instagram,Giyim,Sweatshirt,1,740,0,2,0
+L01977,2025-12-19,M0812,İstanbul,Google,Elektronik,Powerbank,1,890,20,2,0
+L01978,2025-12-19,M0947,Bursa,Google,Elektronik,Kulaklık,2,1290,20,2,0
+L01979,2025-12-19,M1043,İzmir,Google,Giyim,Sneaker,2,1890,20,2,0
+L01980,2025-12-19,M1123,İzmir,Tavsiye,Giyim,Sweatshirt,1,740,0,3,0
+L01981,2025-12-19,M1136,İzmir,Instagram,Giyim,Sweatshirt,1,740,0,2,0
+L01982,2025-12-20,M0124,İstanbul,Google,Ev & Yaşam,Nevresim,1,980,10,2,0
+L01983,2025-12-20,M0304,İstanbul,E-posta,Ev & Yaşam,Nevresim,2,980,0,3,1
+L01984,2025-12-20,M0389,İzmir,Instagram,Elektronik,Powerbank,1,890,30,2,0
+L01985,2025-12-20,M0479,Ankara,E-posta,Ev & Yaşam,Nevresim,1,980,10,4,0
+L01986,2025-12-20,M0566,Antalya,E-posta,Kozmetik,Cilt Seti,2,790,0,3,0
+L01987,2025-12-20,M0580,İstanbul,Instagram,Kozmetik,Saç Bakım,1,460,0,3,0
+L01988,2025-12-20,M0665,İstanbul,E-posta,Kozmetik,Parfüm,1,1380,20,2,0
+L01989,2025-12-20,M0874,Ankara,E-posta,Kitap,Çizgi Roman,2,420,20,3,0
+L01989,2025-12-20,M0874,Ankara,E-posta,Kitap,Çizgi Roman,2,420,20,3,0
+L01990,2025-12-20,M1031,Ankara,Google,Kozmetik,Parfüm,1,1380,20,3,0
+L01991,2025-12-20,M1109,İstanbul,Google,Giyim,Sweatshirt,1,740,0,3,0
+L01992,2025-12-21,M0220,İstanbul,E-posta,Elektronik,Kulaklık,2,1290,30,1,0
+L01993,2025-12-21,M0327,Ankara,Tavsiye,Elektronik,Klavye,2,1650,30,3,0
+L01994,2025-12-21,M0368,İstanbul,Google,Kozmetik,Parfüm,1,1380,10,2,0
+L01995,2025-12-21,M0469,İstanbul,Tavsiye,Kozmetik,Parfüm,1,1380,30,2,0
+L01996,2025-12-21,M0525,İzmir,Google,Giyim,Mont,1,2150,10,3,0
+L01997,2025-12-21,M0738,Ankara,Instagram,Giyim,Mont,2,2150,20,2,0
+L01998,2025-12-21,M0853,Ankara,Google,Ev & Yaşam,Masa Lambası,1,620,30,1,0
+L01999,2025-12-22,M0025,Ankara,E-posta,Elektronik,Kulaklık,2,1290,30,2,0
+L02000,2025-12-22,M0094,Ankara,Tavsiye,Ev & Yaşam,Masa Lambası,1,62000,20,3,0
+L02001,2025-12-22,M0234,İzmir,E-posta,Ev & Yaşam,Nevresim,1,980,0,2,0
+L02002,2025-12-22,M0245,İstanbul,Instagram,Elektronik,Kulaklık,3,129000,20,2,0
+L02003,2025-12-22,M0603,Bursa,Instagram,Ev & Yaşam,Nevresim,1,980,10,3,0
+L02004,2025-12-22,M0851,Istanbul ,E-posta,Giyim,Sneaker,1,1890,10,3,0
+L02005,2025-12-22,M1023,İzmir,Instagram,Kitap,Roman Seti,2,540,10,2,0
+L02006,2025-12-22,M1058,Ankara,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,0,3,1
+L02007,2025-12-23,M0170,ANTALYA,E-posta,Giyim,Sweatshirt,1,740,30,5,0
+L02008,2025-12-23,M0177,İstanbul,Tavsiye,Giyim,Sweatshirt,1,740,30,3,0
+L02009,2025-12-23,M0237,İstanbul,Google,Ev & Yaşam,Masa Lambası,3,620,30,1,0
+L02009,2025-12-23,M0237,İstanbul,Google,Ev & Yaşam,Masa Lambası,3,620,30,1,0
+L02010,2025-12-23,M0564,İzmir,Tavsiye,Giyim,Mont,1,2150,10,2,0
+L02011,2025-12-23,M0570,Bursa,Instagram,Kozmetik,Parfüm,1,1380,10,3,0
+L02012,2025-12-23,M0764,İstanbul,E-posta,Ev & Yaşam,Kahve Seti,1,1120,30,1,1
+L02013,2025-12-23,M1039,Bursa,Google,Giyim,Sweatshirt,1,740,20,4,0
+L02014,2025-12-24,M0132,İzmir,Instagram,Kozmetik,Parfüm,1,1380,0,3,0
+L02015,2025-12-24,M0222,Ankara,Google,Giyim,Sweatshirt,3,740,10,4,0
+L02016,2025-12-24,M0285,İzmir,Instagram,Kozmetik,Cilt Seti,1,790,20,2,0
+L02017,2025-12-24,M0407,,Instagram,Elektronik,Kulaklık,1,1290,30,4,0
+L02018,2025-12-24,M1055,Ankara,E-posta,Elektronik,Klavye,3,1650,30,4,0
+L02019,2025-12-25,M0106,Ankara,Google,Ev & Yaşam,Masa Lambası,1,620,30,2,0
+L02020,2025-12-25,M0156,Ankara,Tavsiye,Kozmetik,Parfüm,1,1380,0,3,0
+L02021,2025-12-25,M0206,Antalya,E-posta,Giyim,Sneaker,3,1890,30,4,1
+L02022,2025-12-25,M0217,Ankara,Google,Elektronik,Klavye,1,1650,0,3,0
+L02022,2025-12-25,M0217,Ankara,Google,Elektronik,Klavye,1,1650,0,3,0
+L02023,2025-12-25,M0259,İstanbul,Instagram,Kozmetik,Parfüm,2,1380,20,1,0
+L02024,2025-12-25,M0305,antalya,Tavsiye,Ev & Yaşam,Kahve Seti,1,1120,0,4,0
+L02025,2025-12-25,M0574,Gaziantep,Instagram,Elektronik,Powerbank,1,890,10,7,0
+L02026,2025-12-25,M0702,Ankara,Google,Kozmetik,Saç Bakım,1,460,10,1,0
+L02027,2025-12-26,M0189,İzmir,E-posta,Elektronik,Kulaklık,3,1290,0,3,0
+L02028,2025-12-26,M0325,İstanbul,E-posta,Elektronik,Klavye,1,1650,0,2,0
+L02029,2025-12-26,M0516,Antalya,Tavsiye,Elektronik,Powerbank,1,890,0,5,0
+L02030,2025-12-26,M0551,İstanbul,Instagram,Kozmetik,Parfüm,3,1380,20,2,0
+L02031,2025-12-26,M0758,Bursa,Tavsiye,Elektronik,Klavye,1,1650,20,3,1
+L02032,2025-12-26,M1038,İstanbul,Tavsiye,Ev & Yaşam,Nevresim,1,980,20,2,0
+L02033,2025-12-26,M1147,,E-posta,Giyim,Sneaker,1,1890,20,1,0
+L02034,2025-12-27,M0135,Ankara,Google,Elektronik,Klavye,1,165000,0,3,0
+L02035,2025-12-27,M0186,İstanbul,E-posta,Kozmetik,Saç Bakım,1,460,20,1,0
+L02036,2025-12-27,M0324,İzmir,Tavsiye,Giyim,Sneaker,1,1890,30,3,0
+L02037,2025-12-27,M0560,Antalya,Google,Giyim,Mont,3,2150,10,3,0
+L02038,2025-12-27,M0592,İzmir,Tavsiye,Giyim,Sneaker,2,1890,20,3,0
+L02039,2025-12-27,M0605,İstanbul,Tavsiye,Kitap,Ajanda,1,310,30,3,0
+L02040,2025-12-27,M0901,İstanbul,E-posta,Giyim,Mont,1,2150,0,3,0
+L02041,2025-12-27,M0930,Antalya,Google,Ev & Yaşam,Nevresim,1,980,30,5,0
+L02042,2025-12-27,M1048,İzmir,Google,Ev & Yaşam,Nevresim,1,980,10,4,0
+L02043,2025-12-27,M1084,İstanbul,E-posta,Kozmetik,Parfüm,1,1380,10,1,0
+L02044,2025-12-27,M1144,ISTANBUL,Tavsiye,Kitap,Roman Seti,1,540,30,2,0
+L02045,2025-12-28,M0015,Ankara,Google,Kitap,Ajanda,1,310,0,1,0
+L02046,2025-12-28,M0081,Bursa,Instagram,Giyim,Sweatshirt,1,740,0,3,0
+L02047,2025-12-28,M0096,İstanbul,Instagram,Elektronik,Klavye,1,1650,0,2,0
+L02048,2025-12-28,M0120,İzmir,E-posta,Kozmetik,Parfüm,2,1380,30,2,0
+L02049,2025-12-28,M0269,Ankara,Tavsiye,Ev & Yaşam,Masa Lambası,2,620,20,1,0
+L02050,2025-12-28,M0414,İstanbul,Instagram,Giyim,Mont,2,2150,30,2,0
+L02051,2025-12-28,M0642,İstanbul,Google,Kozmetik,Parfüm,1,1380,20,1,0
+L02052,2025-12-28,M0694,Ankara,Tavsiye,Elektronik,Powerbank,2,890,0,2,0
+L02053,2025-12-28,M0763,Ankara,Tavsiye,Giyim,Mont,1,2150,10,2,1
+L02054,2025-12-28,M0768,İstanbul,Tavsiye,Kozmetik,Cilt Seti,1,790,0,1,0
+L02055,2025-12-29,M0098,İstanbul,Google,Giyim,Sweatshirt,1,740,10,2,0
+L02056,2025-12-29,M0968,Gaziantep,E-posta,Giyim,Mont,1,2150,20,4,0
+L02057,2025-12-29,M0991,İstanbul,Google,Kitap,Roman Seti,3,540,30,3,0
+L02058,2025-12-30,M0542,İzmir,Google,Ev & Yaşam,Masa Lambası,1,620,30,4,0
+L02059,2025-12-30,M0611,İzmir,E-posta,Giyim,Sneaker,2,1890,0,2,0
+L02060,2025-12-30,M0643,Gaziantep,E-posta,Elektronik,Powerbank,1,890,20,5,0
+L02061,2025-12-30,M0659,Bursa,Google,Elektronik,Kulaklık,2,1290,30,3,0
+L02062,2025-12-30,M0755,İstanbul,Instagram,Elektronik,Klavye,1,1650,30,2,0
+L02063,2025-12-30,M0894,Ankara,E-posta,Kozmetik,Saç Bakım,1,460,30,4,0
+L02064,2025-12-30,M0946,Ankara,Tavsiye,Elektronik,Klavye,1,1650,30,4,0
+L02065,2025-12-30,M1035,Ankara,Instagram,Elektronik,Powerbank,1,890,20,4,0
+L02066,2025-12-30,M1036,İstanbul,Google,Giyim,Sneaker,1,1890,10,1,0
+L02067,2025-12-31,M0361,İstanbul,Tavsiye,Giyim,Mont,1,2150,0,1,0
+L02068,2025-12-31,M0468,Ankara,Google,Kitap,Ajanda,1,310,30,3,0
+L02069,2025-12-31,M0504,Antalya,Tavsiye,Giyim,Sneaker,1,1890,30,5,1
+L02070,2025-12-31,M0505,,E-posta,Giyim,Mont,3,2150,30,2,0
+L02071,2025-12-31,M0872,Gaziantep,Google,Ev & Yaşam,Nevresim,1,980,30,5,0
+L02072,2025-12-31,M0895,Bursa,Instagram,Elektronik,Klavye,1,1650,30,3,0
