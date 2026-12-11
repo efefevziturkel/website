@@ -1,37 +1,32 @@
 {
   "schemaVersion": 1,
-  "world": "Obsidian Soundstage Vault",
-  "approvedComp": ".impeccable/mocks/comp_03_obsidian_soundstage_vault.json",
+  "world": "Bonanza 3D WebGL Spatial Studio",
   "singleTheme": true,
   "tokens": {
     "colors": {
-      "bgVault": "#0E0F11",
-      "bgConcrete": "#14161A",
-      "bgPlate": "#17191D",
-      "bgElevated": "#1D2026",
-      "bgInset": "#0A0B0D",
-      "lineSubtle": "#1F2228",
-      "lineHairline": "#2A2D34",
-      "lineStrong": "#3D424D",
-      "inkBone": "#EDEBE4",
-      "inkSecondary": "#A8A69E",
-      "inkMuted": "#8C8F98",
-      "amber": "#F0B429",
-      "amberHover": "#F8C64E",
-      "inkOnAmber": "#0E0F11",
-      "emerald": "#34D399",
-      "danger": "#F87171"
+      "bgHeroBlack": "#111111",
+      "bgLight": "#FAFAF7",
+      "bgLavender": "#E9E9FB",
+      "colorBlue": "#2B3BFF",
+      "colorLime": "#B6F23A",
+      "colorPink": "#F0289B",
+      "colorPinkInk": "#B8146E",
+      "textMain": "#111111",
+      "textMutedLight": "#3A3D54",
+      "textOnDark": "#FAFAF7",
+      "textMutedDark": "#C8CBEB",
+      "textOnBlue": "#FAFAF7",
+      "textMutedBlue": "#E9E9FB"
     },
     "typography": {
-      "display": "Bricolage Grotesque",
-      "body": "Manrope",
+      "display": "Space Grotesk",
+      "body": "DM Sans",
       "mono": "JetBrains Mono"
     },
     "layout": {
-      "railHeight": "64px",
-      "maxWidth": "1320px",
-      "mobileBreakpoint": "768px",
-      "tabletBreakpoint": "1080px"
+      "maxWidth": "1260px",
+      "spatialBreakpoint": "1024px",
+      "mobileBreakpoint": "720px"
     }
   }
 }
