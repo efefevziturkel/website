@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
+import Link from 'next/link';
 import { usePortfolio } from '@/context/PortfolioContext';
 import { SITE_COPY } from '@/data/siteContent';
 import {
@@ -19,7 +20,7 @@ interface BlueFooterProps {
 export function BlueFooter({ isSubpage = false }: BlueFooterProps) {
   const { lang, activeCvUrl } = usePortfolio();
   const copy = SITE_COPY[lang];
-  const cvHref = isSubpage ? `../../${activeCvUrl}` : activeCvUrl;
+  const cvHref = isSubpage ? `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/${activeCvUrl}` : activeCvUrl;
 
   const [istanbulTime, setIstanbulTime] = useState<string>('--:--:--');
 
@@ -59,6 +60,10 @@ export function BlueFooter({ isSubpage = false }: BlueFooterProps) {
             <p className="footer-tagline">{copy.footer.tagline}</p>
 
             <div className="footer-links-row">
+              <Link href="/hakkimda/" className="footer-link-pill">
+                <span>{copy.nav.about}</span>
+              </Link>
+
               <a href={`mailto:${copy.email}`} className="footer-link-pill">
                 <IconMail size={16} />
                 <span>{copy.email}</span>
