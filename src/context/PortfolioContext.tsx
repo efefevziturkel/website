@@ -2,8 +2,8 @@
 
 import React, { createContext, useContext, useState, useEffect, useCallback } from 'react';
 import { translations, CV_PDF_MAP, Language } from '@/data/translations';
+import { SEO_TITLE } from '@/data/seo';
 
-export type Theme = 'dark' | 'light';
 export type ToastType = 'success' | 'warning' | 'info' | 'error';
 
 export interface ToastItem {
@@ -15,11 +15,9 @@ export interface ToastItem {
 
 interface PortfolioContextValue {
   lang: Language;
-  theme: Theme;
   t: (typeof translations)[Language];
   setLanguage: (newLang: Language, notify?: boolean) => void;
   toggleLanguage: () => void;
-  toggleTheme: () => void;
   activeCvUrl: string;
   activeCvDownloadName: string;
   activeProjectId: string | null;
@@ -30,6 +28,17 @@ interface PortfolioContextValue {
   closeCvModal: () => void;
   toasts: ToastItem[];
   showToast: (message: string, type?: ToastType) => void;
+}
+
+const STUDIO_PAGE_TITLES: Record<Language, string> = {
+  tr: SEO_TITLE,
+  en: 'Efe Fevzi Türkel | Data Scientist & Full-Stack Developer',
+};
+
+/** Alt sayfaların (projeler, hakkımda) kendi başlığı var; yalnızca ana sayfanınki değişir. */
+function isHomePage(): boolean {
+  const base = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+  return window.location.pathname.replace(base, '').replace(/\/+$/, '') === '';
 }
 
 const PortfolioContext = createContext<PortfolioContextValue | null>(null);
@@ -76,7 +85,6 @@ export function getSafeTranslation(dict: Record<string, unknown>, key: string): 
 
 export function PortfolioProvider({ children }: { children: React.ReactNode }) {
   const [lang, setLangState] = useState<Language>('tr');
-  const [theme, setThemeState] = useState<Theme>('dark');
   const [activeProjectId, setActiveProjectId] = useState<string | null>(null);
   const [isCvModalOpen, setIsCvModalOpen] = useState<boolean>(false);
   const [toasts, setToasts] = useState<ToastItem[]>([]);
@@ -99,26 +107,13 @@ export function PortfolioProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   useEffect(() => {
-    const storedTheme = safeStorage.get('efe_theme');
-    const initialTheme: Theme = storedTheme === 'light' ? 'light' : 'dark';
-    setThemeState(initialTheme);
-    document.documentElement.setAttribute('data-theme', initialTheme);
-
     const storedLang = safeStorage.get('efe_lang');
     const initialLang: Language = storedLang === 'en' ? 'en' : 'tr';
     setLangState(initialLang);
     document.documentElement.setAttribute('lang', initialLang);
-    document.documentElement.setAttribute('data-fx-lang', initialLang);
-    document.documentElement.classList.add('fx-on');
 
-    const isMobile = window.matchMedia('(max-width: 768px), (pointer: coarse)').matches;
-    if (isMobile) {
-      document.documentElement.classList.add('is-mobile');
-    }
-
-    const dict = translations[initialLang];
-    if (dict?.pageTitle) {
-      document.title = dict.pageTitle;
+    if (isHomePage()) {
+      document.title = STUDIO_PAGE_TITLES[initialLang];
     }
   }, []);
 
@@ -130,9 +125,8 @@ export function PortfolioProvider({ children }: { children: React.ReactNode }) {
       safeStorage.set('efe_lang', newLang);
       if (typeof document !== 'undefined') {
         document.documentElement.setAttribute('lang', newLang);
-        document.documentElement.setAttribute('data-fx-lang', newLang);
-        if (dict?.pageTitle) {
-          document.title = dict.pageTitle;
+        if (isHomePage()) {
+          document.title = STUDIO_PAGE_TITLES[newLang];
         }
       }
       if (notify) {
@@ -145,21 +139,6 @@ export function PortfolioProvider({ children }: { children: React.ReactNode }) {
   const toggleLanguage = useCallback(() => {
     setLanguage(lang === 'tr' ? 'en' : 'tr', true);
   }, [lang, setLanguage]);
-
-  const toggleTheme = useCallback(() => {
-    const newTheme: Theme = theme === 'dark' ? 'light' : 'dark';
-    setThemeState(newTheme);
-    safeStorage.set('efe_theme', newTheme);
-    if (typeof document !== 'undefined') {
-      document.documentElement.setAttribute('data-theme', newTheme);
-    }
-    const dict = translations[lang];
-    const themeToast =
-      newTheme === 'dark'
-        ? dict?.toastThemeDark || 'Karanlık tema etkinleştirildi 🌙'
-        : dict?.toastThemeLight || 'Aydınlık tema etkinleştirildi ☀️';
-    showToast(themeToast, 'info');
-  }, [theme, lang, showToast]);
 
   const openProjectModal = useCallback((id: string) => {
     setActiveProjectId(String(id));
@@ -209,11 +188,9 @@ export function PortfolioProvider({ children }: { children: React.ReactNode }) {
     <PortfolioContext.Provider
       value={{
         lang,
-        theme,
         t: translations[lang],
         setLanguage,
         toggleLanguage,
-        toggleTheme,
         activeCvUrl,
         activeCvDownloadName,
         activeProjectId,
