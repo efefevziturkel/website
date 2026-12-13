@@ -1,11 +1,13 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect } from 'react';
 import {
   isSafeAssetImageUrl,
   isSafeRepoUrl,
   usePortfolio,
 } from '@/context/PortfolioContext';
+import { useOptionalSpatial } from '@/context/SpatialContext';
+import { FAQ_ITEMS } from '@/data/siteContent';
 import { projectModalData } from '@/data/translations';
 import {
   IconArrowUpRight,
@@ -30,8 +32,9 @@ export function ModalsAndFx({ isSubpage = false }: ModalsAndFxProps) {
     closeCvModal,
     toasts,
   } = usePortfolio();
+  const spatial = useOptionalSpatial();
 
-  const cvHref = isSubpage ? `../../${activeCvUrl}` : activeCvUrl;
+  const cvHref = isSubpage ? `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/${activeCvUrl}` : activeCvUrl;
 
   const currentProjectData =
     activeProjectId &&
@@ -41,10 +44,20 @@ export function ModalsAndFx({ isSubpage = false }: ModalsAndFxProps) {
       : null;
 
   const isEn = lang === 'en';
+  const isFaqOpen = Boolean(spatial?.isFaqOpen);
+
+  useEffect(() => {
+    if (!isFaqOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') spatial?.closeFaq();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [isFaqOpen, spatial]);
 
   return (
     <>
-      {/* Preserved CV Quick Summary Modal */}
+      {/* 1. Preserved CV Quick Summary Modal */}
       <div
         className={`studio-modal-backdrop ${isCvModalOpen ? 'open' : ''}`}
         id="cv-modal"
@@ -108,7 +121,9 @@ export function ModalsAndFx({ isSubpage = false }: ModalsAndFxProps) {
                   {t.cvEduUniv}
                 </h3>
                 <div style={{ marginBottom: '8px' }}>
-                  <span className="pill-tag pill-blue pill-mono">{t.cvEduDate}</span>
+                  <span className="pill-tag pill-blue pill-mono">
+                    {t.cvEduDate}
+                  </span>
                 </div>
                 <p className="modal-body-text">{t.cvEduText}</p>
               </div>
@@ -118,7 +133,9 @@ export function ModalsAndFx({ isSubpage = false }: ModalsAndFxProps) {
                   {t.cvCertName}
                 </h3>
                 <div style={{ marginBottom: '8px' }}>
-                  <span className="pill-tag pill-lime pill-mono">{t.cvCertDate}</span>
+                  <span className="pill-tag pill-lime pill-mono">
+                    {t.cvCertDate}
+                  </span>
                 </div>
                 <p className="modal-body-text">{t.cvCertText}</p>
               </div>
@@ -205,7 +222,7 @@ export function ModalsAndFx({ isSubpage = false }: ModalsAndFxProps) {
         </div>
       </div>
 
-      {/* Preserved Project Quick Summary Modal */}
+      {/* 2. Preserved Project Quick Summary Modal */}
       <div
         className={`studio-modal-backdrop ${currentProjectData ? 'open' : ''}`}
         id="project-modal"
@@ -263,7 +280,7 @@ export function ModalsAndFx({ isSubpage = false }: ModalsAndFxProps) {
                 <h3 className="modal-section-title">
                   {isEn
                     ? 'Key Features & Analytical Takeaways'
-                    : 'Temel Özellikler & Analitik Çıkarımlar'}
+                    : 'Öne çıkanlar'}
                 </h3>
                 <ul className="modal-feature-list">
                   {currentProjectData.features.map((feat, fIdx) => (
@@ -277,7 +294,7 @@ export function ModalsAndFx({ isSubpage = false }: ModalsAndFxProps) {
                 <h3 className="modal-section-title">
                   {isEn
                     ? 'Tech Stack & Methodologies'
-                    : 'Kullanılan Teknolojiler & Beceriler'}
+                    : 'Kullandığım araçlar'}
                 </h3>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '7px' }}>
                   {currentProjectData.tech.map((techItem, tIdx) => (
@@ -310,7 +327,56 @@ export function ModalsAndFx({ isSubpage = false }: ModalsAndFxProps) {
         </div>
       </div>
 
-      {/* Toast Notification Stack */}
+      {/* 3. FAQ Modal (Accessible from Finale Portal SSS button) */}
+      <div
+        className={`studio-modal-backdrop ${isFaqOpen ? 'open' : ''}`}
+        id="faq-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-hidden={!isFaqOpen}
+        aria-labelledby="faq-modal-title"
+        onClick={(e) => {
+          if (e.target === e.currentTarget) spatial?.closeFaq();
+        }}
+      >
+        <div className="studio-modal-card">
+          <div className="studio-modal-scroll">
+            <div className="modal-top-bar">
+              <h2 id="faq-modal-title" className="modal-title">
+                {isEn ? 'Frequently Asked Questions' : 'Merak edilenler'}
+              </h2>
+              <button
+                type="button"
+                className="modal-close-btn"
+                aria-label={isEn ? 'Close' : 'Kapat'}
+                onClick={() => spatial?.closeFaq()}
+              >
+                <IconClose size={17} />
+              </button>
+            </div>
+
+            <div style={{ display: 'grid', gap: '14px' }}>
+              {FAQ_ITEMS.map((f) => (
+                <div key={f.question.tr} className="modal-cv-box">
+                  <h3
+                    style={{
+                      fontFamily: 'var(--font-display)',
+                      fontSize: '1.05rem',
+                      fontWeight: 800,
+                      marginBottom: '6px',
+                    }}
+                  >
+                    {f.question[lang]}
+                  </h3>
+                  <p className="modal-body-text">{f.answer[lang]}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* 4. Toast Notification Stack */}
       <div className="studio-toast-stack" id="toast-container" aria-live="polite">
         {toasts.map((item) => (
           <div
