@@ -36,9 +36,9 @@ export const PROJECT_CASE_STUDIES: readonly ProjectCaseStudy[] = [
     slug: 'kredi-risk-analitigi',
     id: '1',
     datePublished: '2026-09-15',
-    seoTitle: 'Kredi Risk Analitiği & Portföy Performans Paneli | Efe Fevzi Türkel',
+    seoTitle: 'Kredi Risk Analizi: SQL ve Excel Projesi | Efe Fevzi Türkel',
     seoDescription:
-      'SQL (INNER JOIN, CASE WHEN), Python ve Excel Pivot & Slicers kullanılarak geliştirilen 3 kademeli gecikme/NPL segmentasyonu ve Yönetici Kredi Risk Dashboard vaka analizi.',
+      'Hangi kredi sorunlu hale geliyor? SQL ile gecikme ve NPL segmentasyonu, Excel ile yönetici paneli: adım adım kredi risk analizi projesi ve kodu.',
     seoKeywords: [
       'Efe Fevzi Türkel',
       'kredi risk analitiği',
@@ -55,58 +55,58 @@ export const PROJECT_CASE_STUDIES: readonly ProjectCaseStudy[] = [
     category: 'Finansal Risk Analitiği • SQL & Excel',
     title: 'Kredi Risk Analitiği & Portföy Performans Paneli',
     subtitle:
-      'İlişkisel veritabanı modelleme, SQL ile 3 kademeli temerrüt (NPL) sınıflandırması ve dinamik Yönetici Risk Dashboard mimarisi.',
+      'Hangi kredi sorunlu hale geliyor? Üç tabloyu SQL ile birleştirip yanıtı tek bir yönetici paneline sığdırdım.',
     problemStatement:
-      'Bankacılık ve tüketici finansmanı portföylerinde müşteri demografisi, kredi sözleşmeleri ve taksit ödeme kayıtları farklı tablolarda dağınık halde bulunur. Gecikme gün sayılarını (Days Past Due - DPD) tek merkezde birleştirip erken uyarı (Yakın İzleme) ve batık/temerrüt (NPL) riskini meslek grubu, şehir ve kredi türüne göre izlemek kredi zarar karşılıklarını düşürmek için kritiktir.',
+      'Bir müşteri taksidini geciktirdiğinde banka bunu ne kadar erken fark ederse o kadar az kaybeder. Ama bilgi dağınıktır: müşteri bir tabloda, kredi başka bir tabloda, ödemeler üçüncüsündedir. Ben bu parçaları birleştirip gecikme gününü (DPD, Days Past Due) tek yerden izlemek ve riskin hangi şehirde, meslekte ve kredi türünde toplandığını görmek istedim.',
     architectureSummary:
-      'Ham ilişkisel veritabanı tabloları (musteriler, krediler, taksitler) PostgreSQL/MySQL uyumlu SQL sorgularıyla birleştirilip temizlendi. İş mantığı kuralları SQL katmanında CASE WHEN bloklarıyla uygulandıktan sonra oluşturulan analitik veri modeli, Excel üzerinde çoklu Pivot Tablo ve senkronize Dilimleyiciler (Slicers) ile etkileşimli bir karar destek paneline dönüştürüldü.',
+      'Önce tabloları SQL ile birleştirip temizledim. Risk kuralını Excel formülüne değil, CASE WHEN ile doğrudan SQL’e yazdım: kural tek yerde durunca herkes aynı sayıyı görüyor. Son katmanda pivot tablolar ve ortak dilimleyicilerle filtrelenebilir bir panel var.',
     highlights: [
       {
         label: 'Risk Segmentasyonu',
         value: '3 Kademe',
-        detail: '0-30 Gün Normal · 31-90 Gün Yakın İzleme · 90+ Gün NPL/Batık',
+        detail: '0-30 gün normal · 31-90 gün yakın izleme · 90+ gün takipteki kredi (NPL)',
       },
       {
         label: 'Veri Mimarisi',
         value: '3 Tablo JOIN',
-        detail: 'Müşteriler, Krediler ve Taksitler arası ilişkisel veri bütünlüğü',
+        detail: 'Müşteri, kredi ve taksit kayıtları tek modelde',
       },
       {
         label: 'Karar Destek',
         value: 'Dinamik KPI',
-        detail: 'Şehir & kredi türü dilimleyicileriyle tek tıkla portföy filtreleme',
+        detail: 'Şehre ve kredi türüne göre tek tıkla filtre',
       },
     ],
     methodologySteps: [
       {
         step: '01',
-        title: 'İlişkisel Veri Modellemesi & JOIN Mimarisi',
+        title: 'Tabloları birleştirdim',
         description:
-          'musteriler, krediler ve taksitler tabloları birincil/yabancı anahtarlar üzerinden INNER JOIN ile birleştirilerek eksik ve mükerrer kayıt kontrolleri yapıldı.',
+          'Müşteri, kredi ve taksit tablolarını anahtarları üzerinden INNER JOIN ile bağladım; eksik ve mükerrer kayıtları ayıkladım. JOIN yanlışsa sonrasındaki her sayı yanlıştır.',
       },
       {
         step: '02',
-        title: 'CASE WHEN ile Kredi Riski & NPL Sınıflandırması',
+        title: 'Riski üç gruba ayırdım',
         description:
-          'Bankacılık risk standartlarına uygun olarak 0-30 gün gecikme "Normal", 31-90 gün "Riskli / Yakın İzleme" ve 90+ gün "Batık / Temerrüt (NPL)" olarak etiketlendi.',
+          'Bankacılıkta 90 gün kritik eşiktir: geçen kredi takipteki alacak (NPL) sayılır. Bu yüzden 0-30 günü normal, 31-90 günü yakın izleme, 90 gün üstünü NPL olarak etiketledim.',
       },
       {
         step: '03',
-        title: 'Yönetici KPI Kartları & Görsel Dağılım',
+        title: 'Sonucu görselleştirdim',
         description:
-          'Toplam Tahsilat, Brüt Risk ve NPL hacmini gösteren dinamik KPI kartları; 2B Pasta Grafiği (risk ağırlığı) ve Kümelenmiş Sütun Grafiği (meslek grubu tahsilat hacmi) ile desteklendi.',
+          'Tahsilat, brüt risk ve NPL tutarı üstteki kartlarda. Pasta grafik riskin ağırlığını, sütun grafik meslek gruplarına göre tahsilatı gösteriyor.',
       },
       {
         step: '04',
-        title: 'Senkronize Dilimleyiciler & Rapor Bağlantıları',
+        title: 'Paneli etkileşimli yaptım',
         description:
-          'Şehir ve kredi türü dilimleyicileri (Slicers) tüm Pivot tablolara bağlanarak yöneticilerin tek tıkla bölgesel ve ürün bazlı stres analizi yapabilmesi sağlandı.',
+          'Dilimleyicileri (slicer) bütün pivot tablolara bağladım. Bir şehir seçince panelin tamamı o şehre dönüyor.',
       },
     ],
     keyTakeaways: [
-      'Yüksek tahsilat hacmine sahip belirli meslek gruplarında gecikme yoğunlaşması tespit edilerek kredi tahsis aşamasında ek teminat kriteri önerildi.',
-      'SQL katmanında yapılan ön agregasyon ve segmentasyon sayesinde Excel tarafında hızlı, hatasız ve tekrarlanabilir raporlama akışı elde edildi.',
-      'Portföy kalitesini tek ekranda izleyen yapı, manuel rapor hazırlama süresini minimize ederek veri odaklı karar alma sürecini hızlandırdı.',
+      'Çok tahsilat yapılan bazı meslek gruplarında gecikme de yoğunlaşıyordu. Yani “çok ödüyor” ile “zamanında ödüyor” aynı şey değil; bu gruplar için ek teminat kriteri önerdim.',
+      'Hesabı SQL’de yapınca Excel dosyası sadeleşti ve rapor her seferinde aynı sonucu veriyor.',
+      'Öğrendiğim şey: iyi bir panel çok grafik göstermez, bir sonraki soruyu sordurur.',
     ],
     techStack: [
       'SQL (PostgreSQL / MySQL)',
@@ -116,7 +116,7 @@ export const PROJECT_CASE_STUDIES: readonly ProjectCaseStudy[] = [
       'Dinamik Slicers & Rapor Bağlantıları',
       'Kredi Riski & NPL Modellemesi',
     ],
-    sqlSnippetTitle: 'Örnek SQL Risk Segmentasyonu Sorgusu',
+    sqlSnippetTitle: 'Risk gruplarını oluşturan SQL sorgusu',
     sqlSnippet: `SELECT
   c.city,
   l.loan_type,
@@ -137,9 +137,9 @@ ORDER BY total_collection DESC;`,
     slug: 'e-ticaret-satis-analitigi',
     id: '2',
     datePublished: '2026-09-20',
-    seoTitle: 'E-Ticaret Satış & Operasyonel Analitik Paneli | Efe Fevzi Türkel',
+    seoTitle: 'E-Ticaret Satış Analizi: SQL ve Excel Projesi | Efe Fevzi Türkel',
     seoDescription:
-      'İlişkisel SQL veritabanı (Foreign Key, JOIN, Agregasyon) ve Excel çoklu Pivot Dashboard ile e-ticaret ciro, kârlılık, bölgesel dağılım ve iade/fire analizi vaka çalışması.',
+      'Çok satmak neden çok kazanmak değil? SQL veritabanı ve Excel paneliyle e-ticarette ciro, kârlılık ve iade analizi: adım adım veri analizi projesi ve kodu.',
     seoKeywords: [
       'Efe Fevzi Türkel',
       'e-ticaret veri analizi',
@@ -156,58 +156,58 @@ ORDER BY total_collection DESC;`,
     category: 'E-Ticaret Analitiği • SQL & İş Zekası',
     title: 'E-Ticaret Satış & Operasyonel Analitik Paneli',
     subtitle:
-      'İlişkisel veritabanı (FK) mimarisiyle satış, iade/operasyonel fire matrisi ve bölgesel ciro yoğunlaşması karar destek paneli.',
+      'Çok satmak her zaman çok kazanmak değil. İadelerin hangi kategoride kârı erittiğini veriyle aradım.',
     problemStatement:
-      'E-ticaret operasyonlarında yalnızca brüt satış cirosuna bakmak yanıltıcıdır; kategori bazlı iade ve operasyonel kayıp oranları net kârlılığı doğrudan aşındırır. Sipariş, ürün ve müşteri verilerini ilişkisel bir şemada doğrulayarak hangi şehirlerin ve ürün gruplarının gerçek kâr ürettiğini görünür kılmak hedeflendi.',
+      'Ciro güzel görünür ama yanıltabilir: satılan ürün iade gelirse kazanç gider, kargo masrafı kalır. Sipariş, ürün ve müşteri verisini bir araya getirip şu soruya baktım: Hangi şehir ve kategori gerçekten kazandırıyor, hangisi sadece hareketli görünüyor?',
     architectureSummary:
-      'musteriler, urunler ve siparisler tabloları arasında Foreign Key bütünlüğü kurularak SQL ile veri temizleme, sayısal format standardizasyonu ve kârlılık hesaplamaları gerçekleştirildi. Ardından Excel üzerinde çoklu Pivot Tablolar ve Dilimleyicilerle departman ve kategori kırılımında canlı operasyonel kontrol paneli tasarlandı.',
+      'Üç tabloyu Foreign Key ile bağladım; böylece müşterisi veya ürünü olmayan sipariş kaydı oluşamıyor. Temizliği ve kârlılık hesabını SQL’de yaptım, sonucu kategori ve şehre göre filtrelenen bir Excel panelinde topladım.',
     highlights: [
       {
         label: 'İstanbul Ciro Payı',
         value: '%51,6',
-        detail: '32.350 TL toplam cironun 16.700 TL kısmı İstanbul pazarından',
+        detail: '32.350 TL cironun 16.700 TL’si İstanbul’dan',
       },
       {
         label: 'En Stabil Kategori',
         value: '%0 Fire',
-        detail: 'Giyim kategorisi sıfır iade/fire ile en sağlıklı operasyonel grup',
+        detail: 'Giyimde hiç iade veya kayıp görülmedi',
       },
       {
         label: 'Riskli Kategoriler',
         value: '%25 – %28,6',
-        detail: 'Ev Yaşam (%25 iade) ve Elektronik (%28,58 operasyonel kayıp)',
+        detail: 'Ev yaşamda %25 iade, elektronikte %28,58 kayıp',
       },
     ],
     methodologySteps: [
       {
         step: '01',
-        title: 'İlişkisel Veritabanı (ERD & Foreign Key) Tasarımı',
+        title: 'Veritabanını tasarladım',
         description:
-          'musteriler, urunler ve siparisler tabloları normalize edilerek Foreign Key kısıtlarıyla veri tutarlılığı garanti altına alındı.',
+          'Tabloları normalize ettim, yani aynı bilgiyi iki yerde tutmadım. Foreign Key kuralları hatalı kaydı daha girerken engelliyor.',
       },
       {
         step: '02',
-        title: 'Veri Temizleme & Kârlılık Formülasyonu',
+        title: 'Veriyi temizledim',
         description:
-          'Sayısal alanlardaki ondalık/kuruş ayracı tutarsızlıkları giderildi; SQL agregasyonlarıyla brüt satış, iade tutarı ve net marj metrikleri üretildi.',
+          'Ondalık ve kuruş ayracı karışmıştı; tek bir virgül ciroyu yüz kat şişirebilir. Düzelttikten sonra brüt satış, iade tutarı ve net marjı hesapladım.',
       },
       {
         step: '03',
-        title: 'Operasyonel Kayıp & İade Matrisi',
+        title: 'İadeleri ölçtüm',
         description:
-          'Kategori bazlı iptal/iade matrisi kurularak Giyim (%0), Ev Yaşam (%25) ve Elektronik (%28,58) gruplarının kârlılığa etkisi sayısallaştırıldı.',
+          'Her kategorinin iade oranını çıkardım: giyim %0, ev yaşam %25, elektronik %28,58. Aynı ciro, kategorisine göre çok farklı kâr bırakabiliyor.',
       },
       {
         step: '04',
-        title: 'Bölgesel Ciro & Çoklu Pivot Dashboard',
+        title: 'Hepsini tek panele taşıdım',
         description:
-          'İstanbul, İzmir, Ankara, Antalya ve Bursa pazar dağılımı tek panelde toplandı; senkronize dilimleyicilerle anlık kırılım analizi sağlandı.',
+          'İstanbul, İzmir, Ankara, Antalya ve Bursa’yı yan yana koydum. Ortak dilimleyiciler sayesinde her kırılım bir tık uzakta.',
       },
     ],
     keyTakeaways: [
-      'Toplam cironun %51,6\'sını tek başına oluşturan İstanbul pazarı için lojistik ve stok önceliklendirmesi stratejik fırsat olarak belirlendi.',
-      'Elektronik (%28,58) ve Ev Yaşam (%25) kategorilerindeki yüksek iade/fire oranlarına karşı paketleme ve ürün açıklaması iyileştirme aksiyonları önerildi.',
-      'Giyim kategorisinin %0 fire ile en kararlı kâr merkezi olduğu verilerle kanıtlanarak kampanya bütçesinin bu segmente kaydırılması raporlandı.',
+      'Cironun %51,6’sı İstanbul’dan geliyor. Stok önceliği için güçlü bir işaret, ama tek şehre bu kadar bağlı olmak bir risk de.',
+      'Elektronik ve ev yaşamda iade yüksek; ilk adım olarak paketlemeyi ve ürün açıklamalarını iyileştirmeyi önerdim.',
+      'Giyimdeki %0 kayıp etkileyici ama veri seti küçük. Kampanya bütçesini oraya kaydırmadan önce daha fazla siparişle doğrulamak gerekir.',
     ],
     techStack: [
       'SQL (MySQL / PostgreSQL)',
@@ -217,7 +217,7 @@ ORDER BY total_collection DESC;`,
       'Operasyonel Fire & İade Analizi',
       'Bölgesel Ciro Modellemesi',
     ],
-    sqlSnippetTitle: 'Örnek SQL Bölgesel Ciro & İade Analizi Sorgusu',
+    sqlSnippetTitle: 'Şehir ve kategoriye göre iade oranı sorgusu',
     sqlSnippet: `SELECT
   m.sehir,
   u.kategori,
@@ -237,16 +237,16 @@ ORDER BY toplam_ciro DESC;`,
     slug: 'kisisel-portfolyo-platformu',
     id: '3',
     datePublished: '2026-12-04',
-    seoTitle: 'Veri Bilimi & Risk Analitiği Portfolyo Platformu (Next.js) | Efe Fevzi Türkel',
+    seoTitle: 'React ve Next.js ile Portfolyo Sitesi | Efe Fevzi Türkel',
     seoDescription:
-      'Next.js 15 (App Router), React 19, TypeScript ve AI-Assisted Engineering ile geliştirilen çift dilli, SEO uyumlu, etkileşimli veri kanvaslı ve GitHub Actions CI/CD destekli portfolyo platformu vaka analizi.',
+      'React, Next.js ve TypeScript ile iki dilli portfolyo sitesi nasıl yapılır? Mimari, SEO, güvenlik ve GitHub Actions ile yayın: adım adım proje ve kodu.',
     seoKeywords: [
       'Efe Fevzi Türkel',
       'Next.js 15 portfolyo',
       'React 19 TypeScript web sitesi',
       'AI-Assisted Engineering',
       'statik site SEO Next.js',
-      'glassmorphism UI UX tasarım',
+      'Obsidian Soundstage UI UX tasarım',
       'GitHub Actions otomatik yayın',
     ],
     image: 'assets/desk_scene.jpg',
@@ -255,21 +255,21 @@ ORDER BY toplam_ciro DESC;`,
     category: 'Web & AI • Next.js 15 & TypeScript',
     title: 'Veri Bilimi & Risk Analitiği Portfolyo Platformu',
     subtitle:
-      'Next.js 15 (App Router), React 19, TypeScript ve yapay zeka destekli mühendislik iş akışlarıyla uçtan uca geliştirilen canlı web platformu.',
+      'Projelerimi anlatan bu siteyi, web geliştirmeyi öğrenmek için bir projeye dönüştürdüm.',
     problemStatement:
-      'Veri bilimi ve finansal risk projelerini yalnızca statik GitHub depolarında bırakmak yerine; teknik derinliği, çok dilli iletişim becerisini (TR/EN), görsel analitik estetiğini ve modern yazılım mühendisliği standartlarını tek bir hızlı, mobil uyumlu ve Google aramalarında üst sıralara çıkabilen platformda sergilemek hedeflendi.',
+      'GitHub’daki kod tek başına hikayeyi anlatmıyor; çoğu kişi depoyu açıp kapatıyor. Projelerimde neyi neden yaptığımı Türkçe ve İngilizce anlatan, telefonda da rahat okunan ve aramalarda bulunabilen bir yer istedim.',
     architectureSummary:
-      'Saf HTML/CSS/JS olarak başlayan mimari, Next.js 15 App Router, React 19 ve TypeScript yapısına geçirildi. Statik dışa aktarma (output: export) ile GitHub Pages üzerinde sıfır sunucu maliyetiyle çalışan platform; React Context tabanlı çift dil/tema yönetimi, XSS korumalı SafeRichText bileşeni, dinamik SSG vaka analizi sayfaları ve GitHub Actions otomatik CI/CD hattı ile kurgulandı.',
+      'Site düz HTML, CSS ve JavaScript ile başladı, büyüyünce Next.js 15 ve TypeScript’e taşıdım. Statik üretim sayesinde her sayfa hazır HTML olarak GitHub Pages’te duruyor; sunucu masrafı yok. Her güncellemeyi GitHub Actions derleyip yayınlıyor.',
     highlights: [
       {
         label: 'Mimari & Hız',
         value: 'Next.js 15 SSG',
-        detail: 'Önceden derlenmiş statik HTML/CSS/JS, 140 kB altında ilk yükleme',
+        detail: 'Hazır HTML sayfaları, 140 kB altında ilk yükleme',
       },
       {
         label: 'Dil & Erişilebilirlik',
         value: 'TR / EN & WCAG AA',
-        detail: 'Anlık dil değişimi, dinamik CV PDF yönlendirici ve aydınlık/karanlık tema',
+        detail: 'Sayfa yenilenmeden dil değişimi, dile göre CV ve yüksek kontrast',
       },
       {
         label: 'Güvenlik & Otomasyon',
@@ -280,44 +280,44 @@ ORDER BY toplam_ciro DESC;`,
     methodologySteps: [
       {
         step: '01',
-        title: 'Next.js 15 App Router & Modüler Bileşen Mimarisi',
+        title: 'Siteyi parçalara ayırdım',
         description:
-          'Monolitik HTML/JS yapısı; Navbar, HeroScene, CanvasBackground, Skills, ProjectsAndCv ve ModalsAndFx gibi izole TypeScript React bileşenlerine ayrıldı.',
+          'Tek büyük dosyayı bağımsız React bileşenlerine böldüm. Artık bir bölümü değiştirirken diğerini bozma ihtimalim çok daha düşük.',
       },
       {
         step: '02',
-        title: 'AI-Assisted Engineering & UI/UX Optimizasyonu',
+        title: 'Yapay zekayla hızlandım, kendim denetledim',
         description:
-          'Yapay zeka kodlama ajanları ve UI/UX tasarım kurallarıyla aydınlık mod kontrastı (WCAG AA), prefers-reduced-motion desteği ve telefonlarda sıfır taşma/donma sağlayan mobil performans optimizasyonları uygulandı.',
+          'Kodlama ajanlarını taslak ve tekrar eden işler için kullandım. Kontrastı, telefonda taşmayı ve hareketi azaltmak isteyen ziyaretçileri ise ayrıca kontrol ettim.',
       },
       {
         step: '03',
-        title: 'Teknik SEO & Statik Vaka Analizi Sayfaları',
+        title: 'Google’ın anlayacağı hale getirdim',
         description:
-          'generateStaticParams ile her proje için ayrı SEO sayfaları, otomatik sitemap.xml, robots.txt, JSON-LD (Person & TechArticle) ve Google Search Console doğrulaması kuruldu.',
+          'Her projenin kendi adresi var. Site haritası ve JSON-LD etiketleri, arama motoruna sayfanın kimin hangi çalışması olduğunu söylüyor.',
       },
       {
         step: '04',
-        title: 'İstemci Güvenliği & GitHub Actions CI/CD',
+        title: 'Güvenliği ve yayını otomatikleştirdim',
         description:
-          'dangerouslySetInnerHTML yerine güvenli SafeRichText, Formspree için 60 sn rate-limit + CRLF temizliği ve her git push sonrası otomatik derleyip yayınlayan GitHub Actions iş akışı eklendi.',
+          'Dışarıdan kod çalışmasın diye içerik güvenlik kuralı (CSP), spam gelmesin diye form sınırı ekledim. Kodu gönderdiğimde site kendiliğinden derlenip yayına çıkıyor.',
       },
     ],
     keyTakeaways: [
-      'Yapay zeka destekli mühendislik (AI-Assisted Engineering) süreçlerinin doğru mimari yönlendirmeyle ürün geliştirme hızını ve kod kalitesini katlayabildiği canlı bir ürünle kanıtlandı.',
-      'Mobil cihazlarda ağır kanvas katmanları ve backdrop-filter efektleri koşullu olarak hafifletilerek hem estetik hem de akıcı kaydırma deneyimi bir arada sağlandı.',
-      'GitHub Pages + Next.js statik dışa aktarma (SSG) kombinasyonu sayesinde sıfır barındırma maliyetiyle kurumsal düzeyde hız, güvenlik ve SEO elde edildi.',
+      'Yapay zeka hız kazandırıyor ama yön vermiyor. Ne istediğimi netleştirmeyince çıkan sonuç da netleşmiyor.',
+      '3B sahne büyük ekranda etkileyici, telefonda yük olabiliyor. Küçük ekranda sade akışa geçmek daha iyi bir deneyim sunuyor.',
+      'Hızlı ve güvenli bir site için pahalı sunucu şart değil; statik sayfalar çoğu zaman yetiyor.',
     ],
     techStack: [
       'Next.js 15 (App Router)',
       'React 19 & TypeScript',
       'AI-Assisted Engineering',
-      'Modern CSS3 (Glassmorphism & Bento)',
-      'HTML5 Canvas & 3D CSS',
+      'Modern CSS3 (Obsidian Soundstage Vault)',
+      '3B Perspektif Koridor & Figma UI',
       'Technical SEO & JSON-LD',
       'GitHub Actions CI/CD',
     ],
-    sqlSnippetTitle: 'Örnek Next.js Statik Export & GitHub Pages Yapılandırması',
+    sqlSnippetTitle: 'Statik üretimi açan Next.js ayarı',
     sqlSnippet: `/** @type {import('next').NextConfig} */
 const isGithubPages = process.env.GITHUB_PAGES === 'true';
 
