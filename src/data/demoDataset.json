@@ -1,0 +1,1319 @@
+{
+ "report": {
+  "raw": 2107,
+  "duplicate": 35,
+  "city": 67,
+  "missing": 21,
+  "price": 24,
+  "dropped": 0,
+  "clean": 2072
+ },
+ "answers": {
+  "marginFull": 39,
+  "marginDeep": 13,
+  "revenueGrowth": 72,
+  "profitGrowth": 51,
+  "novemberX": 1.6,
+  "bestChannel": "Tavsiye",
+  "bestRepeat": 60.1,
+  "worstChannel": "Instagram",
+  "worstRepeat": 29,
+  "loyalSilent": 73,
+  "lateReturn": 19.3,
+  "fastReturn": 4.5,
+  "returnX": 4.3,
+  "slowCity": "Gaziantep",
+  "slowDays": 5.2,
+  "avgDays": 2.8
+ },
+ "sample": [
+  {
+   "id": "L00521",
+   "date": "2025-05-20",
+   "city": "istanbul",
+   "cityFix": "İstanbul",
+   "product": "Sneaker",
+   "price": 1890,
+   "priceFix": 1890,
+   "issue": "city"
+  },
+  {
+   "id": "L00549",
+   "date": "2025-05-27",
+   "city": "İstanbul",
+   "cityFix": "İstanbul",
+   "product": "Saç Bakım",
+   "price": 46000,
+   "priceFix": 460,
+   "issue": "price"
+  },
+  {
+   "id": "L00550",
+   "date": "2025-05-28",
+   "city": "İstanbul",
+   "cityFix": "İstanbul",
+   "product": "Mont",
+   "price": 2150,
+   "priceFix": 2150,
+   "issue": null
+  },
+  {
+   "id": "L00768",
+   "date": "2025-07-06",
+   "city": "",
+   "cityFix": "Bursa",
+   "product": "Mont",
+   "price": 2150,
+   "priceFix": 2150,
+   "issue": "missing"
+  },
+  {
+   "id": "L00867",
+   "date": "2025-07-23",
+   "city": "Bursa",
+   "cityFix": "Bursa",
+   "product": "Klavye",
+   "price": 1650,
+   "priceFix": 1650,
+   "issue": null
+  },
+  {
+   "id": "L00867",
+   "date": "2025-07-23",
+   "city": "Bursa",
+   "cityFix": "Bursa",
+   "product": "Klavye",
+   "price": 1650,
+   "priceFix": 1650,
+   "issue": "duplicate"
+  },
+  {
+   "id": "L00882",
+   "date": "2025-07-25",
+   "city": "ANTALYA",
+   "cityFix": "Antalya",
+   "product": "Ajanda",
+   "price": 310,
+   "priceFix": 310,
+   "issue": "city"
+  },
+  {
+   "id": "L00883",
+   "date": "2025-07-25",
+   "city": "İstanbul",
+   "cityFix": "İstanbul",
+   "product": "Sneaker",
+   "price": 1890,
+   "priceFix": 1890,
+   "issue": null
+  }
+ ],
+ "slices": {
+  "all": {
+   "kpi": {
+    "revenue": 2767156,
+    "orders": 2072,
+    "basket": 1336,
+    "margin": 30.6,
+    "customers": 1150,
+    "repeat": 43,
+    "silent": 547,
+    "days": 2.8,
+    "returned": 6.5,
+    "onTime": 74
+   },
+   "monthly": [
+    {
+     "revenue": 112158,
+     "profit": 38730,
+     "orders": 78
+    },
+    {
+     "revenue": 118559,
+     "profit": 40006,
+     "orders": 85
+    },
+    {
+     "revenue": 166929,
+     "profit": 58163,
+     "orders": 116
+    },
+    {
+     "revenue": 200681,
+     "profit": 66331,
+     "orders": 139
+    },
+    {
+     "revenue": 187370,
+     "profit": 59507,
+     "orders": 145
+    },
+    {
+     "revenue": 233086,
+     "profit": 74366,
+     "orders": 173
+    },
+    {
+     "revenue": 233022,
+     "profit": 71384,
+     "orders": 171
+    },
+    {
+     "revenue": 271271,
+     "profit": 84756,
+     "orders": 200
+    },
+    {
+     "revenue": 263035,
+     "profit": 79875,
+     "orders": 201
+    },
+    {
+     "revenue": 272770,
+     "profit": 80048,
+     "orders": 217
+    },
+    {
+     "revenue": 373414,
+     "profit": 102141,
+     "orders": 287
+    },
+    {
+     "revenue": 334861,
+     "profit": 90735,
+     "orders": 260
+    }
+   ],
+   "discount": [
+    {
+     "key": 0,
+     "value": 39,
+     "n": 818
+    },
+    {
+     "key": 10,
+     "value": 32.2,
+     "n": 420
+    },
+    {
+     "key": 20,
+     "value": 23.9,
+     "n": 414
+    },
+    {
+     "key": 30,
+     "value": 13,
+     "n": 420
+    }
+   ],
+   "channel": [
+    {
+     "key": "Tavsiye",
+     "value": 60.1,
+     "n": 173
+    },
+    {
+     "key": "E-posta",
+     "value": 54.1,
+     "n": 220
+    },
+    {
+     "key": "Google",
+     "value": 44.6,
+     "n": 336
+    },
+    {
+     "key": "Instagram",
+     "value": 29,
+     "n": 421
+    }
+   ],
+   "recency": [
+    {
+     "key": "0-30",
+     "value": 255,
+     "n": 255
+    },
+    {
+     "key": "31-60",
+     "value": 232,
+     "n": 232
+    },
+    {
+     "key": "61-90",
+     "value": 116,
+     "n": 116
+    },
+    {
+     "key": "90+",
+     "value": 547,
+     "n": 547
+    }
+   ],
+   "returns": [
+    {
+     "key": "1",
+     "value": 5.4,
+     "n": 276
+    },
+    {
+     "key": "2",
+     "value": 4.1,
+     "n": 589
+    },
+    {
+     "key": "3",
+     "value": 4.5,
+     "n": 669
+    },
+    {
+     "key": "4",
+     "value": 8.8,
+     "n": 362
+    },
+    {
+     "key": "5+",
+     "value": 19.3,
+     "n": 176
+    }
+   ],
+   "city": [
+    {
+     "key": "Gaziantep",
+     "value": 5.2,
+     "n": 151
+    },
+    {
+     "key": "Antalya",
+     "value": 3.8,
+     "n": 158
+    },
+    {
+     "key": "Bursa",
+     "value": 3.1,
+     "n": 190
+    },
+    {
+     "key": "İzmir",
+     "value": 2.9,
+     "n": 336
+    },
+    {
+     "key": "Ankara",
+     "value": 2.7,
+     "n": 442
+    },
+    {
+     "key": "İstanbul",
+     "value": 2.1,
+     "n": 795
+    }
+   ]
+  },
+  "Elektronik": {
+   "kpi": {
+    "revenue": 728572,
+    "orders": 479,
+    "basket": 1521,
+    "margin": 31.2,
+    "customers": 402,
+    "repeat": 16.7,
+    "silent": 228,
+    "days": 2.9,
+    "returned": 5.8,
+    "onTime": 73.3
+   },
+   "monthly": [
+    {
+     "revenue": 30487,
+     "profit": 10838,
+     "orders": 20
+    },
+    {
+     "revenue": 26901,
+     "profit": 9445,
+     "orders": 16
+    },
+    {
+     "revenue": 52091,
+     "profit": 18644,
+     "orders": 31
+    },
+    {
+     "revenue": 37182,
+     "profit": 12111,
+     "orders": 27
+    },
+    {
+     "revenue": 52185,
+     "profit": 17764,
+     "orders": 31
+    },
+    {
+     "revenue": 70438,
+     "profit": 23813,
+     "orders": 46
+    },
+    {
+     "revenue": 55293,
+     "profit": 16535,
+     "orders": 39
+    },
+    {
+     "revenue": 65114,
+     "profit": 20663,
+     "orders": 41
+    },
+    {
+     "revenue": 68815,
+     "profit": 22147,
+     "orders": 45
+    },
+    {
+     "revenue": 72389,
+     "profit": 21430,
+     "orders": 51
+    },
+    {
+     "revenue": 102573,
+     "profit": 28128,
+     "orders": 68
+    },
+    {
+     "revenue": 95104,
+     "profit": 26146,
+     "orders": 64
+    }
+   ],
+   "discount": [
+    {
+     "key": 0,
+     "value": 39.5,
+     "n": 190
+    },
+    {
+     "key": 10,
+     "value": 32.4,
+     "n": 98
+    },
+    {
+     "key": 20,
+     "value": 24.2,
+     "n": 96
+    },
+    {
+     "key": 30,
+     "value": 13.5,
+     "n": 95
+    }
+   ],
+   "channel": [
+    {
+     "key": "Tavsiye",
+     "value": 28.2,
+     "n": 85
+    },
+    {
+     "key": "Google",
+     "value": 16.5,
+     "n": 103
+    },
+    {
+     "key": "E-posta",
+     "value": 16.1,
+     "n": 87
+    },
+    {
+     "key": "Instagram",
+     "value": 9.4,
+     "n": 127
+    }
+   ],
+   "recency": [
+    {
+     "key": "0-30",
+     "value": 64,
+     "n": 64
+    },
+    {
+     "key": "31-60",
+     "value": 66,
+     "n": 66
+    },
+    {
+     "key": "61-90",
+     "value": 44,
+     "n": 44
+    },
+    {
+     "key": "90+",
+     "value": 228,
+     "n": 228
+    }
+   ],
+   "returns": [
+    {
+     "key": "1",
+     "value": 1.8,
+     "n": 56
+    },
+    {
+     "key": "2",
+     "value": 4.2,
+     "n": 142
+    },
+    {
+     "key": "3",
+     "value": 3.3,
+     "n": 153
+    },
+    {
+     "key": "4",
+     "value": 7.1,
+     "n": 84
+    },
+    {
+     "key": "5+",
+     "value": 22.7,
+     "n": 44
+    }
+   ],
+   "city": [
+    {
+     "key": "Gaziantep",
+     "value": 5.2,
+     "n": 35
+    },
+    {
+     "key": "Antalya",
+     "value": 3.7,
+     "n": 40
+    },
+    {
+     "key": "Bursa",
+     "value": 3.2,
+     "n": 47
+    },
+    {
+     "key": "İzmir",
+     "value": 3,
+     "n": 86
+    },
+    {
+     "key": "Ankara",
+     "value": 2.7,
+     "n": 106
+    },
+    {
+     "key": "İstanbul",
+     "value": 2.1,
+     "n": 165
+    }
+   ]
+  },
+  "Giyim": {
+   "kpi": {
+    "revenue": 1126862,
+    "orders": 587,
+    "basket": 1920,
+    "margin": 31.5,
+    "customers": 482,
+    "repeat": 18.7,
+    "silent": 278,
+    "days": 2.9,
+    "returned": 9.7,
+    "onTime": 74.8
+   },
+   "monthly": [
+    {
+     "revenue": 46143,
+     "profit": 16593,
+     "orders": 23
+    },
+    {
+     "revenue": 46805,
+     "profit": 15903,
+     "orders": 20
+    },
+    {
+     "revenue": 66150,
+     "profit": 23748,
+     "orders": 32
+    },
+    {
+     "revenue": 96941,
+     "profit": 33447,
+     "orders": 48
+    },
+    {
+     "revenue": 73648,
+     "profit": 23879,
+     "orders": 45
+    },
+    {
+     "revenue": 96499,
+     "profit": 30276,
+     "orders": 47
+    },
+    {
+     "revenue": 97389,
+     "profit": 29608,
+     "orders": 51
+    },
+    {
+     "revenue": 118080,
+     "profit": 37694,
+     "orders": 61
+    },
+    {
+     "revenue": 95954,
+     "profit": 29946,
+     "orders": 45
+    },
+    {
+     "revenue": 104521,
+     "profit": 31841,
+     "orders": 56
+    },
+    {
+     "revenue": 141741,
+     "profit": 41200,
+     "orders": 78
+    },
+    {
+     "revenue": 142991,
+     "profit": 40915,
+     "orders": 81
+    }
+   ],
+   "discount": [
+    {
+     "key": 0,
+     "value": 39.9,
+     "n": 229
+    },
+    {
+     "key": 10,
+     "value": 33.4,
+     "n": 111
+    },
+    {
+     "key": 20,
+     "value": 24.8,
+     "n": 127
+    },
+    {
+     "key": 30,
+     "value": 14.2,
+     "n": 120
+    }
+   ],
+   "channel": [
+    {
+     "key": "E-posta",
+     "value": 30.4,
+     "n": 102
+    },
+    {
+     "key": "Tavsiye",
+     "value": 30.1,
+     "n": 83
+    },
+    {
+     "key": "Google",
+     "value": 17.3,
+     "n": 139
+    },
+    {
+     "key": "Instagram",
+     "value": 6.3,
+     "n": 158
+    }
+   ],
+   "recency": [
+    {
+     "key": "0-30",
+     "value": 80,
+     "n": 80
+    },
+    {
+     "key": "31-60",
+     "value": 76,
+     "n": 76
+    },
+    {
+     "key": "61-90",
+     "value": 48,
+     "n": 48
+    },
+    {
+     "key": "90+",
+     "value": 278,
+     "n": 278
+    }
+   ],
+   "returns": [
+    {
+     "key": "1",
+     "value": 8.2,
+     "n": 73
+    },
+    {
+     "key": "2",
+     "value": 6.7,
+     "n": 163
+    },
+    {
+     "key": "3",
+     "value": 6.4,
+     "n": 203
+    },
+    {
+     "key": "4",
+     "value": 17.6,
+     "n": 91
+    },
+    {
+     "key": "5+",
+     "value": 19.3,
+     "n": 57
+    }
+   ],
+   "city": [
+    {
+     "key": "Gaziantep",
+     "value": 5.4,
+     "n": 48
+    },
+    {
+     "key": "Antalya",
+     "value": 3.7,
+     "n": 47
+    },
+    {
+     "key": "Bursa",
+     "value": 3.1,
+     "n": 62
+    },
+    {
+     "key": "İzmir",
+     "value": 3,
+     "n": 89
+    },
+    {
+     "key": "Ankara",
+     "value": 2.8,
+     "n": 127
+    },
+    {
+     "key": "İstanbul",
+     "value": 2.1,
+     "n": 214
+    }
+   ]
+  },
+  "Ev & Yaşam": {
+   "kpi": {
+    "revenue": 402790,
+    "orders": 378,
+    "basket": 1066,
+    "margin": 29.9,
+    "customers": 323,
+    "repeat": 13.9,
+    "silent": 192,
+    "days": 2.9,
+    "returned": 4.5,
+    "onTime": 72
+   },
+   "monthly": [
+    {
+     "revenue": 12330,
+     "profit": 3900,
+     "orders": 10
+    },
+    {
+     "revenue": 25760,
+     "profit": 8586,
+     "orders": 21
+    },
+    {
+     "revenue": 26286,
+     "profit": 8786,
+     "orders": 22
+    },
+    {
+     "revenue": 28654,
+     "profit": 9648,
+     "orders": 22
+    },
+    {
+     "revenue": 29786,
+     "profit": 8712,
+     "orders": 30
+    },
+    {
+     "revenue": 20196,
+     "profit": 6164,
+     "orders": 23
+    },
+    {
+     "revenue": 41956,
+     "profit": 14337,
+     "orders": 36
+    },
+    {
+     "revenue": 38290,
+     "profit": 12758,
+     "orders": 34
+    },
+    {
+     "revenue": 43820,
+     "profit": 13084,
+     "orders": 39
+    },
+    {
+     "revenue": 41182,
+     "profit": 11740,
+     "orders": 45
+    },
+    {
+     "revenue": 60282,
+     "profit": 14932,
+     "orders": 56
+    },
+    {
+     "revenue": 34248,
+     "profit": 7739,
+     "orders": 40
+    }
+   ],
+   "discount": [
+    {
+     "key": 0,
+     "value": 38.4,
+     "n": 154
+    },
+    {
+     "key": 10,
+     "value": 31.1,
+     "n": 71
+    },
+    {
+     "key": 20,
+     "value": 22.9,
+     "n": 74
+    },
+    {
+     "key": 30,
+     "value": 11.8,
+     "n": 79
+    }
+   ],
+   "channel": [
+    {
+     "key": "Tavsiye",
+     "value": 20.8,
+     "n": 53
+    },
+    {
+     "key": "Google",
+     "value": 17.6,
+     "n": 102
+    },
+    {
+     "key": "E-posta",
+     "value": 17.6,
+     "n": 74
+    },
+    {
+     "key": "Instagram",
+     "value": 3.2,
+     "n": 94
+    }
+   ],
+   "recency": [
+    {
+     "key": "0-30",
+     "value": 40,
+     "n": 40
+    },
+    {
+     "key": "31-60",
+     "value": 53,
+     "n": 53
+    },
+    {
+     "key": "61-90",
+     "value": 38,
+     "n": 38
+    },
+    {
+     "key": "90+",
+     "value": 192,
+     "n": 192
+    }
+   ],
+   "returns": [
+    {
+     "key": "1",
+     "value": 7.8,
+     "n": 51
+    },
+    {
+     "key": "2",
+     "value": 2,
+     "n": 101
+    },
+    {
+     "key": "3",
+     "value": 5,
+     "n": 120
+    },
+    {
+     "key": "4",
+     "value": 2.6,
+     "n": 77
+    },
+    {
+     "key": "5+",
+     "value": 10.3,
+     "n": 29
+    }
+   ],
+   "city": [
+    {
+     "key": "Gaziantep",
+     "value": 5.3,
+     "n": 22
+    },
+    {
+     "key": "Antalya",
+     "value": 3.8,
+     "n": 37
+    },
+    {
+     "key": "Bursa",
+     "value": 3.2,
+     "n": 24
+    },
+    {
+     "key": "İzmir",
+     "value": 3,
+     "n": 56
+    },
+    {
+     "key": "Ankara",
+     "value": 2.7,
+     "n": 75
+    },
+    {
+     "key": "İstanbul",
+     "value": 2.3,
+     "n": 164
+    }
+   ]
+  },
+  "Kozmetik": {
+   "kpi": {
+    "revenue": 383560,
+    "orders": 378,
+    "basket": 1015,
+    "margin": 29.1,
+    "customers": 326,
+    "repeat": 15.3,
+    "silent": 191,
+    "days": 2.7,
+    "returned": 6.1,
+    "onTime": 76.2
+   },
+   "monthly": [
+    {
+     "revenue": 16546,
+     "profit": 5591,
+     "orders": 13
+    },
+    {
+     "revenue": 10730,
+     "profit": 3622,
+     "orders": 13
+    },
+    {
+     "revenue": 12865,
+     "profit": 4066,
+     "orders": 15
+    },
+    {
+     "revenue": 26284,
+     "profit": 8052,
+     "orders": 23
+    },
+    {
+     "revenue": 24559,
+     "profit": 7311,
+     "orders": 24
+    },
+    {
+     "revenue": 35536,
+     "profit": 11445,
+     "orders": 33
+    },
+    {
+     "revenue": 32343,
+     "profit": 9329,
+     "orders": 31
+    },
+    {
+     "revenue": 36491,
+     "profit": 10378,
+     "orders": 38
+    },
+    {
+     "revenue": 42892,
+     "profit": 12058,
+     "orders": 48
+    },
+    {
+     "revenue": 43101,
+     "profit": 12284,
+     "orders": 40
+    },
+    {
+     "revenue": 54665,
+     "profit": 14659,
+     "orders": 57
+    },
+    {
+     "revenue": 47548,
+     "profit": 12871,
+     "orders": 43
+    }
+   ],
+   "discount": [
+    {
+     "key": 0,
+     "value": 37.9,
+     "n": 138
+    },
+    {
+     "key": 10,
+     "value": 31.2,
+     "n": 88
+    },
+    {
+     "key": 20,
+     "value": 23.2,
+     "n": 77
+    },
+    {
+     "key": 30,
+     "value": 11.5,
+     "n": 75
+    }
+   ],
+   "channel": [
+    {
+     "key": "E-posta",
+     "value": 19.7,
+     "n": 76
+    },
+    {
+     "key": "Tavsiye",
+     "value": 19.4,
+     "n": 62
+    },
+    {
+     "key": "Google",
+     "value": 17.9,
+     "n": 84
+    },
+    {
+     "key": "Instagram",
+     "value": 7.7,
+     "n": 104
+    }
+   ],
+   "recency": [
+    {
+     "key": "0-30",
+     "value": 43,
+     "n": 43
+    },
+    {
+     "key": "31-60",
+     "value": 54,
+     "n": 54
+    },
+    {
+     "key": "61-90",
+     "value": 38,
+     "n": 38
+    },
+    {
+     "key": "90+",
+     "value": 191,
+     "n": 191
+    }
+   ],
+   "returns": [
+    {
+     "key": "1",
+     "value": 5.2,
+     "n": 58
+    },
+    {
+     "key": "2",
+     "value": 3.3,
+     "n": 121
+    },
+    {
+     "key": "3",
+     "value": 2.8,
+     "n": 109
+    },
+    {
+     "key": "4",
+     "value": 7.3,
+     "n": 55
+    },
+    {
+     "key": "5+",
+     "value": 25.7,
+     "n": 35
+    }
+   ],
+   "city": [
+    {
+     "key": "Gaziantep",
+     "value": 5.1,
+     "n": 28
+    },
+    {
+     "key": "Antalya",
+     "value": 3.9,
+     "n": 18
+    },
+    {
+     "key": "Bursa",
+     "value": 3.2,
+     "n": 33
+    },
+    {
+     "key": "Ankara",
+     "value": 2.9,
+     "n": 83
+    },
+    {
+     "key": "İzmir",
+     "value": 2.7,
+     "n": 62
+    },
+    {
+     "key": "İstanbul",
+     "value": 2,
+     "n": 154
+    }
+   ]
+  },
+  "Kitap": {
+   "kpi": {
+    "revenue": 125372,
+    "orders": 250,
+    "basket": 501,
+    "margin": 24.9,
+    "customers": 231,
+    "repeat": 6.5,
+    "silent": 148,
+    "days": 2.8,
+    "returned": 4,
+    "onTime": 73.6
+   },
+   "monthly": [
+    {
+     "revenue": 6652,
+     "profit": 1808,
+     "orders": 12
+    },
+    {
+     "revenue": 8363,
+     "profit": 2450,
+     "orders": 15
+    },
+    {
+     "revenue": 9537,
+     "profit": 2919,
+     "orders": 16
+    },
+    {
+     "revenue": 11620,
+     "profit": 3073,
+     "orders": 19
+    },
+    {
+     "revenue": 7192,
+     "profit": 1841,
+     "orders": 15
+    },
+    {
+     "revenue": 10417,
+     "profit": 2668,
+     "orders": 24
+    },
+    {
+     "revenue": 6041,
+     "profit": 1575,
+     "orders": 14
+    },
+    {
+     "revenue": 13296,
+     "profit": 3263,
+     "orders": 26
+    },
+    {
+     "revenue": 11554,
+     "profit": 2640,
+     "orders": 24
+    },
+    {
+     "revenue": 11577,
+     "profit": 2753,
+     "orders": 25
+    },
+    {
+     "revenue": 14153,
+     "profit": 3222,
+     "orders": 28
+    },
+    {
+     "revenue": 14970,
+     "profit": 3064,
+     "orders": 32
+    }
+   ],
+   "discount": [
+    {
+     "key": 0,
+     "value": 33.5,
+     "n": 107
+    },
+    {
+     "key": 10,
+     "value": 26.7,
+     "n": 52
+    },
+    {
+     "key": 20,
+     "value": 18.7,
+     "n": 40
+    },
+    {
+     "key": 30,
+     "value": 6.6,
+     "n": 51
+    }
+   ],
+   "channel": [
+    {
+     "key": "Tavsiye",
+     "value": 12.2,
+     "n": 41
+    },
+    {
+     "key": "E-posta",
+     "value": 9.1,
+     "n": 44
+    },
+    {
+     "key": "Google",
+     "value": 5.4,
+     "n": 74
+    },
+    {
+     "key": "Instagram",
+     "value": 2.8,
+     "n": 72
+    }
+   ],
+   "recency": [
+    {
+     "key": "0-30",
+     "value": 32,
+     "n": 32
+    },
+    {
+     "key": "31-60",
+     "value": 28,
+     "n": 28
+    },
+    {
+     "key": "61-90",
+     "value": 23,
+     "n": 23
+    },
+    {
+     "key": "90+",
+     "value": 148,
+     "n": 148
+    }
+   ],
+   "returns": [
+    {
+     "key": "1",
+     "value": 2.6,
+     "n": 38
+    },
+    {
+     "key": "2",
+     "value": 1.6,
+     "n": 62
+    },
+    {
+     "key": "3",
+     "value": 3.6,
+     "n": 84
+    },
+    {
+     "key": "4",
+     "value": 7.3,
+     "n": 55
+    },
+    {
+     "key": "5+",
+     "value": 9.1,
+     "n": 11
+    }
+   ],
+   "city": [
+    {
+     "key": "Gaziantep",
+     "value": 4.9,
+     "n": 18
+    },
+    {
+     "key": "Antalya",
+     "value": 3.6,
+     "n": 16
+    },
+    {
+     "key": "İzmir",
+     "value": 2.9,
+     "n": 43
+    },
+    {
+     "key": "Bursa",
+     "value": 2.9,
+     "n": 24
+    },
+    {
+     "key": "Ankara",
+     "value": 2.6,
+     "n": 51
+    },
+    {
+     "key": "İstanbul",
+     "value": 2.3,
+     "n": 98
+    }
+   ]
+  }
+ }
+}
