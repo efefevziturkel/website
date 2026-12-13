@@ -196,7 +196,7 @@ export const translations = {
     p3Tag1: "Next.js 15 & React 19",
     p3Tag2: "TypeScript & SEO (SSG)",
     p3Tag3: "AI-Assisted Engineering",
-    p3Tag4: "İnteraktif Kanvas & 3B",
+    p3Tag4: "3B Koridor & Figma Tuvali",
     p3Tag5: "CSP & XSS Güvenliği",
 
     // Experience Section
@@ -263,7 +263,7 @@ export const translations = {
     proj3Badge: "Web & AI / Next.js & TypeScript",
     proj3Featured: "Canlı Ürün",
     proj3Title: "Veri Bilimi & Risk Analitiği Portfolyo Platformu",
-    proj3Desc: "Next.js 15 (App Router), React 19, TypeScript ve yapay zeka destekli mühendislik (AI-Assisted Engineering) ile inşa edilen; çift dilli (TR/EN), karanlık/aydınlık temalı, canlı veri kanvası, 3B çoklu monitör sahnesi, SEO vaka analizi sayfaları ve 21 aşamalı güvenlik testine sahip canlı web platformu.",
+    proj3Desc: "Next.js 15 (App Router), React 19, TypeScript ve yapay zeka destekli mühendislik (AI-Assisted Engineering) ile inşa edilen; çift dilli (TR/EN), 3B mimari koridor derinlik geçişi, etkileşimli Figma bileşen çalışma alanı, kinetik tipografi akışı, katmanlı stüdyo sahneleri ve 21 aşamalı güvenlik testine sahip canlı web platformu.",
 
     // CV Section
     cvTag: "Özgeçmiş Dokümanı",
@@ -280,21 +280,21 @@ export const translations = {
     // CV Modal
     cvHeadline: "Bilgisayar Mühendisliği Lisans Öğrencisi (3. Sınıf) | Veri & Finansal Risk Analitiği Adayı",
     cvSummaryTitle: "Özgeçmiş Özeti",
-    cvSummaryText: "Nişantaşı Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisi. İleri SQL sorgulama, Python (Pandas/NumPy) veri modelleme ve dinamik Excel karar panelleri alanlarında yetkin. Özellikle finansal risk analitiği, temerrüt (NPL) modellemesi, portföy performans takibi ve ilişkisel veritabanı mimarisi üzerine odaklanmaktadır.",
+    cvSummaryText: 'Nişantaşı Üniversitesi’nde bilgisayar mühendisliği 3. sınıf öğrencisiyim. SQL ve Python ile veri analizi yapıyor, sonuçları Excel panellerine dönüştürüyorum. İlgi alanım finansal risk: bir kredinin sorunlu hale geldiğini (NPL) veriden erken fark etmek ve portföyün sağlığını ölçmek.',
     cvExpTitle: "İş Deneyimleri",
     cvOpetRole: "Akaryakıt Satış Görevlisi",
     cvOpetDate: "Mart 2025 - Kasım 2026 | OPET",
-    cvOpetBullet1: "Yoğun ve dinamik saha operasyonlarında müşteri hizmetleri, finansal mutabakat ve operasyonel süreç takibi yürütüldü.",
-    cvOpetBullet2: "Vardiya intizamı, kasa/stok sorumluluğu ve kriz anlarında soğukkanlı problem çözme refleksleri geliştirildi.",
-    cvOpetBullet3: "Yüksek iş disiplini, takım koordinasyonu ve kesintisiz sorumluluk bilinciyle çalışıldı.",
+    cvOpetBullet1: 'Yoğun istasyon temposunda müşterilerle ilgilendim, gün sonu kasa mutabakatını yaptım.',
+    cvOpetBullet2: 'Kasa ve stok sorumluluğu aldım, anlık sorunlarda sakin kalıp çözüm bulmayı öğrendim.',
+    cvOpetBullet3: 'Vardiyalı çalışmak bana sorumluluğu, disiplini ve ekip olmayı öğretti.',
     cvEduTitle: "Eğitim Bilgileri",
     cvEduUniv: "Nişantaşı Üniversitesi — Bilgisayar Mühendisliği (Lisans)",
     cvEduDate: "Ekim 2024 - Devam Ediyor (3. Sınıf)",
-    cvEduText: "Veri Yapıları, Algoritmalar, Veritabanı Sistemleri, İstatistik & Olasılık, Bilgisayar Mimarisi ve Yazılım Mühendisliği müfredatı.",
+    cvEduText: 'Veri yapıları, algoritmalar, veritabanı sistemleri, istatistik ve olasılık, bilgisayar mimarisi, yazılım mühendisliği.',
     cvCertTitle: "Sertifika & Eğitimler",
     cvCertName: "Veri Bilimi ve Yapay Zeka Sertifikası",
     cvCertDate: "Eylül 2026 | Coderspace",
-    cvCertText: "Python ile Veri Analizi, Scikit-Learn, Keşifsel Veri Analizi (EDA) ve Yapay Zeka temelleri onaylı sertifika programı.",
+    cvCertText: 'Python ile veri analizi, Scikit-Learn ile makine öğrenmesi, keşifsel veri analizi (EDA) ve yapay zeka temelleri.',
     cvSkillsTitle: "Yetenekler",
     cvSkillG1: "Veritabanı & Sorgulama:",
     cvSkillG2: "Programlama & Analiz:",
@@ -308,7 +308,7 @@ export const translations = {
     cvProj2Text: "SQL ve Excel/Python kullanılarak satış trendleri, kategori analitiği ve operasyonel metriklerin izlendiği analitik kontrol paneli.",
     cvSportsTitle: "Spor & Disiplin",
     cvSportsText: "Uzun yıllar süren lisanslı Taekwondo sporu ile kazanılmış resmi dereceler; bu branşın kazandırdığı yüksek mental odaklanma, dayanıklılık ve disiplin anlayışı. Güncel olarak aktif fitness disiplini.",
-    cvBtnPrint: "Yazdır / PDF İndir",
+    cvBtnPrint: 'CV’yi PDF Olarak Aç',
     cvBtnClose: "Kapat",
 
     // Contact Section
@@ -318,22 +318,22 @@ export const translations = {
     contactSubtitle: "Veri analitiği odaklı bir staj, proje işbirliği veya kariyer fırsatı için bana dilediğiniz zaman ulaşabilirsiniz.",
     formTitle: "Bana Mesaj Gönder",
     formDesc: "Formu doldurarak doğrudan bana ulaşabilirsiniz. Tüm mesajlara en kısa sürede dönüş yapıyorum.",
-    formLabelName: "Adınız Soyadınız",
+    formLabelName: 'Adınız',
     formPlaceholderName: "Örn: Ahmet Yılmaz",
     formErrorName: "Lütfen adınızı giriniz.",
     formLabelEmail: "E-Posta Adresiniz",
     formPlaceholderEmail: "Örn: ahmet@example.com",
     formErrorEmail: "Lütfen geçerli bir e-posta adresi giriniz.",
     formLabelSubject: "Konu",
-    formPlaceholderSubject: "Örn: Staj / Veri Analizi İşbirliği",
+    formPlaceholderSubject: 'Örn: Staj görüşmesi',
     formErrorSubject: "Lütfen mesaj konusunu belirtiniz.",
     formLabelMessage: "Mesajınız",
-    formPlaceholderMessage: "Projenizden, staj imkanlarından veya görüşmek istediğiniz konudan bahsedin...",
+    formPlaceholderMessage: 'Kısaca kendinizden ve aklınızdaki fikirden bahsedin, gerisini konuşuruz.',
     formErrorMessage: "Lütfen mesajınızı yazınız.",
     formBtnSubmit: "Mesajı Gönder",
     formSending: "Gönderiliyor...",
-    formSuccess: "Mesajınız başarıyla iletildi! En kısa sürede dönüş yapacağım. 🚀",
-    formErrorGeneral: "Bir hata oluştu. Lütfen doğrudan efefturkel@gmail.com adresine yazınız.",
+    formSuccess: 'Mesajınız ulaştı, teşekkürler! En kısa sürede dönüş yapacağım.',
+    formErrorGeneral: 'Mesaj gönderilemedi. efefturkel@gmail.com adresine yazabilirsiniz.',
 
     // Footer
     footerTagline: "Veriyle düşünen, makine öğrenmesi ve iş zekasıyla değer üreten analitik portfolyo.",
@@ -341,7 +341,7 @@ export const translations = {
     footerSubtext: "Veri Bilimi & Veri Analitiği Portfolyosu • Next.js, React & Modern TypeScript.",
 
     // Toasts
-    toastLangChanged: "Türkçe diline geçildi 🇹🇷",
+    toastLangChanged: 'Artık Türkçe okuyorsunuz.',
     toastThemeDark: "Karanlık tema etkinleştirildi 🌙",
     toastThemeLight: "Aydınlık tema etkinleştirildi ☀️",
 
@@ -541,7 +541,7 @@ export const translations = {
     p3Tag1: "Next.js 15 & React 19",
     p3Tag2: "TypeScript & SEO (SSG)",
     p3Tag3: "AI-Assisted Engineering",
-    p3Tag4: "Interactive Canvas & 3D",
+    p3Tag4: "3D Corridor & Figma Canvas",
     p3Tag5: "CSP & XSS Security",
 
     // Experience Section
@@ -608,7 +608,7 @@ export const translations = {
     proj3Badge: "Web & AI / Next.js & TypeScript",
     proj3Featured: "Live Product",
     proj3Title: "Data Science & Risk Analytics Portfolio Platform",
-    proj3Desc: "Live web platform engineered with Next.js 15 (App Router), React 19, TypeScript, and AI-assisted workflows—featuring bilingual (TR/EN) state management, dark/light WCAG AA theming, real-time analytics canvas, 3D multi-monitor scene, SSG SEO case studies, and automated CI/CD deployment.",
+    proj3Desc: "Live web platform engineered with Next.js 15 (App Router), React 19, TypeScript, and AI-assisted workflows—featuring bilingual (TR/EN) state management, scroll-driven 3D architectural corridor depth, interactive Figma Tidy/Messy workbench, kinetic typography bands, stacking case-study stages, and automated CI/CD deployment.",
 
     // CV Section
     cvTag: "Resume Document",
@@ -677,8 +677,8 @@ export const translations = {
     formErrorMessage: "Please write your message.",
     formBtnSubmit: "Send Message",
     formSending: "Sending...",
-    formSuccess: "Your message was sent successfully! I will get back to you shortly. 🚀",
-    formErrorGeneral: "An error occurred. Please contact directly at efefturkel@gmail.com.",
+    formSuccess: 'Got it, thank you! I will reply as soon as I can.',
+    formErrorGeneral: 'The message did not go through. You can write to efefturkel@gmail.com.',
 
     // Footer
     footerTagline: "Data-driven engineering portfolio transforming quantitative data into business value with ML and BI.",
@@ -686,7 +686,7 @@ export const translations = {
     footerSubtext: "Data Science & Risk Analytics Portfolio • Next.js, React & Modern TypeScript.",
 
     // Toasts
-    toastLangChanged: "Switched to English 🌐",
+    toastLangChanged: "Switched to English.",
     toastThemeDark: "Dark theme activated 🌙",
     toastThemeLight: "Light theme activated ☀️",
 
@@ -721,18 +721,18 @@ export const projectModalData: Readonly<Record<string, Readonly<Record<Language,
       title: 'Kredi Risk Analitiği & Portföy Performans Paneli',
       category: 'Finansal Risk / SQL & Excel',
       image: 'assets/credit_risk_dashboard.png',
-      description: 'Müşteri demografisi, kredi türleri ve taksit geri ödeme verilerini entegre ederek kredi portföyünün temerrüt (default) ve gecikme dinamiklerini inceleyen uçtan uca analitik risk yönetimi projesi. Ham ilişkisel veritabanı verileri SQL ile modellenmiş ve temizlenmiş; ardından Excel ortamında dinamik bir Yönetici Risk Paneli (Executive Risk Dashboard) haline getirilmiştir.',
+      description: 'Bir banka hangi kredinin sorunlu hale geleceğini nereden anlar? Müşteri, kredi ve taksit kayıtlarını SQL ile birleştirdim, her krediyi gecikme gününe göre sınıfladım ve sonucu Excel’de bir yönetici paneline taşıdım.',
       features: [
-        'İlişkisel Veri Modellemesi: musteriler, krediler ve taksitler tablolarının INNER JOIN ile birleştirilmesi',
-        'İş Mantığına Dayalı Risk Sınıflandırması: CASE WHEN mantığıyla 0-30 gün (Normal), 31-90 gün (Riskli/Yakın İzleme) ve 90+ gün (Batık / Temerrüt - NPL) segmentasyonu',
-        'Dinamik Yönetici KPI Kartları: Portföy bazında Toplam Tahsilat ve Riskli / Batık Tutar hücre tabanlı hesaplamaları',
-        'Görsel Dağılım Grafikleri: 2B Pasta Grafiği ile portföy risk ağırlığı, 2B Kümelenmiş Sütun Grafiği ile meslek grubu bazlı tahsilat hacmi analizi',
-        'Dinamik Slicer & Rapor Bağlantıları: Şehir ve kredi türü dilimleyicilerinin tüm Pivot tablolara bağlanarak tek tıkla senkronize filtreleme sağlaması',
-        'Stratejik Analitik Çıkarımlar: Yüksek tahsilat hacimli meslek gruplarında yoğunlaşan gecikmeler tespit edilerek ek teminat kriteri önerildi'
+        'Veri modeli: müşteri, kredi ve taksit tabloları INNER JOIN ile tek tabloda buluşuyor',
+        'Risk grupları: 0-30 gün normal, 31-90 gün yakın izleme, 90 gün üstü takipteki kredi (NPL)',
+        'Özet kartlar: toplam tahsilat, riskli tutar ve batık tutar tek bakışta',
+        'Grafikler: portföyün risk dağılımı ve meslek gruplarına göre tahsilat',
+        'Filtreler: şehir ve kredi türü seçilince bütün tablolar birlikte güncelleniyor',
+        'Bulgu: yüksek tahsilatlı bazı meslek gruplarında gecikme yoğunlaşıyor; ek teminat kriteri önerdim'
       ],
       tech: ['SQL (PostgreSQL / MySQL)', 'Excel Pivot Tables', 'Dilimleyiciler (Slicers)', 'Rapor Bağlantıları', 'KPI Mimarisi', 'Portföy Risk Modellemesi'],
       github: 'https://github.com/efefevziturkel/credit-risk-analytics-dashboard',
-      githubBtnText: 'GitHub Deposunu Aç & Kodları İncele'
+      githubBtnText: 'Kodu GitHub’da Gör'
     },
     en: {
       title: 'Credit Risk Analytics & Portfolio Performance Dashboard',
@@ -757,17 +757,17 @@ export const projectModalData: Readonly<Record<string, Readonly<Record<Language,
       title: 'E-Ticaret Satış & Operasyonel Analitik Paneli',
       category: 'E-Ticaret Analitiği / SQL & Excel',
       image: 'assets/ecommerce_dashboard.png',
-      description: 'İlişkisel veritabanı mimarisi kurarak ham e-ticaret satış, müşteri ve sipariş verilerini SQL ile işleyen; elde edilen veri modelini Excel üzerinden kârlılık, operasyonel fire ve bölgesel performans metriklerine dönüştüren uçtan uca analitik karar destek paneli.',
+      description: 'Ciro yükselirken kâr neden eriyebilir? E-ticaret satış, müşteri ve sipariş verisini SQL ile birleştirdim; iadelerin hangi kategoride kâra dokunduğunu Excel panelinde gösterdim.',
       features: [
-        'İlişkisel Veritabanı Mimarisi: musteriler, urunler ve siparisler tabloları arasında Foreign Key ilişkileri ve SQL sorgu optimizasyonu',
-        'Veri Temizleme & Standardizasyon: Sayısal format dönüşümleri, kuruş ayracı optimizasyonu ve kârlılık formülasyonları',
-        'Operasyonel Kayıp & İade Matrisi: Giyim (%0 fire ile en stabil grup), Ev Yaşam (%25 iade oranı) ve Elektronik (%28,58 operasyonel kayıp) analizi',
-        'Bölgesel Ciro Analitiği: 32.350 TL toplam cironun %51,6\'sını (16.700 TL) oluşturan İstanbul ve sırasıyla İzmir, Ankara, Antalya, Bursa pazar dağılımı',
-        'Çoklu Pivot Table & Slicers: Tek panel üzerinden departman ve kategori bazlı anlık interaktif filtreleme desteği'
+        'Veri modeli: müşteri, ürün ve sipariş tabloları Foreign Key ile bağlı, yani sahipsiz sipariş kaydı oluşamıyor',
+        'Temizlik: ondalık ve kuruş ayracı hataları düzeltildi, çünkü tek bir virgül ciroyu yüz kat şişirebilir',
+        'İade tablosu: giyimde %0, ev yaşamda %25, elektronikte %28,58 kayıp',
+        'Şehir dağılımı: 32.350 TL cironun %51,6’sı (16.700 TL) İstanbul’dan geliyor',
+        'Panel: pivot tablolar ortak dilimleyicilere bağlı, tek tıkla hepsi birlikte filtreleniyor'
       ],
       tech: ['SQL (Foreign Key & JOIN)', 'Excel Dinamik Dashboard', 'Pivot Tablolar', 'Operasyonel Metrikler', 'Veri Temizleme', 'Kârlılık Analizi'],
       github: 'https://github.com/efefevziturkel/ecommerce-sales-sql-excel',
-      githubBtnText: 'GitHub Deposunu Aç & Kodları İncele'
+      githubBtnText: 'Kodu GitHub’da Gör'
     },
     en: {
       title: 'E-Commerce Sales & Operational Analytics Dashboard',
@@ -791,17 +791,17 @@ export const projectModalData: Readonly<Record<string, Readonly<Record<Language,
       title: 'Veri Bilimi & Risk Analitiği Portfolyo Platformu',
       category: 'Web & AI / Next.js 15 & TypeScript',
       image: 'assets/desk_scene.jpg',
-      description: 'Şu an incelemekte olduğunuz bu platform; Next.js 15 (App Router), React 19, TypeScript ve yapay zeka destekli yazılım mühendisliği (AI-Assisted Engineering) iş akışlarıyla sıfırdan tasarlanıp yayına alınmış uçtan uca bir web projesidir. Hem veri bilimi projelerini sergilemek hem de modern frontend, SEO ve istemci güvenliği standartlarını pratiğe dökmek amacıyla geliştirilmiştir.',
+      description: 'Şu an gezdiğiniz site. Projelerimi PDF’te anlatmak yerine, anlatırken yeni bir şey öğreneyim dedim: Next.js, SEO ve web güvenliğini gerçek bir ürün üzerinde denedim.',
       features: [
-        'Next.js 15 App Router & Statik Üretim (SSG): Dinamik proje vaka analizi sayfaları, otomatik sitemap.xml, robots.txt ve JSON-LD (Person & TechArticle) SEO mimarisi',
-        'Çift Dil (TR/EN) & Akıllı CV Yönlendirici: Sayfa yenilenmeden tüm arayüzü ve indirilebilir Türkçe/İngilizce PDF CV bağlantısını anında güncelleyen React Context yapısı',
-        'İnteraktif Veri Kanvası & 3B Sahne: Fare hareketlerine duyarlı parçacık ağı, canlı finansal regresyon/mum grafiği kanvası ve 3 monitörlü kod akış sahnesi',
-        'UI/UX & Mobil Performans Optimizasyonu: WCAG AA aydınlık/karanlık tema kontrastı, prefers-reduced-motion desteği ve telefonlarda sıfır takılma/taşma için özel GPU/kanvas kısıtlamaları',
-        'Kurumsal İstemci Güvenliği & CI/CD: XSS korumalı SafeRichText render motoru, CSP & SRI başlıkları, honeypot/rate-limit korumalı Formspree API ve GitHub Actions otomatik yayını'
+        'Statik üretim: sayfalar önceden HTML’e çevriliyor, sunucu beklemeden açılıyor',
+        'İki dil: Türkçe ve İngilizce arasında geçince CV bağlantısı da o dile dönüyor',
+        '3B sahneler: kaydırdıkça odadan odaya ilerleyen bir anlatım',
+        'Erişilebilirlik: yüksek kontrast, hareketi azalt desteği ve telefonda sade akış',
+        'Güvenlik: CSP, XSS koruması, spam engelli form ve GitHub Actions ile otomatik yayın'
       ],
       tech: ['Next.js 15 (App Router)', 'React 19 & TypeScript', 'AI-Assisted Engineering', 'Modern CSS3 & UI/UX', 'SEO & JSON-LD', 'GitHub Actions CI/CD'],
       github: 'https://github.com/efefevziturkel/website',
-      githubBtnText: 'GitHub Deposunu Aç & Kodları İncele'
+      githubBtnText: 'Kodu GitHub’da Gör'
     },
     en: {
       title: 'Data Science & Risk Analytics Portfolio Platform',
@@ -811,8 +811,8 @@ export const projectModalData: Readonly<Record<string, Readonly<Record<Language,
       features: [
         'Next.js 15 App Router & Static Site Generation (SSG): Dedicated SEO case-study routes, automated sitemap.xml, robots.txt, and JSON-LD (Person & TechArticle) structured data',
         'Bilingual (TR/EN) Engine & Dynamic Resume Router: Instant React Context language switching synchronized with localized TR/EN PDF resume links',
-        'Interactive Analytics Canvas & 3D Stage: Live regression/candlestick data canvas, neural particle network, and animated 3-monitor code showcase',
-        'UI/UX & Mobile Performance Optimization: WCAG AA dark/light contrast tokens, prefers-reduced-motion support, and mobile-specific GPU/canvas throttling',
+        '3D Architectural Corridor & Figma Workbench: Scroll-linked 1-point perspective corridor progression, draggable "Tidy / Messy" Figma skill canvas, kinetic typography bands, and sticky stacking case-study plates',
+        'UI/UX & Mobile Performance Optimization: Committed Obsidian Soundstage Vault dark token system (WCAG AA contrast), prefers-reduced-motion compliance, and zero-jank mobile layout scaling',
         'Client-Side Security & CI/CD: XSS-safe SafeRichText renderer, CSP & SRI policies, honeypot/rate-limited Formspree integration, and automated GitHub Actions deployment'
       ],
       tech: ['Next.js 15 (App Router)', 'React 19 & TypeScript', 'AI-Assisted Engineering', 'Modern CSS3 & UI/UX', 'Technical SEO & JSON-LD', 'GitHub Actions CI/CD'],
