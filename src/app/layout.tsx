@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import './process-board.css';
 import { PortfolioProvider } from '@/context/PortfolioContext';
@@ -12,6 +12,15 @@ export const metadata: Metadata = {
   verification: {
     google: 'i_xtCeyPrJOUv21AsSuv6pq9dZbTn1hpmWEOvFjOUXk',
   },
+};
+
+// Telefonlarda çentik / home bar alanlarını kullan (env(safe-area-inset-*)), adres çubuğu rengi hero ile aynı
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  viewportFit: 'cover',
+  themeColor: '#08080A',
+  colorScheme: 'dark',
 };
 
 export default function RootLayout({
@@ -34,7 +43,7 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500..700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@400..700&display=swap"
           rel="stylesheet"
           crossOrigin="anonymous"
           referrerPolicy="no-referrer"
