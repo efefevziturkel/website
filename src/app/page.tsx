@@ -1,19 +1,10 @@
 import React from 'react';
 import type { Metadata } from 'next';
-import { SpatialProvider } from '@/context/SpatialContext';
-import { BonanzaIntro } from '@/components/BonanzaIntro';
-import { BonanzaSpatialStage } from '@/components/BonanzaSpatialStage';
-import { BonanzaDock } from '@/components/BonanzaDock';
-import { HeroSection } from '@/components/HeroSection';
-import { ProcessScrubSection } from '@/components/ProcessScrubSection';
-import { ToolsCurveSection } from '@/components/ToolsCurveSection';
-import { DifferenceSection } from '@/components/DifferenceSection';
-import { SelectedWorksSection } from '@/components/SelectedWorksSection';
-import { FinalePortalSection } from '@/components/FinalePortalSection';
-import { ModalsAndFx } from '@/components/ModalsAndFx';
+import { HomePage } from '@/components/home/HomePage';
 import { SITE_URL } from '@/data/projects';
 import { OG_COVER, ROBOTS, SEO_DESCRIPTION, SEO_TITLE, SITE_NAME } from '@/data/seo';
 import { FAQ_ITEMS } from '@/data/siteContent';
+import './home.css';
 
 export const metadata: Metadata = {
   alternates: { canonical: `${SITE_URL}/` },
@@ -48,33 +39,16 @@ const faqJsonLd = {
   })),
 };
 
-export default function HomePage() {
+export default function Page() {
   return (
-    <SpatialProvider>
+    <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(faqJsonLd),
         }}
       />
-
-      <BonanzaIntro />
-
-      <main>
-        <BonanzaSpatialStage
-          rooms={[
-            <HeroSection key="hero" />,
-            <ProcessScrubSection key="surec" />,
-            <ToolsCurveSection key="araclar" />,
-            <DifferenceSection key="fark" />,
-            <SelectedWorksSection key="projeler" />,
-            <FinalePortalSection key="iletisim" />,
-          ]}
-        />
-      </main>
-
-      <BonanzaDock />
-      <ModalsAndFx />
-    </SpatialProvider>
+      <HomePage />
+    </>
   );
 }
