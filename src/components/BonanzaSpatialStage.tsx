@@ -12,6 +12,7 @@ import {
   useSpatial,
 } from '@/context/SpatialContext';
 import { WebGLTunnelCanvas } from './WebGLTunnelCanvas';
+import { HeroDotField } from './HeroDotField';
 
 interface BonanzaSpatialStageProps {
   rooms: [
@@ -259,6 +260,8 @@ export function BonanzaSpatialStage({ rooms }: BonanzaSpatialStageProps) {
           <div className="bonanza-z-viewport">
             {/* Real GPU WebGL GLSL 3D Architectural Corridor */}
             <WebGLTunnelCanvas />
+            {/* Hero LED dot field + beam; dissolves away on scroll to reveal the corridor */}
+            <HeroDotField mode="spatial" />
 
             {rooms.map((node, idx) => (
               <div
@@ -285,7 +288,8 @@ export function BonanzaSpatialStage({ rooms }: BonanzaSpatialStageProps) {
               id={ROOM_IDS[idx]}
               className={`bonanza-mobile-section bonanza-mobile-tone-${idx}`}
             >
-              {idx > 0 && <div className="dot-burn-divider" aria-hidden="true" />}
+              {idx === 0 && <HeroDotField mode="flow" />}
+              {idx > 1 && <div className="dot-burn-divider" aria-hidden="true" />}
               <div className="bonanza-mobile-inner">{node}</div>
             </div>
           ))}
