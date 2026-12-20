@@ -323,7 +323,6 @@ img {
 
 .bonanza-intro-overlay.is-warping-out {
   opacity: 0;
-  transform: scale(1.14);
   pointer-events: none;
 }
 
@@ -389,12 +388,30 @@ img {
   color: var(--color-lime);
 }
 
+/* Hero LED dot field (beam + halftone dissolve), see HeroDotField.tsx */
+.hero-dot-field {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hero-dot-field--spatial {
+  z-index: 1;
+}
+
+.hero-dot-field--flow {
+  z-index: 0;
+}
+
 /* ============================================================================
    3. MINIMAL TOP CORNERS & Z-AXIS 3D ROOM ENGINE
    ============================================================================ */
 .bonanza-top-corners {
   position: fixed;
-  top: 16px;
+  top: calc(16px + env(safe-area-inset-top, 0px));
   left: 0;
   right: 0;
   z-index: 1200;
@@ -503,7 +520,7 @@ img {
    ============================================================================ */
 .bonanza-dock-shell {
   position: fixed;
-  bottom: 18px;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
   left: 50%;
   transform: translateX(-50%);
   z-index: 1300;
@@ -915,7 +932,8 @@ html[data-scrolling] .bonanza-top-corners {
 }
 
 .bonanza-room-plane .room-hero-grid--solo {
-  transform: translateY(17vh);
+  /* zoom (4K) vh birimlerini de büyütür; konum ekran oranında sabit kalsın */
+  transform: translateY(calc(17vh / var(--ui-zoom, 1)));
 }
 
 .bonanza-h1 {
@@ -2247,7 +2265,7 @@ html[data-scrolling] .bonanza-top-corners {
 .studio-modal-card {
   width: 100%;
   max-width: 760px;
-  max-height: 86vh;
+  max-height: calc(86vh / var(--ui-zoom, 1));
   background: var(--bg-light);
   color: var(--text-main);
   border-radius: 24px;
@@ -2401,7 +2419,21 @@ html[data-scrolling] .bonanza-top-corners {
 .bonanza-mobile-tone-0 {
   background: var(--bg-hero-black);
   color: var(--text-on-dark);
-  padding-top: 108px;
+  /* Tam ekran hero: LED nokta alanı + ışık hüzmesi arka planda */
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  padding: 96px 0 calc(120px + env(safe-area-inset-bottom, 0px));
+  overflow: hidden;
+}
+.bonanza-mobile-tone-0 .bonanza-mobile-inner {
+  position: relative;
+  z-index: 1;
+}
+.bonanza-mobile-tone-0 .room-hero-grid--solo {
+  /* başlık hüzmenin çarptığı grafiğin altında dursun */
+  transform: translateY(9svh);
 }
 .bonanza-mobile-tone-1,
 .bonanza-mobile-tone-2,
@@ -2412,8 +2444,12 @@ html[data-scrolling] .bonanza-top-corners {
   color: var(--text-on-dark);
   border-top: 1px solid var(--border-light);
 }
+.bonanza-mobile-tone-1 {
+  /* hero'dan geçiş yarım-ton çözülmesiyle yapılıyor, çizgi gerekmez */
+  border-top: none;
+}
 .bonanza-mobile-tone-5 {
-  padding-bottom: 124px;
+  padding-bottom: calc(124px + env(safe-area-inset-bottom, 0px));
 }
 
 .bonanza-mobile-inner {
@@ -2505,6 +2541,123 @@ html[data-scrolling] .bonanza-top-corners {
   .mega-studio-cols,
   .proto-metrics-strip {
     grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================================================
+   13. LARGE DISPLAYS (1440p / 4K / 5K)
+   Arayüz 1260px'lik bir sahneye göre çizildi; çok büyük CSS viewport'larında
+   (ör. 4K @ %100 ölçek) içerik, dock ve modallar orantılı büyür.
+   Yalnızca hem genişlik hem yükseklik büyükse devreye girer (ultrawide'da taşmasın).
+   ============================================================================ */
+@media (min-width: 1900px) and (min-height: 1000px) {
+  :root {
+    --ui-zoom: 1.12;
+    --max-w: 1320px;
+  }
+}
+
+@media (min-width: 2300px) and (min-height: 1250px) {
+  :root {
+    --ui-zoom: 1.3;
+  }
+}
+
+@media (min-width: 2800px) and (min-height: 1500px) {
+  :root {
+    --ui-zoom: 1.55;
+  }
+}
+
+@media (min-width: 3400px) and (min-height: 1850px) {
+  :root {
+    --ui-zoom: 1.85;
+  }
+}
+
+@media (min-width: 4800px) and (min-height: 2600px) {
+  :root {
+    --ui-zoom: 2.4;
+  }
+}
+
+@media (min-width: 1900px) and (min-height: 1000px) {
+  .bonanza-room-frame,
+  .bonanza-dock-shell,
+  .bonanza-top-corners,
+  .studio-modal-card,
+  .studio-toast-stack {
+    zoom: var(--ui-zoom, 1);
+  }
+
+  .bonanza-room-plane {
+    padding:
+      calc(64px * var(--ui-zoom, 1))
+      clamp(20px, 3.6vw, 96px)
+      calc(92px * var(--ui-zoom, 1));
+  }
+}
+
+/* ============================================================================
+   14. PHONES — güvenli alanlar, dokunma hedefleri, küçük ekran tipografisi
+   ============================================================================ */
+@media (max-width: 720px) {
+  .bonanza-mobile-section {
+    padding: 64px 0 72px;
+  }
+
+  .bonanza-mobile-tone-0 {
+    padding: calc(84px + env(safe-area-inset-top, 0px)) 0 calc(112px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .bonanza-mobile-tone-5 {
+    padding-bottom: calc(124px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .room-hero-grid--solo .bonanza-h1 {
+    font-size: clamp(1.55rem, 7.2vw, 2.2rem);
+    line-height: 1.12;
+  }
+
+  .bonanza-h1-pill {
+    padding: 3px 14px 8px;
+    border-radius: 16px;
+  }
+
+  .bonanza-mobile-inner {
+    padding: 0 max(16px, env(safe-area-inset-left, 0px)) 0 max(16px, env(safe-area-inset-right, 0px));
+  }
+
+  .bonanza-dock-shell {
+    width: auto;
+    max-width: calc(100vw - 16px);
+  }
+
+  /* Dock ekrana sığsın: sekmeler kendi içinde yatay kayar, menü + İletişim hep görünür */
+  .bonanza-dock-bar {
+    max-width: 100%;
+  }
+
+  .bonanza-dock-items {
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: none;
+    scroll-snap-type: x proximity;
+  }
+
+  .dock-nav-pill {
+    scroll-snap-align: start;
+  }
+
+  .dock-menu-trigger,
+  .dock-cta-pill {
+    flex: 0 0 auto;
+  }
+}
+
+@media (max-width: 380px) {
+  .dock-nav-pill {
+    padding: 8px 9px;
   }
 }
 
