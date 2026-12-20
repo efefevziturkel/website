@@ -1,0 +1,219 @@
+/* ============================================================================
+   Alt menü: cam çubuk; bulunduğun bölümü zıplayan bir top gösterir (HopDock.tsx)
+   ============================================================================ */
+.gd {
+  --cell: clamp(40px, (100vw - 64px) / 7, 58px);
+  --h: 60px;
+  --pad: 20px;
+  --spring: cubic-bezier(0.22, 1, 0.36, 1);
+
+  position: fixed;
+  left: 50%;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  z-index: 50;
+  transform: translateX(-50%) scale(var(--ui-zoom, 1));
+  transform-origin: 50% 100%;
+}
+
+.gd-body {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: var(--h);
+  padding: 0 var(--pad);
+  transform-origin: 50% 100%;
+  transition: transform 0.34s var(--spring);
+}
+
+/* Sayfa kayarken küçülür; klavyeyle gezilirken küçülmez */
+@media (prefers-reduced-motion: no-preference) {
+  .gd[data-scrolling]:not(:has(:focus-visible)) .gd-body {
+    transform: scale(0.82);
+  }
+}
+
+.gd-glass {
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+  background:
+    linear-gradient(112deg, rgb(238 240 236 / 0.1), transparent 46%),
+    rgb(6 10 8 / 0.92); /* --night */
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+}
+
+.gd-edge {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.gd-icon {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.gd-item {
+  position: relative;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--cell);
+  height: 100%;
+  color: var(--bone);
+}
+
+.gd-item:hover {
+  color: #fff;
+}
+
+.gd-item[aria-current] {
+  color: #fff;
+}
+
+.gd .gd-item:focus-visible,
+.gd .gd-lang:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -6px;
+  border-radius: 18px;
+}
+
+.gd .gd-lang {
+  position: relative;
+  flex: none;
+  width: var(--cell);
+  height: 100%;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--bone);
+}
+
+.gd .gd-lang:hover {
+  color: #fff;
+}
+
+.gd-lang::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: calc(50% - 11px);
+  width: 1px;
+  height: 22px;
+  background: rgb(255 255 255 / 0.18);
+}
+
+/* Simgelerin adı: fareyle üzerine gelince ya da klavyeyle gelince */
+.gd-label {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--night);
+  color: #fff;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translate(-50%, 6px);
+  pointer-events: none;
+  transition: opacity 0.15s var(--ease), transform 0.2s var(--ease);
+}
+
+.gd-item:focus-visible .gd-label {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+@media (hover: hover) {
+  .gd-item:hover .gd-label {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.gd-ball {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+  background: radial-gradient(circle at 34% 28%, rgb(255 255 255 / 0.38), transparent 48%, rgb(6 10 8 / 0.16)) var(--color-lime);
+  box-shadow: 0 5px 14px rgb(0 0 0 / 0.32), inset 0 1px 1px rgb(255 255 255 / 0.6);
+  color: var(--ink);
+  transition: background-color 0.12s linear;
+}
+
+.gd-ball.is-blue {
+  background-color: var(--color-blue);
+  color: var(--text-on-blue);
+}
+
+.gd-ball.is-pink {
+  background-color: var(--color-pink);
+}
+
+.gd-ball .gd-icon {
+  width: 20px;
+  height: 20px;
+  opacity: var(--icon, 1);
+}
+
+/* Top simgeyi taşır; altında bölümün adı kalır */
+.gd .gd-item .gd-icon {
+  transition: opacity 0.15s var(--ease);
+}
+
+.gd .gd-item[aria-current] .gd-icon {
+  opacity: 0;
+}
+
+.gd .gd-item[aria-current] .gd-label {
+  bottom: 9px;
+  padding: 0;
+  background: none;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  opacity: 1;
+  transform: translate(-50%, 0);
+  transition-delay: 0.18s;
+}
+
+@media (max-width: 519px) {
+  .gd {
+    --h: 56px;
+    --pad: 18px;
+    --cell: clamp(38px, (100vw - 60px) / 7, 46px);
+  }
+
+  .gd-ball {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gd *,
+  .gd {
+    transition: none;
+    animation: none;
+  }
+}
