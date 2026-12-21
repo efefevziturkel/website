@@ -4,7 +4,9 @@ import React, { useEffect, useRef } from 'react';
 import { HeroDotField } from '@/components/HeroDotField';
 import { WebGLTunnelCanvas } from '@/components/WebGLTunnelCanvas';
 import { useSpatial } from '@/context/SpatialContext';
+import { HERO_WORDS } from '@/data/homeCopy';
 import { drawHalftone, PAPER } from './halftone';
+import { HeroPortrait, type PortraitBubble, type PortraitTheme } from './HeroPortrait';
 import { KineticText, type KineticPart } from './KineticText';
 
 interface OpeningStageProps {
@@ -13,6 +15,11 @@ interface OpeningStageProps {
   sub: string;
   /** One entry per stop in the corridor; an empty entry is a stop without text */
   walk: readonly (readonly KineticPart[])[];
+  /** Picture drawn in specks above the headline, and the lines in its speech bubble */
+  portrait: string;
+  bubbles: readonly PortraitBubble[];
+  /** dark: the hero sits in the night corridor. light: on paper, fading into the corridor as you scroll */
+  theme?: PortraitTheme;
 }
 
 type DepthWindow = Window & { __bonanzaRawDepth?: number };
@@ -28,16 +35,22 @@ const FIRST = 95; // the first sentence starts
 const STEP = 135; // from one sentence to the next
 const TAIL = 135; // after the last one, the light opens
 
+/** Where the portrait starts, as a share of the screen height; the beam lands here (.tsl-portrait top) */
+const PORTRAIT_TOP = 0.07;
+
 /**
  * Dark opening. Scrolling dissolves the hero, walks down the corridor past the sentences,
  * then the light at the far end opens up until the page itself is bright.
  */
-export function OpeningStage({ strong, soft, sub, walk }: OpeningStageProps) {
+export function OpeningStage({ strong, soft, sub, walk, portrait, bubbles, theme = 'dark' }: OpeningStageProps) {
   const { depthRef, setIntroActive } = useSpatial();
   const stageRef = useRef<HTMLElement | null>(null);
   const heroRef = useRef<HTMLDivElement | null>(null);
   const lightRef = useRef<HTMLCanvasElement | null>(null);
   const lineRefs = useRef<(HTMLParagraphElement | null)[]>([]);
+  const wordsRef = useRef<HTMLDivElement | null>(null);
+  const paperRef = useRef<HTMLDivElement | null>(null);
+  const portraitOut = useRef(0);
   const endRef = useRef(0);
   const length = FIRST + STEP * walk.length + TAIL;
 
@@ -49,7 +62,8 @@ export function OpeningStage({ strong, soft, sub, walk }: OpeningStageProps) {
     const stage = stageRef.current;
     const hero = heroRef.current;
     const light = lightRef.current;
-    if (!stage || !hero || !light) return;
+    const words = wordsRef.current;
+    if (!stage || !hero || !light || !words) return;
 
     const win = window as DepthWindow;
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -89,6 +103,17 @@ export function OpeningStage({ strong, soft, sub, walk }: OpeningStageProps) {
 
       const heroOut = ramp(smooth, 21, 71.5);
       show(hero, 1 - heroOut, -40 * heroOut, 1 + 0.05 * heroOut);
+      words.style.opacity = (1 - heroOut).toFixed(3);
+      // Light hero: the paper gives way to the dark corridor
+      const paper = paperRef.current;
+      if (paper) {
+        const shown = (1 - ramp(smooth, 14, 78)).toFixed(3);
+        paper.style.opacity = shown;
+        // The name in the corner reads dark on paper and light in the corridor
+        paper.parentElement?.style.setProperty('--tsl-paper-shown', shown);
+      }
+      // The specks fly apart a little ahead of the headline, as if walking into them
+      portraitOut.current = ramp(smooth, 6, 66);
 
       lineRefs.current.forEach((line, i) => {
         if (!line) return;
@@ -134,15 +159,25 @@ export function OpeningStage({ strong, soft, sub, walk }: OpeningStageProps) {
 
   return (
     <section
-      className="tsl-stage"
+      className={theme === 'light' ? 'tsl-stage is-light' : 'tsl-stage'}
       id="giris"
       ref={stageRef}
       style={{ '--walk': length } as React.CSSProperties & Record<'--walk', number>}
     >
       <div className="tsl-stage-pin">
         <WebGLTunnelCanvas light="neon" endRef={endRef} />
-        <HeroDotField mode="spatial" />
+        {theme === 'light' ? (
+          <div className="tsl-stage-paper" ref={paperRef} aria-hidden="true" />
+        ) : (
+          <HeroDotField mode="spatial" impact={PORTRAIT_TOP} />
+        )}
         <div className="tsl-stage-text">
+          <div className="tsl-hero-words" ref={wordsRef} aria-hidden="true">
+            {HERO_WORDS.map((w) => (
+              <span key={w}>{w}</span>
+            ))}
+          </div>
+          <HeroPortrait src={portrait} bubbles={bubbles} outRef={portraitOut} theme={theme} />
           <p className="tsl-name">Efe Fevzi Türkel</p>
           <div className="tsl-hero" ref={heroRef}>
             <h1 className="tsl-h1">
