@@ -23,7 +23,8 @@ export function WordScrub({ tokens }: { tokens: readonly ScrubWordToken[] }) {
     return tokens.map((t) => (t.sticker ? (current = t) : current));
   }, [tokens]);
 
-  useScrollProgress(trackRef, { from: 0.8, to: 0.62, key: text }, (track, p) => {
+  // Ends while the sentence is still pinned, before the cards under it come into view
+  useScrollProgress(trackRef, { from: 0.8, to: 0.88, key: text }, (track, p) => {
     track.style.setProperty('--ws-p', p.toFixed(4));
 
     const box = boxRef.current;
@@ -37,11 +38,14 @@ export function WordScrub({ tokens }: { tokens: readonly ScrubWordToken[] }) {
     if (sticker.textContent !== label.sticker) sticker.textContent = label.sticker ?? '';
     sticker.dataset.color = label.stickerColor ?? 'blue';
 
+    // The label sits on the top edge of the word, on whichever line that word wrapped to
+    const t = at % 1;
     const centre = (el: HTMLElement) => el.offsetLeft + el.offsetWidth / 2;
-    const x = centre(a) + (centre(b) - centre(a)) * (at % 1) - sticker.offsetWidth / 2;
+    const x = centre(a) + (centre(b) - centre(a)) * t - sticker.offsetWidth / 2;
+    const y = a.offsetTop + (b.offsetTop - a.offsetTop) * t - sticker.offsetHeight * 0.5;
     const max = box.offsetWidth - sticker.offsetWidth;
     const tilt = -2.2 + Math.sin(at * 1.4) * 2;
-    sticker.style.transform = `translate3d(${Math.max(0, Math.min(max, x)).toFixed(1)}px, 0, 0) rotate(${tilt.toFixed(2)}deg)`;
+    sticker.style.transform = `translate3d(${Math.max(0, Math.min(max, x)).toFixed(1)}px, ${y.toFixed(1)}px, 0) rotate(${tilt.toFixed(2)}deg)`;
   });
 
   return (
