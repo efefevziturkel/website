@@ -4,6 +4,7 @@ import { HomePage } from '@/components/home/HomePage';
 import { SITE_URL } from '@/data/projects';
 import { OG_COVER, ROBOTS, SEO_DESCRIPTION, SEO_TITLE, SITE_NAME } from '@/data/seo';
 import { FAQ_ITEMS } from '@/data/siteContent';
+import { getContributions } from '@/lib/githubCalendar';
 import './home.css';
 
 export const metadata: Metadata = {
@@ -39,7 +40,8 @@ const faqJsonLd = {
   })),
 };
 
-export default function Page() {
+export default async function Page() {
+  const github = await getContributions();
   return (
     <>
       <script
@@ -48,7 +50,7 @@ export default function Page() {
           __html: JSON.stringify(faqJsonLd),
         }}
       />
-      <HomePage />
+      <HomePage github={github} />
     </>
   );
 }
