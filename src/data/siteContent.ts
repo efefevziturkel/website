@@ -67,8 +67,8 @@ export const TOOLS_LIST: readonly ToolItem[] = [
       en: 'Collaborative design layer for page rhythm, typography scale, and component structure.',
     },
     howWeUseIt: {
-      tr: 'Sayfa akışını ve hiyerarşiyi burada çözüyorum; Figma’da beş dakikada taşınan kutu, kodda yarım saat sürüyor.',
-      en: 'I lock visual balance and user flow before writing production code.',
+      tr: 'Sayfa akışını, hiyerarşiyi ve bileşen sistemini koddan önce burada çözerim. Kararlar ucuzken alınır, geliştirme hızlı ilerler.',
+      en: 'I settle page flow, hierarchy and the component system here before any code. Decisions are made while they are still cheap.',
     },
   },
   {
@@ -82,8 +82,8 @@ export const TOOLS_LIST: readonly ToolItem[] = [
       en: 'Native semantic markup, CSS variables, and type-safe browser execution.',
     },
     howWeUseIt: {
-      tr: 'Bu sitedeki animasyonların çoğu hazır kütüphane olmadan, doğrudan bu üçlüyle çalışıyor.',
-      en: 'I build 60fps motion and strict client validation without bloated bundles.',
+      tr: 'Animasyondan form doğrulamasına kadar çoğu işi hazır kütüphane eklemeden çözerim. Sayfa hafif kalır, bakım kolaylaşır.',
+      en: 'From animation to form validation, I solve most things without adding a library. Pages stay light and easy to maintain.',
     },
   },
   {
@@ -97,8 +97,8 @@ export const TOOLS_LIST: readonly ToolItem[] = [
       en: 'Declarative UI library for modular components and predictable state.',
     },
     howWeUseIt: {
-      tr: 'Dil değişimi, proje pencereleri ve bu sahneler arası geçiş React ile yönetiliyor.',
-      en: 'I drive interactive stages, instant TR/EN & CV switching, and live prototypes.',
+      tr: 'Durumu öngörülebilir, bileşenleri test edilebilir arayüzler kurarım. Ürün büyüdükçe kod karmaşıklaşmaz.',
+      en: 'I build interfaces with predictable state and testable components, so the code stays clear as the product grows.',
     },
   },
   {
@@ -112,8 +112,8 @@ export const TOOLS_LIST: readonly ToolItem[] = [
       en: 'Production framework delivering pre-rendered static HTML and route-level SEO.',
     },
     howWeUseIt: {
-      tr: 'Bu site ve proje sayfaları tamamen statik üretiliyor, yani arkada ücretli bir sunucu yok.',
-      en: 'I pre-render the main experience and project case studies for instant static delivery.',
+      tr: 'Sayfaları önceden üretir, yalnızca gereken yeri etkileşimli yaparım. Sonuç: hızlı ilk açılış ve güçlü SEO.',
+      en: 'I render pages ahead of time and make only the necessary parts interactive. The result is a fast first load and strong SEO.',
     },
   },
   {
@@ -127,8 +127,8 @@ export const TOOLS_LIST: readonly ToolItem[] = [
       en: 'A Python framework for building APIs quickly. It validates incoming data and writes its own docs.',
     },
     howWeUseIt: {
-      tr: 'Python’da hazırladığım analizi, bir web arayüzünün çağırabileceği bir servise çevirmek için.',
-      en: 'To turn an analysis written in Python into a service a web interface can call.',
+      tr: 'Python’daki analizi ya da modeli; tipli, doğrulanan ve kendi dokümanını üreten bir servise çeviririm.',
+      en: 'I turn an analysis or model written in Python into a typed, validated service that documents itself.',
     },
   },
   {
@@ -142,8 +142,8 @@ export const TOOLS_LIST: readonly ToolItem[] = [
       en: 'Primary data science stack powered by Pandas, NumPy, and Scikit-Learn.',
     },
     howWeUseIt: {
-      tr: 'Eksik ve hatalı kayıtları temizliyor, dağılıma bakıyor, modele ancak ondan sonra geçiyorum.',
-      en: 'I clean datasets, run exploratory analysis (EDA), and validate risk models.',
+      tr: 'Veri temizliğinden keşifsel analize, model eğitiminden doğrulamaya kadar bütün hattı tekrar çalıştırılabilir yazarım.',
+      en: 'I write the whole pipeline, from cleaning and exploration to training and validation, so it can be run again at any time.',
     },
   },
   {
@@ -157,8 +157,8 @@ export const TOOLS_LIST: readonly ToolItem[] = [
       en: 'Relational query standard for joins, schema integrity, and aggregations.',
     },
     howWeUseIt: {
-      tr: 'Tabloları JOIN ile birleştirip kredileri gecikme gününe göre üç risk grubuna CASE WHEN ile ayırdım.',
-      en: 'I join transactional tables and segment 3-tier NPL credit risk and loss rates.',
+      tr: 'JOIN, CTE ve pencere fonksiyonlarıyla ham tabloyu analize hazır modele çeviririm. İş kuralını tek yere yazarım; herkes aynı sayıyı görür.',
+      en: 'I use joins, CTEs and window functions to turn raw tables into models ready for analysis. Business rules live in one place, so everyone sees the same number.',
     },
   },
   {
@@ -172,8 +172,8 @@ export const TOOLS_LIST: readonly ToolItem[] = [
       en: 'An open-source relational database that holds up well with large tables and complex queries.',
     },
     howWeUseIt: {
-      tr: 'Pencere fonksiyonu ve alt sorgu isteyen analizleri burada çalıştırıyorum.',
-      en: 'I run the analyses that need window functions and subqueries here.',
+      tr: 'Şemayı kısıtlarla korur, yavaş sorguyu EXPLAIN ile inceler, indeksi gerçekten gereken yere koyarım.',
+      en: 'I protect the schema with constraints, inspect slow queries with EXPLAIN, and add indexes where they are really needed.',
     },
   },
   {
@@ -187,8 +187,8 @@ export const TOOLS_LIST: readonly ToolItem[] = [
       en: 'One of the most widely used relational databases on the web. Easy to set up and fast.',
     },
     howWeUseIt: {
-      tr: 'Kredi riski ve e-ticaret projelerimde tabloları kurup JOIN ile birleştirirken kullandım.',
-      en: 'I used it to model and join the tables in my credit risk and e-commerce projects.',
+      tr: 'İlişkisel şemayı kurar, anahtarlarla veri bütünlüğünü korur, raporlama sorgularını burada hazırlarım.',
+      en: 'I design the relational schema, protect integrity with keys, and prepare reporting queries here.',
     },
   },
   {
@@ -202,8 +202,8 @@ export const TOOLS_LIST: readonly ToolItem[] = [
       en: 'Rapid financial validation tool with Pivot Tables and synchronized Slicers.',
     },
     howWeUseIt: {
-      tr: 'SQL sonuçlarını tek tıkla filtrelenen yönetici panellerine dönüştürüyorum.',
-      en: 'I convert SQL outputs into one-click filterable executive dashboards.',
+      tr: 'Sonucu, karar verenin tek tıkla filtreleyebildiği pivot panellere dönüştürür, hesapları hızlıca sağlarım.',
+      en: 'I turn results into pivot dashboards that decision makers can filter in one click, and use it to cross-check numbers.',
     },
   },
   {
@@ -217,8 +217,8 @@ export const TOOLS_LIST: readonly ToolItem[] = [
       en: 'Enterprise BI platform combining relational schemas and DAX KPI visuals.',
     },
     howWeUseIt: {
-      tr: '“Geçen aya göre nasılız?” sorusunu rapor beklemeden, tek ekranda yanıtlamak için.',
-      en: 'I track regional revenue share, portfolio health, and loss trends on one screen.',
+      tr: 'Yıldız şema ve DAX ölçüleriyle “Geçen aya göre neredeyiz?” sorusunu tek ekranda yanıtlarım.',
+      en: 'With a star schema and DAX measures, I answer “Where are we compared to last month?” on one screen.',
     },
   },
   {
@@ -232,8 +232,8 @@ export const TOOLS_LIST: readonly ToolItem[] = [
       en: 'The document tool in Microsoft Office. With styles and templates, even long files stay tidy.',
     },
     howWeUseIt: {
-      tr: 'Proje raporlarını ve ödevleri kaynakçasıyla birlikte burada yazıyorum.',
-      en: 'I write project reports and assignments here, references included.',
+      tr: 'Teknik raporu; yöntemi, varsayımları ve bulgularıyla herkesin izleyebileceği bir belgeye dönüştürmek için.',
+      en: 'To turn technical work into a report anyone can follow, with its method, assumptions and findings.',
     },
   },
   {
@@ -337,8 +337,8 @@ export const TOOLS_LIST: readonly ToolItem[] = [
       en: 'Cloud-native orchestration layer for scaling and operating containerized services.',
     },
     howWeUseIt: {
-      tr: 'Bu sitenin ona ihtiyacı yok; büyük veri servislerinin nasıl ayakta kaldığını anlamak için stack’imde.',
-      en: 'This site does not need it; it is in my stack to understand how large data services stay up.',
+      tr: 'Servislerin yük altında nasıl ölçeklendiğini ve kendini nasıl onardığını bilerek tasarım yapmak için.',
+      en: 'To design services with a clear idea of how they scale under load and recover on their own.',
     },
   },
   {
@@ -352,8 +352,8 @@ export const TOOLS_LIST: readonly ToolItem[] = [
       en: 'Distributed version control paired with automated GitHub Actions build pipelines.',
     },
     howWeUseIt: {
-      tr: 'Kodu gönderdiğimde GitHub Actions siteyi derleyip yayına alıyor, elle dosya taşımıyorum.',
-      en: 'Every push to main builds cleanly via npm ci and deploys automatically.',
+      tr: 'Her değişiklik küçük, açıklamalı ve geri alınabilir. GitHub Actions kodu derler ve yayına alır.',
+      en: 'Every change is small, explained and reversible. GitHub Actions builds the code and releases it.',
     },
   },
   {
@@ -430,28 +430,28 @@ export const PROCESS_ABOUT: Record<Language, readonly LetterScrubSegment[]> = {
 export const PROCESS_STAGE_CARDS: readonly ProcessStageCard[] = [
   {
     step: '01',
-    title: { tr: 'Önce soruyu anlarım', en: 'Understand the question' },
+    title: { tr: 'Hedefi netleştiririm', en: 'Define the goal' },
     detail: {
-      tr: '“Hangi karar verilecek, veri nereden geliyor?” Bu iki cevap yoksa grafik çizmeye başlamam.',
-      en: 'Which decision is this for, and where does the data come from? No charts until both are clear.',
+      tr: 'Teknolojiden önce kararı konuşuruz: ne değişecek, bunu hangi sayı gösterecek, veri buna yetiyor mu? Kapsamı, riskleri ve ilk teslimi yazılı hale getiririm. Böylece iş başladığında herkes aynı hedefe bakar.',
+      en: 'We talk about the decision before the technology: what will change, which number will show it, and is the data good enough? I write down the scope, the risks and the first delivery, so everyone is looking at the same goal when work begins.',
     },
     accent: 'blue',
   },
   {
     step: '02',
-    title: { tr: 'Küçük bir sürüm kurarım', en: 'Build a small version' },
+    title: { tr: 'Uçtan uca kurarım', en: 'Build end to end' },
     detail: {
-      tr: 'Veri modeli ve arayüzü birlikte, çalışan en küçük haliyle kurar, hatayı erken görürüm.',
-      en: 'I build the data model and the interface together, as small as possible, so mistakes show up early.',
+      tr: 'Modeli, servisi ve arayüzü ayrı ayrı değil, en küçük çalışan haliyle birlikte kurarım. İlk sürüm erkenden elinizde olur, gerçek veriyle denenir. Yanlış varsayım aylar sonra değil, ilk günlerde ortaya çıkar.',
+      en: 'I build the model, the service and the interface together, as the smallest version that works. You get a first release early and try it on real data. Wrong assumptions surface in the first days, not months later.',
     },
     accent: 'lime',
   },
   {
     step: '03',
-    title: { tr: 'Test eder, yayınlarım', en: 'Test and ship' },
+    title: { tr: 'Sınar, yayına alırım', en: 'Prove it, then ship it' },
     detail: {
-      tr: 'Sayıları kaynağıyla karşılaştırır, mobilde dener, güvenliği kontrol eder ve otomatik yayına alırım.',
-      en: 'I check numbers against the source, test on mobile, review security, then deploy automatically.',
+      tr: 'Modeli görmediği veriyle, ürünü gerçek cihazlarda sınarım. Hız, güvenlik ve erişilebilirlik kontrolü bitmeden yayın yok. Sonrasında sayıları izler, elde edilen bilgiyle bir sonraki sürümü güçlendiririm.',
+      en: 'I test the model on data it has never seen and the product on real devices. Nothing ships before speed, security and accessibility checks are done. Then I watch the numbers and use what I learn to strengthen the next version.',
     },
     accent: 'pink',
   },
@@ -460,77 +460,78 @@ export const PROCESS_STAGE_CARDS: readonly ProcessStageCard[] = [
 // --- 3. FARK SAHNESİ KARTLARI VE ÖNCE/SONRA YER TUTUCULARI ---
 export const DIFFERENCE_SCRUB_TOKENS: Record<Language, readonly ScrubWordToken[]> = {
   tr: [
-    { text: 'Yapay', sticker: 'AI hız kazandırır', stickerColor: 'blue' },
-    { text: 'zeka' },
-    { text: 'hız', pill: 'blue' },
-    { text: 'verir;' },
-    { text: 'sonucu', pill: 'lime', sticker: 'Sonuç odaklı kurgu', stickerColor: 'lime' },
-    { text: 'ise' },
-    { text: 'doğru' },
-    { text: 'problem,', pill: 'pink', sticker: 'Doğrulandı', stickerColor: 'pink' },
-    { text: 'temiz' },
-    { text: 'veri' },
-    { text: 've' },
-    { text: 'sağlam', pill: 'blue', sticker: 'Yayında', stickerColor: 'blue' },
-    { text: 'yayın' },
-    { text: 'getirir.' },
+    { text: 'Modeli', pill: 'lime', sticker: 'Veri bilimi', stickerColor: 'lime' },
+    { text: 'kuran' },
+    { text: 'ile' },
+    { text: 'ürünü', pill: 'pink', sticker: 'Full-stack', stickerColor: 'pink' },
+    { text: 'yazan' },
+    { text: 'aynı' },
+    { text: 'kişi', pill: 'blue', sticker: 'Tek muhatap', stickerColor: 'blue' },
+    { text: 'olunca' },
+    { text: 'fikir' },
+    { text: 'yolda' },
+    { text: 'kaybolmaz;' },
+    { text: 'hızla', pill: 'lime', sticker: 'Yayında', stickerColor: 'lime' },
+    { text: 'hayata' },
+    { text: 'geçer.' },
   ],
   en: [
-    { text: 'AI', sticker: 'AI gives speed', stickerColor: 'blue' },
-    { text: 'gives' },
-    { text: 'speed;', pill: 'blue' },
-    { text: 'real' },
-    { text: 'outcomes', pill: 'lime', sticker: 'Engineered outcome', stickerColor: 'lime' },
+    { text: 'When' },
+    { text: 'the' },
+    { text: 'model', pill: 'lime', sticker: 'Data science', stickerColor: 'lime' },
+    { text: 'and' },
+    { text: 'the' },
+    { text: 'product', pill: 'pink', sticker: 'Full-stack', stickerColor: 'pink' },
     { text: 'come' },
     { text: 'from' },
-    { text: 'the' },
-    { text: 'right' },
-    { text: 'problem,', pill: 'pink', sticker: 'Verified', stickerColor: 'pink' },
-    { text: 'clean' },
-    { text: 'data,' },
-    { text: 'and' },
-    { text: 'solid', pill: 'blue', sticker: 'Shipped', stickerColor: 'blue' },
-    { text: 'delivery.' },
+    { text: 'one' },
+    { text: 'person,', pill: 'blue', sticker: 'One contact', stickerColor: 'blue' },
+    { text: 'ideas' },
+    { text: 'don’t' },
+    { text: 'get' },
+    { text: 'lost;' },
+    { text: 'they' },
+    { text: 'ship.', pill: 'lime', sticker: 'Live', stickerColor: 'lime' },
   ],
 };
 
 export const DIFFERENCE_CARDS: readonly DifferenceCardItem[] = [
   {
     id: 'problem',
-    title: { tr: 'Doğru soruyla başla', en: 'Start with the right question' },
+    title: { tr: 'Doğru problemi çözerim', en: 'I solve the right problem' },
     description: {
-      tr: 'Yanlış sorunun kusursuz cevabı kimsenin işine yaramıyor.',
-      en: 'A perfect answer to the wrong question helps no one.',
+      tr: 'İstenen özelliğin arkasındaki ihtiyacı ararım. Bazen cevap bir model değil, iyi yazılmış tek bir sorgudur. Bunu size en başta söylerim.',
+      en: 'I look for the need behind the feature request. Sometimes the answer is not a model but one well-written query, and I will tell you so at the start.',
     },
     badge: { tr: 'Odak', en: 'Focus' },
     accent: 'blue',
   },
   {
     id: 'iterate',
-    title: { tr: 'Küçük başla, çabuk dene', en: 'Start small, test early' },
+    title: { tr: 'İlerlemeyi görürsünüz', en: 'You see the progress' },
     description: {
-      tr: 'İlk sürüm kusurlu olabilir; önemli olan gerçek veriyle erken sınamak.',
-      en: 'The first version can be rough; testing it early on real data is what counts.',
+      tr: 'Küçük ve çalışan teslimlerle ilerlerim. Her adımda elinizde deneyebileceğiniz bir sürüm olur; yön değişikliği pahalıya patlamaz.',
+      en: 'I work in small deliveries that run. At every step you have a version to try, so changing direction never gets expensive.',
     },
     badge: { tr: 'İterasyon', en: 'Iterate' },
     accent: 'lime',
   },
   {
     id: 'ship',
-    title: { tr: 'Bitir ve yayınla', en: 'Finish and ship' },
+    title: { tr: 'Yarım bırakmam', en: 'I finish the job' },
     description: {
-      tr: 'Bilgisayarımda çalışması yetmez; hızlı, güvenli ve bulunabilir olmalı.',
-      en: 'Working on my laptop is not enough: it has to be fast, safe, and findable.',
+      tr: 'Bilgisayarımda çalışması yetmez. Hızı, güvenliği, dokümanı ve yayın hattıyla, sizin de devralabileceğiniz temiz bir iş teslim ederim.',
+      en: 'Working on my laptop is not enough. I hand over clean work you can take on yourself, with its speed, security, documentation and release pipeline in place.',
     },
     badge: { tr: 'SEO · Hız · Güvenlik', en: 'SEO · Speed · Security' },
     accent: 'pink',
   },
   {
     id: 'measure',
-    title: { tr: 'Ölç, öğren, düzelt', en: 'Measure, learn, fix' },
+    title: { tr: 'Başarıyı sayıyla gösteririm', en: 'I show success in numbers' },
     description: {
-      tr: 'Yayın son değil. Sayılara bakar, yanıldığım yeri düzeltirim.',
-      en: 'Launch is not the end. I read the numbers and fix what I got wrong.',
+      tr: 'Hedefi en başta ölçülebilir yazarız. İş bittiğinde “güzel oldu” demek yerine, neyin ne kadar değiştiğine birlikte bakarız.',
+      en: 'We write the goal as something measurable from the start. At the end we don’t just say it looks good; we look at what changed and by how much.',
     },
     badge: { tr: 'Ölçüm', en: 'Telemetry' },
     accent: 'blue',
@@ -581,6 +582,36 @@ export const COMPARISON_METRICS: readonly ComparisonMetricSlot[] = [
 export const FAQ_ITEMS: readonly FaqItem[] = [
   {
     question: {
+      tr: 'Veri bilimci misin, full-stack geliştirici mi?',
+      en: 'Are you a data scientist or a full-stack developer?',
+    },
+    answer: {
+      tr: 'İkisi de. Bilgisayar mühendisliği okuyorum ve bu iki alanı bilerek birlikte geliştiriyorum. Veri tarafında soruyu, analizi ve modeli; yazılım tarafında API’yi, arayüzü ve yayını üstlenirim. Yalnızca birine ihtiyacınız varsa o kısımda da çalışırım.',
+      en: 'Both. I study computer engineering and develop the two fields together on purpose. On the data side I handle the question, the analysis and the model; on the software side, the API, the interface and the release. If you only need one of them, I can work on that part alone.',
+    },
+  },
+  {
+    question: {
+      tr: 'Birlikte çalışmaya nasıl başlarız?',
+      en: 'How do we start working together?',
+    },
+    answer: {
+      tr: 'Bana ihtiyacınızı birkaç cümleyle yazmanız yeterli. Önce hedefi, eldeki veriyi ve kısıtları konuşuruz. Ardından kapsamı ve ilk teslimi netleştiririm. Hazır bir teknik dokümanınız olması gerekmez.',
+      en: 'Just describe what you need in a few sentences. We first talk about the goal, the data you have and the constraints. Then I define the scope and the first delivery. You do not need a technical document ready.',
+    },
+  },
+  {
+    question: {
+      tr: 'Hangi teknolojilerle çalışıyorsun?',
+      en: 'Which technologies do you work with?',
+    },
+    answer: {
+      tr: 'Veri tarafında Python, Pandas, Scikit-Learn, SQL ve Power BI; yazılım tarafında TypeScript, React 19, Next.js 15, FastAPI ve PostgreSQL. Kodu Git ile yönetir, GitHub Actions ile yayınlarım. Aracı alışkanlığa göre değil, işin ihtiyacına göre seçerim.',
+      en: 'Data: Python, Pandas, Scikit-Learn, SQL and Power BI. Software: TypeScript, React 19, Next.js 15, FastAPI and PostgreSQL. I manage code with Git and release through GitHub Actions. I choose tools by what the job needs, not by habit.',
+    },
+  },
+  {
+    question: {
       tr: 'Yapay zekayı ne kadar kullanıyorsun?',
       en: 'How much do you rely on AI?',
     },
@@ -591,28 +622,18 @@ export const FAQ_ITEMS: readonly FaqItem[] = [
   },
   {
     question: {
-      tr: 'Hangi araçlarla çalışıyorsun?',
-      en: 'Which tools do you work with?',
+      tr: 'Çalışmalarının kodunu görebilir miyim?',
+      en: 'Can I see the code behind your work?',
     },
     answer: {
-      tr: 'Veri tarafında Python, SQL, Excel ve Power BI; web tarafında TypeScript, React 19, Next.js 15 ve Figma. Kodumu Git ile yönetiyor, GitHub Actions ile yayınlıyorum.',
-      en: 'Data: Python, SQL, Excel, and Power BI. Web: TypeScript, React 19, Next.js 15, and Figma. I manage code with Git and deploy through GitHub Actions.',
+      tr: 'Evet, hepsi GitHub’da açık. Projeler bölümünden hem koda hem de neyi neden yaptığımı anlattığım sayfalara ulaşabilirsiniz.',
+      en: 'Yes, all of it is open on GitHub. The Projects section links to the code and to pages that explain what I did and why.',
     },
   },
   {
     question: {
-      tr: 'Projelerin kodlarını görebilir miyim?',
-      en: 'Can I see the code behind your projects?',
-    },
-    answer: {
-      tr: 'Evet, üçü de GitHub’da açık: kredi risk analizi, e-ticaret satış analizi ve şu an gezdiğiniz bu site. Her birinin sayfasında neyi neden yaptığımı da anlattım.',
-      en: 'Yes, all three are open on GitHub: the credit risk analysis, the e-commerce analysis, and this site. Each case page explains what I did and why.',
-    },
-  },
-  {
-    question: {
-      tr: 'Staj veya proje için nasıl ulaşabilirim?',
-      en: 'How can I reach you about an internship or project?',
+      tr: 'Proje veya staj için nasıl ulaşabilirim?',
+      en: 'How can I reach you about a project or internship?',
     },
     answer: {
       tr: 'En kolayı iletişim formu. efefturkel@gmail.com adresine ya da LinkedIn’den de yazabilirsiniz. CV’min Türkçe ve İngilizce PDF’leri de sitede.',
