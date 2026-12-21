@@ -29,7 +29,8 @@ export function KineticText({ parts, mode = 'scroll' }: KineticTextProps) {
   const rootRef = useRef<HTMLSpanElement | null>(null);
   const fullText = parts.map((p) => p.text).join(' ');
 
-  useScrollProgress(rootRef, { from: 0.94, to: 0.45, enabled: mode === 'scroll', key: fullText }, (el, p) =>
+  // Done while the heading is still in the lower part of the screen: it must never trail the text under it
+  useScrollProgress(rootRef, { from: 0.94, to: 0.74, enabled: mode === 'scroll', key: fullText }, (el, p) =>
     el.style.setProperty('--kt-p', p.toFixed(4))
   );
 
