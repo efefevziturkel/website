@@ -14,6 +14,11 @@ import { useSpatial } from '@/context/SpatialContext';
  */
 interface HeroDotFieldProps {
   mode: 'spatial' | 'flow';
+  /**
+   * Leave the LED bars out and let the beam land here instead (share of the height from the top),
+   * e.g. on top of a portrait drawn over the field.
+   */
+  impact?: number;
 }
 
 /** Neon red: same saturation & lightness as the reference cyan (#2fd6ff, hsl 192 100% 59%). */
@@ -50,6 +55,7 @@ uniform vec3 u_dark;
 uniform vec3 u_warm;
 uniform vec3 u_hot;       // neon red
 uniform vec2 u_glyph;     // glyph centre y (fraction of height), glyph size (css px)
+uniform float u_glyphOn;  // 0 = no bars, the beam still lands where they would be
 uniform float u_beamW;    // beam width multiplier (narrower on phones, wider on 4K)
 
 float hash(vec2 p) {
@@ -158,14 +164,14 @@ void main() {
   // Horizontal flare where the beam hits
   float dy = centre.y - impactY;
   float flareOn = smoothstep(0.8, 1.0, intro);
-  float flare = exp(-(dy * dy) / 90.0) * exp(-abs(hx) / (size.x * 0.085)) * flareOn;
+  float flare = exp(-(dy * dy) / 90.0) * exp(-abs(hx) / (size.x * 0.085)) * flareOn * mix(0.3, 1.0, u_glyphOn);
   float bloom = exp(-length(vec2(hx * 0.55, dy * 1.4)) / (85.0 * bw)) * flareOn;
   vec3 flareTone = mix(mix(u_warm, u_hot, side), vec3(1.0, 0.92, 0.85), exp(-abs(hx) / 30.0));
 
   // ---- LED glyph (dot-matrix bars) lit by the beam ----
   vec2 gp = (centre - vec2(bx, glyphY)) / gs;
   float gd = glyphSdf(gp) * gs;              // css px distance
-  float inGlyph = 1.0 - smoothstep(-0.5, 0.5, gd);
+  float inGlyph = (1.0 - smoothstep(-0.5, 0.5, gd)) * u_glyphOn;
   float rim = exp(-abs(gd) / 2.2) * inGlyph;
   float glyphLit = inGlyph * dotsIn;
   float nearBeam = exp(-length(vec2(hx, dy * 0.9)) / (70.0 * bw)) * flareOn;
@@ -215,7 +221,7 @@ function compileShader(gl: WebGLRenderingContext, type: number, src: string): We
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 
-export function HeroDotField({ mode }: HeroDotFieldProps) {
+export function HeroDotField({ mode, impact }: HeroDotFieldProps) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const { depthRef, introActive } = useSpatial();
   const introActiveRef = useRef(introActive);
@@ -282,6 +288,7 @@ export function HeroDotField({ mode }: HeroDotFieldProps) {
     const uEdge = loc('u_edge');
     const uPointer = loc('u_pointer');
     const uGlyph = loc('u_glyph');
+    gl.uniform1f(loc('u_glyphOn'), impact === undefined ? 1 : 0);
     const uBeamW = loc('u_beamW');
 
     gl.uniform3f(loc('u_dark'), ...BG_DARK);
@@ -312,7 +319,9 @@ export function HeroDotField({ mode }: HeroDotFieldProps) {
       gl.uniform1f(uPitch, pitch);
       // Glyph: centred horizontally, upper third; size follows the shorter side
       const glyphSize = Math.max(96, Math.min(Math.min(cssW, cssH) * 0.28, 640));
-      const glyphY = mode === 'spatial' ? 0.34 : 0.3;
+      // With no bars, place the (hidden) glyph so the beam's impact point is exactly `impact`
+      const glyphY =
+        impact !== undefined ? impact + (11 * glyphSize) / 64 / cssH : mode === 'spatial' ? 0.34 : 0.3;
       gl.uniform2f(uGlyph, glyphY, glyphSize);
       gl.uniform1f(uBeamW, cssW < 520 ? 0.62 : cssW > 2400 ? 1.35 : 1);
       dirty = true;
@@ -442,7 +451,7 @@ export function HeroDotField({ mode }: HeroDotFieldProps) {
       gl.deleteShader(vs);
       gl.deleteShader(fs);
     };
-  }, [depthRef, mode]);
+  }, [depthRef, mode, impact]);
 
   return (
     <canvas
