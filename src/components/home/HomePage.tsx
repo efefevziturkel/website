@@ -9,8 +9,11 @@ import { PERSON } from '@/data/seo';
 import { DIFFERENCE_CARDS, DIFFERENCE_SCRUB_TOKENS, FAQ_ITEMS, SITE_COPY, TOOLS_LIST } from '@/data/siteContent';
 import { HOME_COPY, type TwoTone } from '@/data/homeCopy';
 import type { Language } from '@/data/translations';
+import type { ContributionCalendar } from '@/lib/githubCalendar';
 import { ContactForm } from './ContactForm';
+import { CraftSection } from './CraftSection';
 import { DotGlyph } from './DotGlyph';
+import { GithubCalendar } from './GithubCalendar';
 import { HalftoneEdge } from './HalftoneEdge';
 import { HopDock } from './HopDock';
 import { KineticText, type KineticPart } from './KineticText';
@@ -20,6 +23,8 @@ import { WordScrub } from './WordScrub';
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 const EMAIL = SITE_COPY.tr.email;
+/** Açılışın zemini: beyaz (kağıt). NEXT_PUBLIC_HERO_THEME=dark ile eski koyu açılış geri gelir. */
+const HERO_THEME = process.env.NEXT_PUBLIC_HERO_THEME === 'dark' ? 'dark' : 'light';
 
 function Heading({ text, id, color }: { text: TwoTone; id?: string; color: KineticPart['color'] }) {
   return (
@@ -153,7 +158,7 @@ function SiteVisual() {
   );
 }
 
-function Projects({ lang }: { lang: Language }) {
+function Projects({ lang, github }: { lang: Language; github: ContributionCalendar | null }) {
   const c = HOME_COPY[lang].projects;
   const items = [
     { slug: 'kredi-risk-analitigi', copy: c.credit, visual: <CreditVisual lang={lang} /> },
@@ -187,6 +192,7 @@ function Projects({ lang }: { lang: Language }) {
             );
           })}
         </div>
+        <GithubCalendar data={github} lang={lang} />
       </div>
     </section>
   );
@@ -226,7 +232,7 @@ function Contact({ lang, cvHref }: { lang: Language; cvHref: string }) {
   );
 }
 
-function Content() {
+function Content({ github }: { github: ContributionCalendar | null }) {
   const { lang, activeCvUrl } = usePortfolio();
   const c = HOME_COPY[lang];
   const cvHref = `${BASE}/${activeCvUrl}`;
@@ -234,12 +240,25 @@ function Content() {
   return (
     <div className="tsl">
       <main>
-        <OpeningStage strong={c.hero.title.strong} soft={c.hero.title.soft} sub={c.hero.sub} walk={c.walk} />
+        <OpeningStage
+          strong={c.hero.title.strong}
+          soft={c.hero.title.soft}
+          sub={c.hero.sub}
+          walk={c.walk}
+          bubbles={c.hero.bubbles}
+          portrait={`${BASE}/assets/efe-portrait.png`}
+          theme={HERO_THEME}
+        />
         <HalftoneEdge to="paper" seed={1} className="tsl-edge--reduced-only" />
+
+        <CraftSection id="uzmanlik" tone="paper" icon="data" color="lime" copy={c.data} />
+        <HalftoneEdge to="night" seed={5} />
+        <CraftSection id="full-stack" tone="night" icon="code" color="pink" copy={c.web} />
+        <HalftoneEdge to="paper" seed={7} />
 
         <section className="tsl-paper" id="surec" aria-labelledby="surec-baslik">
           <div className="tsl-wrap">
-            <Heading text={c.process.heading} id="surec-baslik" color="lime" />
+            <Heading text={c.process.heading} id="surec-baslik" color="blue" />
             <ProcessStory lang={lang} />
           </div>
         </section>
@@ -247,7 +266,7 @@ function Content() {
         <HalftoneEdge to="night" seed={2} />
         <Tools lang={lang} />
         <HalftoneEdge to="paper" seed={3} />
-        <Projects lang={lang} />
+        <Projects lang={lang} github={github} />
         <HalftoneEdge to="night" seed={6} />
 
         <section className="tsl-night" id="fark" aria-labelledby="fark-baslik">
@@ -312,10 +331,10 @@ function Content() {
   );
 }
 
-export function HomePage() {
+export function HomePage({ github }: { github: ContributionCalendar | null }) {
   return (
     <SpatialProvider>
-      <Content />
+      <Content github={github} />
     </SpatialProvider>
   );
 }
