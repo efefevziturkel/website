@@ -101,7 +101,7 @@
 }
 
 .tsl-h1 {
-  font-size: clamp(2.1rem, 4.1vw, 3.5rem);
+  font-size: clamp(2.15rem, 6vw, 5rem);
   line-height: 1.1;
   letter-spacing: -0.05em;
   color: #fff;
@@ -160,6 +160,11 @@
 .kt-char {
   opacity: calc(1 - 0.86 * var(--left) * var(--left) * var(--left));
   transform: translateY(calc(0.6em * var(--left) * var(--left) * var(--left)));
+}
+
+/* Etiketin içindeki harfler kısa yoldan gelir, etiketin dışına taşmaz */
+.kt-pill .kt-char {
+  transform: translateY(calc(0.2em * var(--left) * var(--left) * var(--left)));
 }
 
 .kt-pill {
@@ -328,11 +333,215 @@ a:hover > .tsl-arrow {
   margin: 0 auto;
 }
 
+/* Unvan uzun: hap küçük puntoyla, geniş ekranda tek satırda */
+@media (min-width: 520px) {
+  .tsl-hero .tsl-h1 {
+    max-width: none;
+  }
+
+  .tsl-hero .tsl-h1 .kt-pill {
+    font-size: 0.62em;
+    white-space: nowrap;
+  }
+}
+
 .tsl-hero p {
   max-width: 54ch;
   margin: 28px auto 0;
   color: var(--sage);
   text-wrap: pretty;
+}
+
+/* Başlık, portrenin sönen gövdesinin üstünde okunur kalsın */
+.tsl-hero .tsl-h1,
+.tsl-hero p {
+  text-shadow: 0 0 24px var(--night), 0 0 6px var(--night);
+}
+
+/* --- Noktalardan portre ve konuşma balonu (HeroPortrait.tsx) ---
+   top, OpeningStage.tsx'teki PORTRAIT_TOP ile aynı: ışık hüzmesi tam başın üstüne düşer.
+   0.86 = PORTRAIT_ASPECT */
+.tsl-portrait {
+  position: absolute;
+  top: 7%;
+  left: 50%;
+  height: min(60%, calc(94vw / 0.86));
+  aspect-ratio: 0.86;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+/* Tuval portrenin dışına taşar: açılışta ve kaydırırken savrulan noktalar kesilmesin */
+.tsl-portrait canvas {
+  position: absolute;
+  inset: -40% -70%;
+  display: block;
+  width: 240%;
+  height: 180%;
+}
+
+.tsl-bubble {
+  position: absolute;
+  top: 9%;
+  left: 74%;
+}
+
+.tsl-bubble p {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  transform: rotate(-3deg);
+  animation: tsl-bubble-in 0.55s var(--ease) both;
+}
+
+.tsl-bubble-text {
+  padding: 9px 18px 11px;
+  border-radius: 18px 18px 18px 5px;
+  background: var(--bone);
+  box-shadow: 0 14px 34px -12px rgb(0 0 0 / 0.7);
+  color: var(--ink);
+  font-size: clamp(1rem, 1.45vw, 1.3rem);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+
+.tsl-bubble-tag {
+  margin-left: 12px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--color-blue);
+  color: var(--text-on-blue);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+@keyframes tsl-bubble-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) rotate(-9deg) scale(0.86);
+  }
+}
+
+/* Arka planda süzülen kod parçaları */
+.tsl-hero-words {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+  color: rgb(238 240 236 / 0.22);
+}
+
+.tsl-hero-words span {
+  position: absolute;
+  white-space: nowrap;
+  animation: tsl-drift 11s ease-in-out infinite alternate;
+}
+
+.tsl-hero-words span:nth-child(1) { left: 8%; top: 18%; }
+.tsl-hero-words span:nth-child(2) { left: 20%; top: 34%; animation-delay: -3s; }
+.tsl-hero-words span:nth-child(3) { left: 6%; top: 58%; animation-delay: -6s; }
+.tsl-hero-words span:nth-child(4) { left: 15%; top: 77%; animation-delay: -2s; }
+.tsl-hero-words span:nth-child(5) { left: 83%; top: 30%; animation-delay: -8s; }
+.tsl-hero-words span:nth-child(6) { left: 88%; top: 50%; animation-delay: -4s; }
+.tsl-hero-words span:nth-child(7) { left: 77%; top: 68%; animation-delay: -9s; }
+.tsl-hero-words span:nth-child(8) { left: 86%; top: 82%; animation-delay: -1s; }
+.tsl-hero-words span:nth-child(9) { left: 24%; top: 12%; animation-delay: -7s; }
+.tsl-hero-words span:nth-child(10) { left: 90%; top: 12%; animation-delay: -5s; }
+.tsl-hero-words span:nth-child(11) { left: 4%; top: 40%; animation-delay: -10s; }
+.tsl-hero-words span:nth-child(12) { left: 70%; top: 88%; animation-delay: -3.5s; }
+
+@keyframes tsl-drift {
+  from {
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    transform: translate3d(10px, -8px, 0);
+  }
+}
+
+/* --- Beyaz açılış (NEXT_PUBLIC_HERO_THEME=light): kağıt zemin, kaydırınca koyu koridora açılır --- */
+.tsl-stage-paper {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background-color: var(--paper);
+  background-image: radial-gradient(circle, rgb(13 16 18 / 0.08) 0.8px, transparent 1.2px);
+  background-size: var(--tsl-pitch) var(--tsl-pitch);
+  pointer-events: none;
+}
+
+.tsl-stage.is-light .tsl-h1 {
+  color: var(--ink);
+}
+
+.tsl-stage.is-light .tsl-hero .tsl-h1,
+.tsl-stage.is-light .tsl-hero p {
+  text-shadow: 0 0 22px var(--paper), 0 0 6px var(--paper);
+}
+
+.tsl-stage.is-light .tsl-hero p {
+  color: var(--slate);
+}
+
+/* İsim koridorda da kalır: zemin beyazken siyah, koyulaşınca beyaz */
+.tsl-stage.is-light .tsl-name {
+  color: color-mix(in srgb, var(--ink) calc(var(--tsl-paper-shown, 1) * 100%), var(--bone));
+  text-shadow: none;
+}
+
+.tsl-stage.is-light .tsl-hero-words {
+  color: rgb(13 16 18 / 0.3);
+}
+
+.tsl-stage.is-light .tsl-bubble-text {
+  background: #fff;
+  border: 2px solid var(--ink);
+  box-shadow: 0 4px 0 var(--ink);
+}
+
+.tsl-stage.is-light .tsl-bubble-tag {
+  background: var(--ink);
+  color: #fff;
+}
+
+@media (max-width: 519px) {
+  .tsl-hero-words {
+    display: none;
+  }
+
+  /* Dar ekranda balon sağ üst köşede, iki satıra bölünerek */
+  .tsl-bubble {
+    left: auto;
+    right: -1%;
+    top: 2%;
+  }
+
+  .tsl-bubble p {
+    align-items: flex-end;
+  }
+
+  .tsl-bubble-text {
+    max-width: 8.6rem;
+    font-size: 0.9rem;
+    white-space: normal;
+  }
+
+  .tsl-bubble-tag {
+    margin: 0 8px 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tsl-hero-words span,
+  .tsl-bubble p {
+    animation: none;
+  }
 }
 
 .tsl .tsl-name {
@@ -355,7 +564,7 @@ a:hover > .tsl-arrow {
   box-sizing: content-box;
   opacity: 0;
   pointer-events: none;
-  font-size: clamp(2rem, 4.4vw, 3.6rem);
+  font-size: clamp(2.9rem, 8.4vw, 7.2rem);
   font-weight: 500;
   line-height: 1.14;
   letter-spacing: -0.045em;
@@ -393,6 +602,67 @@ a:hover > .tsl-arrow {
 
 .tsl-edge--reduced-only {
   display: none;
+}
+
+/* ============================================================================
+   Uzmanlık: iki uzun tanıtım (CraftSection.tsx)
+   ============================================================================ */
+/* Kaydırdıkça kelime kelime yanan paragraf (WordFlow.tsx); .ws-word aşağıda, Yaklaşım bölümünde */
+.ws-flow {
+  --ws-p: 1;
+}
+
+.tsl .tsl-craft-lead {
+  max-width: 1000px;
+  margin-top: 48px;
+  font-size: clamp(1.4rem, 2.7vw, 2.35rem);
+  font-weight: 500;
+  line-height: 1.38;
+  letter-spacing: -0.035em;
+}
+
+.tsl-paper.tsl-craft .ws-flow {
+  color: var(--ink);
+}
+
+.tsl-night.tsl-craft .ws-flow {
+  color: var(--bone);
+}
+
+/* Etiket henüz yanmamışken yazı, zeminin kendi rengindedir */
+.tsl-paper .ws-word[class*='is-'] {
+  color: color-mix(in srgb, var(--pill-ink) calc(var(--on) * 100%), var(--ink));
+}
+
+.tsl-craft-body {
+  display: grid;
+  gap: 48px;
+  margin-top: 80px;
+}
+
+.tsl-craft-glyph {
+  width: min(100%, 220px);
+  height: auto;
+}
+
+.tsl-paper .dot-off {
+  fill: rgb(13 16 18 / 0.16);
+}
+
+.tsl-craft-body ul {
+  display: grid;
+  gap: 64px;
+}
+
+.tsl-craft-body li > .ws-flow {
+  max-width: 58ch;
+  margin-top: 14px;
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+.tsl .tsl-craft-body h3 {
+  font-size: clamp(1.6rem, 2.6vw, 2.2rem);
 }
 
 /* ============================================================================
@@ -435,65 +705,46 @@ a:hover > .tsl-arrow {
   display: none;
 }
 
-.tsl-question {
-  padding: 26px 28px;
+.tsl-brief {
+  padding: 26px 28px 14px;
 }
 
-.tsl-question-head {
+.tsl-brief-head {
   display: flex;
   justify-content: space-between;
   gap: 16px;
-  padding-bottom: 16px;
-  border-bottom: 1px solid rgb(13 16 18 / 0.08);
   font-size: 0.9rem;
 }
 
-.tsl-question-head strong {
+.tsl-brief-head strong {
   font-weight: 500;
   color: var(--ink);
 }
 
-.tsl-paper .tsl-question-text {
-  margin: 24px 0 40px;
-  font-size: clamp(1.25rem, 2vw, 1.6rem);
+.tsl-brief ul {
+  margin-top: 16px;
+}
+
+.tsl-brief li {
+  padding: 18px 0;
+  border-top: 1px solid rgb(13 16 18 / 0.08);
+  font-size: clamp(1.1rem, 1.6vw, 1.35rem);
   line-height: 1.35;
   letter-spacing: -0.025em;
-  color: var(--ink);
+  text-wrap: balance;
 }
 
-.tsl-question-foot {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px 16px;
-  font-size: 0.9rem;
-  color: var(--slate);
-}
-
-.tsl-question-foot ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.tsl-question-foot li {
-  padding: 4px 12px;
-  border-radius: 999px;
-  background: #ffe7dc;
-  color: #8a2903;
-}
-
-.tsl-sql {
+.tsl-code {
   overflow: hidden;
 }
 
-.tsl-sql-file {
+.tsl-code-file {
   padding: 16px 24px;
   border-bottom: 1px solid rgb(13 16 18 / 0.08);
   font-size: 0.9rem;
 }
 
-.tsl-sql pre {
+.tsl-code pre {
   overflow-x: auto;
   scrollbar-width: thin;
   scrollbar-color: rgb(13 16 18 / 0.25) transparent;
@@ -504,12 +755,12 @@ a:hover > .tsl-arrow {
   color: var(--ink);
 }
 
-.tsl-sql b {
+.tsl-code b {
   font-weight: 600;
   color: var(--orange-ink);
 }
 
-.tsl-chart {
+.tsl-checks {
   padding: 24px 28px 26px;
 }
 
@@ -534,7 +785,7 @@ a:hover > .tsl-arrow {
   color: #fff;
 }
 
-.tsl-paper .tsl-chart-title {
+.tsl-paper .tsl-checks-title {
   margin-top: 22px;
   font-size: 1.35rem;
   font-weight: 500;
@@ -544,60 +795,44 @@ a:hover > .tsl-arrow {
   text-wrap: balance;
 }
 
-.tsl-chart-note {
-  margin-top: 4px;
-  font-size: 0.9rem;
-}
-
-.tsl-bars {
+.tsl-checks ul {
   display: grid;
-  align-content: start;
   gap: 14px;
-  min-height: 190px;
-  margin: 24px 0 18px;
+  margin-top: 24px;
 }
 
-.tsl-bars li {
-  display: grid;
-  grid-template-columns: 84px 1fr 84px;
-  align-items: center;
-  gap: 14px;
-  font-size: 0.95rem;
-  font-variant-numeric: tabular-nums;
+.tsl-checks li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  line-height: 1.5;
+  animation: tsl-check 0.5s var(--ease) backwards;
 }
 
-.tsl-bars li > span:last-child {
-  text-align: right;
+.tsl-checks svg {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--color-lime);
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
-.tsl-bars i {
-  display: block;
-  height: 22px;
-  border-radius: 6px;
-  background: rgb(13 16 18 / 0.05);
-}
-
-.tsl-bars b {
-  display: block;
-  height: 100%;
-  border-radius: 6px;
-  background: var(--ink);
-  transform-origin: 0 50%;
-  animation: tsl-grow 0.9s var(--ease) both;
-}
-
-.tsl-bars b.is-top {
-  background: var(--orange);
-}
-
-@keyframes tsl-grow {
+@keyframes tsl-check {
   from {
-    transform: scaleX(0);
+    opacity: 0;
+    transform: translateY(8px);
   }
 }
 
-.tsl-chart-source {
-  font-size: 0.82rem;
+@media (prefers-reduced-motion: reduce) {
+  .tsl-checks li {
+    animation: none;
+  }
 }
 
 /* ============================================================================
@@ -709,6 +944,107 @@ a:hover > .tsl-arrow {
 
 .tsl-projects h3 {
   margin-top: 26px;
+}
+
+/* --- GitHub katkı takvimi (GithubCalendar.tsx) --- */
+.tsl-gh {
+  margin: 88px 0 0;
+  padding-top: 32px;
+  border-top: 1px solid rgb(13 16 18 / 0.1);
+  --gh-cell: 11px;
+  --gh-gap: 3px;
+}
+
+.tsl-gh figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin-bottom: 18px;
+}
+
+.tsl-gh-title {
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.tsl-gh-total {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.85rem;
+  color: var(--slate);
+}
+
+.tsl-gh-scroll {
+  overflow-x: auto;
+  padding-bottom: 6px;
+  scrollbar-width: thin;
+}
+
+.tsl-gh-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--weeks), var(--gh-cell));
+  grid-template-rows: auto repeat(7, var(--gh-cell));
+  gap: var(--gh-gap);
+  width: max-content;
+}
+
+.tsl-gh-month {
+  grid-row: 1;
+  font-size: 0.7rem;
+  line-height: 1;
+  padding-bottom: 4px;
+  color: var(--slate);
+  white-space: nowrap;
+}
+
+.tsl-gh-day {
+  width: var(--gh-cell);
+  height: var(--gh-cell);
+  border-radius: 3px;
+  background: rgb(13 16 18 / 0.07);
+}
+
+.tsl-gh-day[data-level='1'] { background: color-mix(in srgb, var(--color-blue) 28%, var(--paper)); }
+.tsl-gh-day[data-level='2'] { background: color-mix(in srgb, var(--color-blue) 52%, var(--paper)); }
+.tsl-gh-day[data-level='3'] { background: color-mix(in srgb, var(--color-blue) 76%, var(--paper)); }
+.tsl-gh-day[data-level='4'] { background: var(--color-blue); }
+
+.tsl-gh-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin-top: 14px;
+}
+
+.tsl-gh-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  color: var(--slate);
+}
+
+.tsl-gh-legend .tsl-gh-day {
+  display: inline-block;
+}
+
+.tsl-gh-link {
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Geniş ekranda 53 hafta kutuya tam yayılsın */
+@media (min-width: 1000px) {
+  .tsl-gh {
+    --gh-cell: 14px;
+    --gh-gap: 4px;
+  }
 }
 
 .tsl-links {
@@ -952,13 +1288,14 @@ a:hover > .tsl-arrow {
   position: sticky;
   top: calc(26vh / var(--ui-zoom, 1));
   max-width: 980px;
-  padding-top: 52px;
+  padding-top: 20px;
 }
 
+/* Satır arası, gezen etiketin iki satırın arasına sığacağı kadar açık */
 .tsl-night .ws p {
   font-size: clamp(1.75rem, 3.9vw, 3.4rem);
   font-weight: 500;
-  line-height: 1.3;
+  line-height: 1.6;
   letter-spacing: -0.04em;
   color: var(--bone);
 }
@@ -968,6 +1305,7 @@ a:hover > .tsl-arrow {
   position: relative;
   z-index: 0;
   display: inline-block;
+  line-height: 1.25;
   opacity: calc(0.2 + 0.8 * var(--on));
   transform: translateY(calc(4px * (1 - var(--on))));
 }
@@ -1005,8 +1343,9 @@ a:hover > .tsl-arrow {
 
 .ws-sticker {
   position: absolute;
-  top: 8px;
+  top: 0;
   left: 0;
+  z-index: 1;
   padding: 5px 14px;
   border-radius: 999px;
   font-size: 0.85rem;
@@ -1303,15 +1642,16 @@ a:hover > .tsl-arrow {
     padding: 0 20px;
   }
 
-  .tsl-bars li {
-    grid-template-columns: 78px 1fr 76px;
-    gap: 10px;
+  .tsl-visual,
+  .tsl-brief,
+  .tsl-checks {
+    padding: 22px;
   }
 
-  .tsl-visual,
-  .tsl-question,
-  .tsl-chart {
-    padding: 22px;
+  /* Satır arası dar: etiket de küçülür */
+  .ws-sticker {
+    padding: 3px 10px;
+    font-size: 0.75rem;
   }
 }
 
@@ -1343,6 +1683,23 @@ a:hover > .tsl-arrow {
 }
 
 @media (min-width: 1000px) {
+  .tsl-craft-body {
+    grid-template-columns: 4fr 7fr;
+    gap: 72px;
+    margin-top: 120px;
+  }
+
+  .tsl-craft-glyph {
+    position: sticky;
+    top: calc(34vh / var(--ui-zoom, 1));
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .tsl-craft-body ul {
+    gap: 104px;
+  }
+
   .tsl-story {
     display: grid;
     grid-template-columns: 4fr 7fr;
@@ -1473,11 +1830,11 @@ a:hover > .tsl-arrow {
   }
 
   .tsl-h1 {
-    font-size: 3.5rem;
+    font-size: 5rem;
   }
 
   .tsl-walk-line {
-    font-size: 3.6rem;
+    font-size: 7.2rem;
   }
 }
 
@@ -1494,7 +1851,7 @@ a:hover > .tsl-arrow {
   }
 
   .tsl-h1 {
-    font-size: clamp(2.1rem, 3.5vw, 3.1rem);
+    font-size: clamp(2.15rem, 5vw, 4.2rem);
   }
 }
 
@@ -1506,6 +1863,17 @@ a:hover > .tsl-arrow {
 
   .tsl-hero p {
     display: none;
+  }
+}
+
+/* Dik telefon: başlık portrenin altına, gövdenin üstüne binmeden */
+@media (max-width: 519px) and (min-height: 621px) {
+  .tsl-portrait {
+    height: min(50%, calc(94vw / 0.86));
+  }
+
+  .tsl-hero {
+    top: 56%;
   }
 }
 
