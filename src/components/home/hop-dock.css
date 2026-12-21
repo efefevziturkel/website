@@ -2,7 +2,7 @@
    Alt menü: cam çubuk; bulunduğun bölümü zıplayan bir top gösterir (HopDock.tsx)
    ============================================================================ */
 .gd {
-  --cell: clamp(40px, (100vw - 64px) / 7, 58px);
+  --cell: clamp(40px, (100vw - 64px) / 8, 58px);
   --h: 60px;
   --pad: 20px;
   --spring: cubic-bezier(0.22, 1, 0.36, 1);
@@ -201,7 +201,7 @@
   .gd {
     --h: 56px;
     --pad: 18px;
-    --cell: clamp(38px, (100vw - 60px) / 7, 46px);
+    --cell: clamp(34px, (100vw - 60px) / 8, 46px);
   }
 
   .gd-ball {
