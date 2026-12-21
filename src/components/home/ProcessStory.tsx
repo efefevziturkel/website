@@ -1,99 +1,71 @@
 'use client';
 
 import React, { useEffect, useRef, useState } from 'react';
-import { PROJECT_CASE_STUDIES } from '@/data/projects';
 import { PROCESS_STAGE_CARDS } from '@/data/siteContent';
-import { CITY_REVENUE, LOSS_RATES, HOME_COPY } from '@/data/homeCopy';
+import { HOME_COPY, SERVICE_SNIPPET } from '@/data/homeCopy';
 import type { Language } from '@/data/translations';
 import { KineticText } from './KineticText';
 
-const SQL = PROJECT_CASE_STUDIES.find((p) => p.slug === 'e-ticaret-satis-analitigi')?.sqlSnippet ?? '';
-const SQL_WORDS = /\b(SELECT|COUNT|SUM|ROUND|CASE|WHEN|THEN|ELSE|END|AS|FROM|INNER|JOIN|ON|GROUP|ORDER|BY|DESC)\b/;
+const PY_WORDS = /\b(class|def|return|float|str|dict|list|int)\b/;
 
-function QuestionPanel({ lang }: { lang: Language }) {
-  const c = HOME_COPY[lang].process.question;
+function BriefPanel({ lang }: { lang: Language }) {
+  const c = HOME_COPY[lang].process.brief;
   return (
-    <div className="tsl-card tsl-question">
-      <p className="tsl-question-head">
-        <strong>{c.from}</strong>
-        <span>{c.to}</span>
+    <div className="tsl-card tsl-brief">
+      <p className="tsl-brief-head">
+        <strong>{c.title}</strong>
+        <span>{c.note}</span>
       </p>
-      <p className="tsl-question-text">{c.text}</p>
-      <div className="tsl-question-foot">
-        <span>{c.sources}</span>
-        <ul>
-          {['musteriler', 'siparisler', 'urunler'].map((t) => (
-            <li key={t}>{t}</li>
-          ))}
-        </ul>
-      </div>
+      <ul>
+        {c.questions.map((q) => (
+          <li key={q}>{q}</li>
+        ))}
+      </ul>
     </div>
   );
 }
 
-function SqlPanel({ lang }: { lang: Language }) {
+function CodePanel({ lang }: { lang: Language }) {
   return (
-    <div className="tsl-card tsl-sql">
-      <p className="tsl-sql-file">{HOME_COPY[lang].process.sql.file}</p>
-      <pre tabIndex={0} aria-label="SQL">
+    <div className="tsl-card tsl-code">
+      <p className="tsl-code-file">{HOME_COPY[lang].process.code.file}</p>
+      <pre tabIndex={0} aria-label="Python">
         <code>
-          {SQL.split(SQL_WORDS).map((part, i) => (i % 2 === 1 ? <b key={i}>{part}</b> : part))}
+          {SERVICE_SNIPPET.split(PY_WORDS).map((part, i) => (i % 2 === 1 ? <b key={i}>{part}</b> : part))}
         </code>
       </pre>
     </div>
   );
 }
 
-function ChartPanel({ lang }: { lang: Language }) {
-  const c = HOME_COPY[lang].process.chart;
-  const [view, setView] = useState<'city' | 'loss'>('city');
-  const total = CITY_REVENUE.reduce((sum, r) => sum + r.value, 0);
-  const locale = lang === 'tr' ? 'tr-TR' : 'en-US';
-  const rows =
-    view === 'city'
-      ? CITY_REVENUE.map((r) => ({
-          name: r.name as string,
-          size: r.value / total, // share of all revenue
-          label: `${r.value.toLocaleString(locale)} TL`,
-        }))
-      : LOSS_RATES.map((r) => ({
-          name: r.name[lang] as string,
-          size: r.value / 100,
-          label:
-            lang === 'tr'
-              ? `%${r.value.toLocaleString(locale)}`
-              : `${r.value.toLocaleString(locale)}%`,
-        }));
-
+function ChecksPanel({ lang }: { lang: Language }) {
+  const c = HOME_COPY[lang].process.checks;
+  const [view, setView] = useState<'model' | 'product'>('model');
   return (
-    <div className="tsl-card tsl-chart">
+    <div className="tsl-card tsl-checks">
       <div className="tsl-switch" role="group" aria-label={c.switchLabel}>
-        <button type="button" aria-pressed={view === 'city'} onClick={() => setView('city')}>
-          {c.byCity}
-        </button>
-        <button type="button" aria-pressed={view === 'loss'} onClick={() => setView('loss')}>
-          {c.byReturn}
-        </button>
+        {(['model', 'product'] as const).map((v) => (
+          <button key={v} type="button" aria-pressed={view === v} onClick={() => setView(v)}>
+            {c[v].tab}
+          </button>
+        ))}
       </div>
-      <p className="tsl-chart-title">{view === 'city' ? c.cityTitle : c.returnTitle}</p>
-      <p className="tsl-chart-note">{view === 'city' ? c.cityNote : c.returnNote}</p>
-      <ul className="tsl-bars" key={view}>
-        {rows.map((r, i) => (
-          <li key={r.name}>
-            <span>{r.name}</span>
-            <i aria-hidden="true">
-              <b className={i === 0 ? 'is-top' : ''} style={{ width: `${(r.size * 100).toFixed(1)}%` }} />
-            </i>
-            <span>{r.label}</span>
+      <p className="tsl-checks-title">{c[view].title}</p>
+      <ul key={view}>
+        {c[view].items.map((item, i) => (
+          <li key={item} style={{ animationDelay: `${i * 70}ms` }}>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="m6.5 12.5 3.6 3.6 7.4-8" />
+            </svg>
+            {item}
           </li>
         ))}
       </ul>
-      <p className="tsl-chart-source">{c.source}</p>
     </div>
   );
 }
 
-const PANELS = [QuestionPanel, SqlPanel, ChartPanel];
+const PANELS = [BriefPanel, CodePanel, ChecksPanel];
 const STEP_COLORS = ['blue', 'lime', 'pink'] as const;
 
 /** Three steps on the left; on wide screens the matching panel stays pinned on the right. */
