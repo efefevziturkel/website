@@ -13,6 +13,9 @@ const ICONS: Record<string, React.ReactNode> = {
       <path d="M9.5 20.5V14h5v6.5" />
     </>
   ),
+  uzmanlik: (
+    <path d="M12 3.5c.9 4.9 3.6 7.6 8.5 8.5-4.9.9-7.6 3.6-8.5 8.5-.9-4.9-3.6-7.6-8.5-8.5 4.9-.9 7.6-3.6 8.5-8.5z" />
+  ),
   surec: (
     <>
       <circle cx="6" cy="6" r="2.5" />
@@ -112,7 +115,8 @@ export function HopDock({ lang }: { lang: Language }) {
   // The ball takes the colour of the section's heading pill
   const items = [
     ['giris', nav.home, 'blue'],
-    ['surec', nav.process, 'lime'],
+    ['uzmanlik', nav.craft, 'lime'],
+    ['surec', nav.process, 'blue'],
     ['araclar', nav.tools, 'pink'],
     ['projeler', nav.projects, 'blue'],
     ['sorular', nav.faq, 'pink'],
@@ -133,7 +137,7 @@ export function HopDock({ lang }: { lang: Language }) {
   // Which section is on screen; the dock also shrinks while the page moves
   useEffect(() => {
     const mouse = window.matchMedia('(hover: hover)');
-    const sections = ['giris', 'surec', 'araclar', 'projeler', 'sorular', 'iletisim'].map((id) =>
+    const sections = ['giris', 'uzmanlik', 'surec', 'araclar', 'projeler', 'sorular', 'iletisim'].map((id) =>
       document.getElementById(id)
     );
     let raf = 0;
